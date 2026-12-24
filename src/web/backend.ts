@@ -46,7 +46,7 @@ export function startBackend(): void {
   answer('remote.status', () => ({ enabled: false, server: true, tailnet: { state: 'off' }, devices: [] }))
   answer('live.state', () => null); answer('live.list', () => [])
   answer('platforms.list', () => []); answer('platforms.approvals', () => [])
-  answer('agents.detect', () => ({ agents: [], local: [] })); answer('local.catalog', () => [])
+  answer('agents.detect', () => ({ clis: [], servers: [], installedApps: [], codexManagedLoggedIn: false })); answer('local.catalog', () => ({ entries: [], recommended: [] }))
   answer('ai.consent', () => ({ needed: false, recipients: [] })); answer('ai.acceptConsent', () => ({ needed: false, recipients: [] }))
 }
 

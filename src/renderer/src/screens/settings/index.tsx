@@ -28,6 +28,7 @@ import { AIChoices } from './AIChoices'
 import { PlatformsSection } from './Platforms'
 import { AutomationsSection } from './Automations'
 import { MemorySection } from './Memory'
+import { BrowserStorage } from './BrowserStorage'
 import { DevicesSection } from './Devices'
 import { macAppStore } from '@shared/distribution'
 import { UpdateButtons, UpdateStatus } from './Updates'
@@ -414,6 +415,7 @@ function DataSection({ s, update }: { s: AppSettings; update: Upd }) {
         {!api.web && <ToggleRow title={t('data.web')} hint={t('data.webHint')} checked={s.data.webSearch} onChange={(v) => void update({ data: { webSearch: v } })} />}
         {!api.web && s.data.webSearch && <ToggleRow title={t('data.expandedSearch')} hint={t('data.expandedHint')} checked={!!s.data.expandedSearch} onChange={v => void update({ data: { expandedSearch: v } })} />}
       </div>
+      {api.web === 'browser' && <BrowserStorage />}
       {/* abrir, exportar o borrar los datos de un servidor se hace allí (su carpeta de datos), no desde un propietario */}
       {!api.remote && (
         <div className="flex flex-wrap gap-2 mt-3">

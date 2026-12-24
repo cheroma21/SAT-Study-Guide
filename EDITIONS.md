@@ -7,8 +7,8 @@ Two study apps from one codebase, based on [Aula](https://github.com/luumlabs/au
 npm ci --ignore-scripts        # no Electron download needed
 npm run web                    # builds dist/mathcounts and dist/sat
 npm run web -- sat             # builds one
-npm run web:preview            # serves dist/ on http://localhost:4173/sat/ and /mathcounts/
-npx vitest run src/engine/contest   # re-solves every problem type and plays every round
+npm run web:preview            # serves dist/ on http://localhost:4173/
+npx vitest run src/engine/contest src/web   # re-solves every problem type, plays every round, checks backups
 npm run typecheck
 ```
 
@@ -35,6 +35,18 @@ with the app, puts the student's saved files over it, and saves each change.
   person's own Claude account.
 - Anywhere else: work is saved in that browser (IndexedDB), and the tutor needs an API key entered in Settings.
 
+On a website, these also apply:
+
+- `tab.ts`: one tab at a time. Each page holds its own copy of the files, so two would overwrite each other. A second tab offers to
+  take over, and the first saves and stops.
+- `backup.ts`, `protect.ts`: a backup file (never with API keys), and asking the browser not to clear the storage.
+- `offline.ts`, `scripts/build/offline.mjs`: a service worker keeps one whole version of the app on the device. A new version
+  downloads in the background and starts the next time the app is opened.
+- `home.html`: the page at the root that links to both apps.
+
+For a claude.ai artifact, build with `STABLE_NAMES=1 npm run web`, so that the file names stay the same between builds. Do not
+use that for a website: browsers could mix cached files of two versions.
+
 `api.web` in the interface is `'account'`, `'browser'` or `null` (desktop). Use it to hide what a page cannot do. Hidden now:
 linked devices, school platforms, automations and reminders, web search, adding a web link, local models, updates.
 
@@ -48,4 +60,4 @@ linked devices, school platforms, automations and reminders, web search, adding 
 
 GNU AGPL v3, like the original. Keep `LICENSE.md` and `NOTICE.md`. A modified version may not be called Aula or use its logo,
 and must offer its source to anyone who uses it: each build carries `source.tar.gz`, linked in Settings → About.
-The upstream desktop packaging is still in the tree but unused. Its workflows are in `.github/upstream-workflows/`.
+The upstream desktop packaging is still in the tree but unused. Its workflows and Dependabot settings are in `.github/upstream-workflows/`.

@@ -130,7 +130,7 @@ export function AIPicker({ onChosen, compact, plain }: { onChosen?: (providerId:
     if (ok) onChosen?.('codex-cli')
   }
 
-  const manageLocal = !macAppStore && !!detection && api.manageAI
+  const manageLocal = !macAppStore && !api.web && !!detection && api.manageAI
   const local = useLocalModels(manageLocal, use, reloadViews)
   const pick = local.recommended
 
@@ -160,7 +160,8 @@ export function AIPicker({ onChosen, compact, plain }: { onChosen?: (providerId:
     // en tarjetas, dos columnas: suscripción y local una sobre otra, la clave al lado (ninguna tarjeta con hueco vacío); sobre
     // el papel, las tres formas una debajo de otra
     <div className={cx('grid', plain ? 'grid-cols-1 gap-7 pt-2' : compact ? 'grid-cols-1 gap-4' : 'grid-cols-1 gap-4 @4xl:grid-cols-2 items-start')}>
-      <div className={cx('contents', !compact && !plain && '@4xl:flex @4xl:flex-col @4xl:gap-4')}>
+      {/* subscriptions and local models need programs on a computer, which a web page cannot start */}
+      {!api.web && <div className={cx('contents', !compact && !plain && '@4xl:flex @4xl:flex-col @4xl:gap-4')}>
         {!macAppStore && <Group title={t('ai.subscription')} hint={t('ai.subscriptionHint')} plain={plain}>
           <Option
             active={activeId === 'claude-cli'}
@@ -301,7 +302,7 @@ export function AIPicker({ onChosen, compact, plain }: { onChosen?: (providerId:
             </div>
           ) : null}
         </Group>
-      </div>
+      </div>}
 
       <Group title={t('ai.key')} hint={t('ai.keyHint')} plain={plain}>
         {keyed.map((p) => (

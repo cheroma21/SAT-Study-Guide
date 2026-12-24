@@ -1,6 +1,14 @@
 // Where the student's files are kept. On claude.ai: the artifact's database, in the part only that person can read, so the
 // work follows them to any device. Anywhere else: IndexedDB in this browser.
-export interface Store { kind: 'account' | 'browser'; all(): Promise<Map<string, Uint8Array | null>>; put(path: string, data: Uint8Array | null): Promise<void> }
+export type Files = Map<string, Uint8Array | null>
+export interface Store {
+  kind: 'account' | 'browser'
+  all(): Promise<Files>
+  /** Saves a group of changes (null marks a deleted file). */
+  save(changes: Files): Promise<void>
+  /** Puts these files in place of everything saved, all or nothing. */
+  replace?(files: Files): Promise<void>
+}
 interface Doc { get(): Promise<{ exists: boolean; data(): Record<string, unknown> | undefined }>; set(d: object): Promise<void>; delete(): Promise<void> }
 interface DB { doc(p: string): Doc; collection(p: string): { orderBy?: unknown; get(): Promise<{ docs: { id: string; data(): Record<string, unknown> }[] }> } }
 interface Claude { use(name: string): Promise<unknown> }
@@ -8,8 +16,8 @@ export const claude = (): Claude | undefined => (window as { claude?: Claude }).
 export const within = <T>(p: Promise<T>, ms: number): Promise<T | null> => Promise.race([p.catch(() => null), new Promise<null>((r) => setTimeout(() => r(null), ms))])
 
 const PART = 150_000
-const b64 = (b: Uint8Array): string => { let s = ''; for (let i = 0; i < b.length; i += 8190) s += btoa(String.fromCharCode(...b.subarray(i, i + 8190))); return s }
-const unb64 = (s: string): Uint8Array => Uint8Array.from(atob(s), (c) => c.charCodeAt(0))
+export const b64 = (b: Uint8Array): string => { let s = ''; for (let i = 0; i < b.length; i += 8190) s += btoa(String.fromCharCode(...b.subarray(i, i + 8190))); return s }
+export const unb64 = (s: string): Uint8Array => Uint8Array.from(atob(s), (c) => c.charCodeAt(0))
 /** Paths become ids of at most 180 characters that use only what the database allows. */
 async function idOf(path: string): Promise<string> {
   const clean = path.replace(/^\/data\//, '').replace(/[^A-Za-z0-9._-]/g, '~')
@@ -19,6 +27,14 @@ async function idOf(path: string): Promise<string> {
 
 function accountStore(db: DB, uid: string): Store {
   const base = `data/users/${uid}`, parts = new Map<string, number>()
+  const put = async (path: string, data: Uint8Array | null): Promise<void> => {
+    const id = await idOf(path), was = parts.get(path) ?? 0
+    const text = data ? b64(data) : '', n = Math.max(1, Math.ceil(text.length / PART))
+    for (let i = 1; i < n; i++) await db.doc(`${base}/${id}+${i}`).set({ c: text.slice(i * PART, (i + 1) * PART) })
+    await db.doc(`${base}/${id}`).set(data ? { p: path, n, c: text.slice(0, PART) } : { p: path, n: 1, gone: true })
+    for (let i = n; i < was; i++) await db.doc(`${base}/${id}+${i}`).delete()
+    parts.set(path, n)
+  }
   return {
     kind: 'account',
     async all() {
@@ -36,14 +52,7 @@ function accountStore(db: DB, uid: string): Store {
       }
       return out
     },
-    async put(path, data) {
-      const id = await idOf(path), was = parts.get(path) ?? 0
-      const text = data ? b64(data) : '', n = Math.max(1, Math.ceil(text.length / PART))
-      for (let i = 1; i < n; i++) await db.doc(`${base}/${id}+${i}`).set({ c: text.slice(i * PART, (i + 1) * PART) })
-      await db.doc(`${base}/${id}`).set(data ? { p: path, n, c: text.slice(0, PART) } : { p: path, n: 1, gone: true })
-      for (let i = n; i < was; i++) await db.doc(`${base}/${id}+${i}`).delete()
-      parts.set(path, n)
-    }
+    async save(changes) { for (const [path, data] of changes) await put(path, data) }
   }
 }
 
@@ -52,6 +61,16 @@ function browserStore(name: string): Store {
     try { const r = indexedDB.open(name, 1); r.onupgradeneeded = () => r.result.createObjectStore('files'); r.onsuccess = () => ok(r.result); r.onerror = () => ok(null) } catch { ok(null) }
   })
   const done = <T>(r: IDBRequest<T>): Promise<T> => new Promise((ok, bad) => { r.onsuccess = () => ok(r.result); r.onerror = () => bad(r.error) })
+  // one transaction for the whole group: it is saved completely or not at all, and it is under way before a closing page is gone
+  const write = async (files: Files, clear: boolean): Promise<void> => {
+    const db = await open
+    if (!db) throw new Error('Storage is blocked in this browser')
+    const tx = db.transaction('files', 'readwrite'), s = tx.objectStore('files')
+    const end = new Promise<void>((ok, bad) => { tx.oncomplete = () => ok(); tx.onabort = tx.onerror = () => bad(tx.error ?? new Error('The browser did not save the data')) })
+    if (clear) s.clear()
+    for (const [path, data] of files) s.put(data, path)
+    await end
+  }
   return {
     kind: 'browser',
     async all() {
@@ -60,7 +79,8 @@ function browserStore(name: string): Store {
       const s = db.transaction('files').objectStore('files'), [k, v] = await Promise.all([done(s.getAllKeys()), done(s.getAll())])
       return new Map(k.map((x, i) => [String(x), v[i] as Uint8Array | null]))
     },
-    async put(path, data) { const db = await open; if (!db) throw new Error('Storage is blocked in this browser'); await done(db.transaction('files', 'readwrite').objectStore('files').put(data, path)) }
+    save: (changes) => write(changes, false),
+    replace: (files) => write(files, true)
   }
 }
 

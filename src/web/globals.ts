@@ -13,5 +13,17 @@ g.process = {
 g.SharedArrayBuffer ??= class SharedArrayBuffer {}
 g.setImmediate = (f: (...a: unknown[]) => void, ...a: unknown[]) => setTimeout(f, 0, ...a)
 g.clearImmediate = (t: number) => clearTimeout(t)
+// Requests to an AI provider with the student's own key go straight from the page. Anthropic answers a page only if the request
+// says so, and a page may not choose its User-Agent: naming it only makes some providers refuse the request.
+const send = globalThis.fetch.bind(globalThis)
+globalThis.fetch = async (input, init) => {
+  // the web version does not use AI programs on this computer, and looking for them makes the browser ask for a permission
+  if (typeof input === 'string' && /^http:\/\/(localhost|127\.0\.0\.1|\[::1\]):(11434|1234)\//.test(input)) throw new TypeError('Failed to fetch')
+  if (typeof input !== 'string' || !/^https:/.test(input) || !init?.headers) return send(input, init)
+  const headers = new Headers(init.headers)
+  headers.delete('user-agent')
+  if (new URL(input).hostname === 'api.anthropic.com') headers.set('anthropic-dangerous-direct-browser-access', 'true')
+  return send(input, { ...init, headers })
+}
 // Node timers can be told not to keep the process alive
 for (const n of ['ref', 'unref']) if (!(n in Number.prototype)) Object.defineProperty(Number.prototype, n, { value(this: number) { return this }, configurable: true })
