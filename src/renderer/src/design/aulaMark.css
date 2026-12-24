@@ -1,0 +1,52 @@
+/* Tira 8 × 3 generada por scripts/dev/icon/build-icons.mjs. Cada salto horizontal es 100 / 7 %:
+   el porcentaje CSS se calcula sobre la diferencia de anchos y la lámina tiene ocho columnas.
+   Sin temporizadores ni desplazamientos del elemento. En reposo sin animación se ve el original. */
+.umbral-mark {
+  display: inline-block;
+  vertical-align: middle;
+  flex: none;
+  background: url('./paint/arch-light.webp') 0 50% / 800% 300% no-repeat;
+}
+.dark .umbral-mark { background-image: url('./paint/arch-dark.webp'); }
+.umbral-mark[data-small] { background-image: url('./paint/arch-small-light.webp'); }
+.dark .umbral-mark[data-small] { background-image: url('./paint/arch-small-dark.webp'); }
+.umbral-mark[data-state='waiting'] { background-position-x: calc(400% / 7); }
+.umbral-mark[data-state='done'] { background-position-x: calc(500% / 7); }
+.umbral-mark[data-state='paused'] { background-position-x: calc(600% / 7); filter: saturate(0.5); }
+.umbral-mark[data-state='offline'] { background-position-x: 100%; filter: grayscale(1); }
+.umbral-mark:is([data-state='thinking'], [data-state='working']) { background-position: calc(300% / 7) 100%; }
+
+@media (prefers-reduced-motion: no-preference) {
+  :root:not(.reduce-motion) .umbral-mark:where([data-loop], [data-hover][data-state='idle']:hover),
+  :root:not(.reduce-motion) :where([data-aula-hover]:hover) .umbral-mark[data-hover][data-state='idle']:not([data-draw]) {
+    animation: umbral-ink 1680ms steps(4, end) infinite;
+  }
+  :root:not(.reduce-motion) .umbral-mark[data-draw][data-loop] {
+    animation: umbral-draw 1040ms steps(8, end) backwards, umbral-ink 1680ms steps(4, end) 1040ms infinite;
+  }
+  :root:not(.reduce-motion) .umbral-mark:is([data-state='thinking'], [data-state='working']) {
+    animation: umbral-sun 1600ms steps(8, end) infinite;
+  }
+  :root:not(.reduce-motion) .umbral-mark[data-state='working'] { animation-duration: 1120ms; }
+  :root:is([data-ambient='calm'], [data-ambient='off']) .umbral-mark[data-loop] {
+    animation-play-state: paused;
+  }
+  :root:is([data-ambient='calm'], [data-ambient='off']) .umbral-mark[data-draw][data-loop] {
+    animation-play-state: running, paused;
+  }
+  :root[data-ambient='off'] .umbral-mark:is([data-state='thinking'], [data-state='working']) {
+    animation-play-state: paused;
+  }
+}
+@keyframes umbral-draw {
+  from { background-position: 0 0; }
+  to { background-position: calc(800% / 7) 0; }
+}
+@keyframes umbral-ink {
+  from { background-position: 0 50%; }
+  to { background-position: calc(400% / 7) 50%; }
+}
+@keyframes umbral-sun {
+  from { background-position: 0 100%; }
+  to { background-position: calc(800% / 7) 100%; }
+}

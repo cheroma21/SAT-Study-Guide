@@ -1,0 +1,615 @@
+{
+ "id": "nt-digits",
+ "title": "Digits, cycles and bases",
+ "summary": "Find units digits of huge powers, trailing zeros of factorials and values in other bases.",
+ "objectives": [
+  "Use cycles of units digits",
+  "Count trailing zeros of a factorial",
+  "Convert between bases"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Digits, cycles and bases\n\nNobody can write out $7^{2026}$ in a Sprint Round. You can still know its last digit in seconds.",
+   "id": "nt-digits-b01",
+   "type": "text"
+  },
+  {
+   "md": "The units digit of a product depends only on the units digits being multiplied. So the units digits of powers fall into a short **repeating cycle**.",
+   "id": "nt-digits-b02",
+   "type": "text"
+  },
+  {
+   "kind": "remember",
+   "title": "Cycle lengths",
+   "md": "Units digits 0, 1, 5 and 6 never change. 4 and 9 have cycles of length 2. 2, 3, 7 and 8 have cycles of length 4.",
+   "id": "nt-digits-b03",
+   "type": "callout"
+  },
+  {
+   "headers": [
+    "Units digit",
+    "Cycle of powers"
+   ],
+   "rows": [
+    [
+     "2",
+     "2, 4, 8, 6"
+    ],
+    [
+     "3",
+     "3, 9, 7, 1"
+    ],
+    [
+     "7",
+     "7, 9, 3, 1"
+    ],
+    [
+     "8",
+     "8, 4, 2, 6"
+    ],
+    [
+     "4",
+     "4, 6"
+    ],
+    [
+     "9",
+     "9, 1"
+    ]
+   ],
+   "align": [],
+   "highlightRows": [],
+   "firstColumnIsHeader": false,
+   "id": "nt-digits-b04",
+   "type": "table"
+  },
+  {
+   "title": "Worked example",
+   "problem": "Find the units digit of $3^{50}$.",
+   "answer": "9",
+   "steps": [
+    {
+     "md": "The cycle for 3 is 3, 9, 7, 1."
+    },
+    {
+     "md": "$50 = 4 \\cdot 12 + 2$, so take the second entry."
+    }
+   ],
+   "id": "nt-digits-b05",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "How many zeros end $60!$?",
+   "answer": "14",
+   "steps": [
+    {
+     "md": "Each zero needs a 2 and a 5, and the 5s are scarce."
+    },
+    {
+     "md": "Multiples of 5: 12. Multiples of 25: 2, each giving an extra 5."
+    },
+    {
+     "md": "12 + 2 = 14"
+    }
+   ],
+   "id": "nt-digits-b06",
+   "type": "example"
+  },
+  {
+   "question": "What is the units digit of $2^{100}$?",
+   "explanation": "100 is a multiple of 4, so it is the last in the cycle 2, 4, 8, 6.",
+   "options": [
+    {
+     "md": "6",
+     "correct": true,
+     "why": "100 is a multiple of 4, so it is the last in the cycle 2, 4, 8, 6."
+    },
+    {
+     "md": "2",
+     "correct": false,
+     "why": "That would be exponent 1, 5, 9 and so on."
+    },
+    {
+     "md": "0",
+     "correct": false,
+     "why": "A power of 2 never has a factor of 5."
+    }
+   ],
+   "id": "nt-digits-b07",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "When the exponent is a multiple of the cycle length, taking the first entry. A remainder of 0 means the **last** entry.",
+   "id": "nt-digits-b08",
+   "type": "callout"
+  },
+  {
+   "intro": "Find the base-ten value of $213_5$.",
+   "lines": [
+    "Place values are 25, 5 and 1.",
+    "$2 \\cdot 25 + 1 \\cdot 5 + 3 \\cdot 1$",
+    "$= 25 + 5 + 3 = 33$"
+   ],
+   "wrongIndex": 2,
+   "explanation": "$2 \\cdot 25$ is 50, so the value is 58.",
+   "id": "nt-digits-b09",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "nt-digits-e1",
+    "nt-digits-e2",
+    "nt-digits-e3",
+    "nt-digits-e4"
+   ],
+   "inline": [],
+   "id": "nt-digits-b10",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "For trailing zeros, count multiples of 5, then 25, then 125.",
+   "id": "nt-digits-b11",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Only units digits matter for units digits.",
+    "Divide the exponent by the cycle length and use the remainder.",
+    "Trailing zeros come from factors of 5."
+   ],
+   "id": "nt-digits-b12",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "nt-digits-e1",
+   "skill": "nt-digits",
+   "level": 2,
+   "hints": [
+    "Only the units digit 2 matters. Write the units digits of its first few powers and look for a cycle."
+   ],
+   "points": 1,
+   "tags": [
+    "nt_units"
+   ],
+   "prompt": [
+    {
+     "md": "What is the units digit of $42^{59}$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "8",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "Units digits of powers of 2 repeat 2, 4, 8, 6. 59 leaves remainder 3 when divided by 4, so the units digit is the third in the cycle, **8**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "nt-digits-e2",
+   "skill": "nt-digits",
+   "level": 2,
+   "hints": [
+    "Each trailing zero needs a factor of 2 and a factor of 5. The 5s run out first."
+   ],
+   "points": 1,
+   "tags": [
+    "nt_zeros"
+   ],
+   "prompt": [
+    {
+     "md": "How many zeros are at the end of $82!$ when it is written out as an integer?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "19",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "zeros",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "Count factors of 5. There are 16 multiples of 5, 3 multiples of 25, each adding one more 5. The total is **19**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "nt-digits-e3",
+   "skill": "nt-digits",
+   "level": 2,
+   "hints": [
+    "The place values from right to left are 1, 5 and 25."
+   ],
+   "points": 1,
+   "tags": [
+    "nt_base"
+   ],
+   "prompt": [
+    {
+     "md": "What is the base-ten value of $100_{5}$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "25",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$1 \\cdot 25 + 0 \\cdot 5 + 0 = 25$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "nt-digits-e4",
+   "skill": "nt-digits",
+   "level": 2,
+   "hints": [
+    "Only the units digit 8 matters. Write the units digits of its first few powers and look for a cycle."
+   ],
+   "points": 1,
+   "tags": [
+    "nt_units"
+   ],
+   "prompt": [
+    {
+     "md": "What is the units digit of $98^{96}$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "6",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "Units digits of powers of 8 repeat 8, 4, 2, 6. 96 leaves remainder 0 when divided by 4, so the units digit is the last in the cycle, **6**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "nt-digits-e5",
+   "skill": "nt-digits",
+   "level": 2,
+   "hints": [
+    "Each trailing zero needs a factor of 2 and a factor of 5. The 5s run out first."
+   ],
+   "points": 1,
+   "tags": [
+    "nt_zeros"
+   ],
+   "prompt": [
+    {
+     "md": "How many zeros are at the end of $58!$ when it is written out as an integer?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "13",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "zeros",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "Count factors of 5. There are 11 multiples of 5, 2 multiples of 25, each adding one more 5. The total is **13**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "nt-digits-e6",
+   "skill": "nt-digits",
+   "level": 2,
+   "hints": [
+    "The place values from right to left are 1, 6 and 36."
+   ],
+   "points": 1,
+   "tags": [
+    "nt_base"
+   ],
+   "prompt": [
+    {
+     "md": "What is the base-ten value of $251_{6}$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "103",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$2 \\cdot 36 + 5 \\cdot 6 + 1 = 103$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "nt-digits-e7",
+   "skill": "nt-digits",
+   "level": 2,
+   "hints": [
+    "Only the units digit 3 matters. Write the units digits of its first few powers and look for a cycle."
+   ],
+   "points": 1,
+   "tags": [
+    "nt_units"
+   ],
+   "prompt": [
+    {
+     "md": "What is the units digit of $53^{57}$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "3",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "Units digits of powers of 3 repeat 3, 9, 7, 1. 57 leaves remainder 1 when divided by 4, so the units digit is the first in the cycle, **3**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "nt-digits-e8",
+   "skill": "nt-digits",
+   "level": 2,
+   "hints": [
+    "Each trailing zero needs a factor of 2 and a factor of 5. The 5s run out first."
+   ],
+   "points": 1,
+   "tags": [
+    "nt_zeros"
+   ],
+   "prompt": [
+    {
+     "md": "How many zeros are at the end of $73!$ when it is written out as an integer?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "16",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "zeros",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "Count factors of 5. There are 14 multiples of 5, 2 multiples of 25, each adding one more 5. The total is **16**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [
+  {
+   "id": "nt-digits-nt-units",
+   "skill": "nt-digits",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "nt_units"
+   ],
+   "generator": "nt_units",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "nt-digits-nt-zeros",
+   "skill": "nt-digits",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "nt_zeros"
+   ],
+   "generator": "nt_zeros",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "nt-digits-nt-base",
+   "skill": "nt-digits",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "nt_base"
+   ],
+   "generator": "nt_base",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "nt-digits-c1",
+   "skill": "nt-digits",
+   "kind": "basic",
+   "front": "Units digits of powers of 7",
+   "back": "7, 9, 3, 1",
+   "tags": []
+  },
+  {
+   "id": "nt-digits-c2",
+   "skill": "nt-digits",
+   "kind": "basic",
+   "front": "Units digits of powers of 8",
+   "back": "8, 4, 2, 6",
+   "tags": []
+  },
+  {
+   "id": "nt-digits-c3",
+   "skill": "nt-digits",
+   "kind": "basic",
+   "front": "$2^{10}$",
+   "back": "1024",
+   "tags": []
+  },
+  {
+   "id": "nt-digits-c4",
+   "skill": "nt-digits",
+   "kind": "basic",
+   "front": "$\\frac17$ as a decimal",
+   "back": "$0.\\overline{142857}$",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "$= 25 + 5 + 3 = 33$",
+   "right": "$2 \\cdot 25$ is 50, so the value is 58.",
+   "why": "When the exponent is a multiple of the cycle length, taking the first entry. A remainder of 0 means the **last** entry."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

@@ -1,0 +1,695 @@
+{
+ "id": "sb-quadratics",
+ "title": "Quadratics",
+ "summary": "Factor, find the vertex and use the discriminant.",
+ "objectives": [
+  "Solve by factoring",
+  "Find a minimum or maximum",
+  "Use the discriminant to find a constant"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Quadratics\n\nIf one topic is worth mastering for a top Math score, it is this one.",
+   "id": "sb-quadratics-b01",
+   "type": "text"
+  },
+  {
+   "md": "The **discriminant** $b^2 - 4ac$ counts the real solutions: positive means two, zero means one, negative means none.",
+   "id": "sb-quadratics-b02",
+   "type": "text"
+  },
+  {
+   "kind": "theorem",
+   "title": "Vertex",
+   "md": "$y = ax^2 + bx + c$ turns at $x = -\\frac{b}{2a}$. Put that back in to find the minimum or maximum value.",
+   "id": "sb-quadratics-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "$x^2 - 6x + c = 0$ has exactly one real solution. Find $c$.",
+   "answer": "9",
+   "steps": [
+    {
+     "md": "$b^2 - 4ac = 0$"
+    },
+    {
+     "md": "$36 - 4c = 0$"
+    },
+    {
+     "md": "$c = 9$"
+    }
+   ],
+   "id": "sb-quadratics-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "Find the minimum value of $g(x) = x^2 - 8x + 19$.",
+   "answer": "3",
+   "steps": [
+    {
+     "md": "Turns at $x = \\frac82 = 4$."
+    },
+    {
+     "md": "$g(4) = 16 - 32 + 19 = 3$"
+    }
+   ],
+   "id": "sb-quadratics-b05",
+   "type": "example"
+  },
+  {
+   "title": "When does the parabola touch the axis?",
+   "prompts": [
+    "For which $c$ does the graph just touch the axis?",
+    "What happens to the number of solutions on each side of that value?"
+   ],
+   "plot": {
+    "xMin": -2,
+    "xMax": 8,
+    "yMin": -6,
+    "yMax": 12,
+    "xPi": false,
+    "grid": true,
+    "axes": true,
+    "equalAspect": false,
+    "curves": [
+     {
+      "id": "8k6e2",
+      "expr": "x^2-6*x+c",
+      "degrees": false,
+      "label": "y = x² − 6x + c",
+      "color": "accent",
+      "dashed": false,
+      "width": 2.2,
+      "domainMinOpen": false,
+      "domainMaxOpen": false
+     }
+    ],
+    "parametric": [],
+    "polar": [],
+    "points": [],
+    "lines": [],
+    "regions": [],
+    "labels": []
+   },
+   "params": [
+    {
+     "name": "c",
+     "label": "c",
+     "min": 4,
+     "max": 13,
+     "step": 1,
+     "value": 6
+    }
+   ],
+   "id": "sb-quadratics-b06",
+   "type": "explore"
+  },
+  {
+   "question": "How many real solutions does $x^2 + 4 = 0$ have?",
+   "explanation": "$b^2 - 4ac = -16$",
+   "options": [
+    {
+     "md": "None",
+     "correct": true,
+     "why": "$b^2 - 4ac = -16$"
+    },
+    {
+     "md": "Two",
+     "correct": false,
+     "why": "$x^2$ cannot be $-4$."
+    },
+    {
+     "md": "One",
+     "correct": false,
+     "why": "The discriminant is not zero."
+    }
+   ],
+   "id": "sb-quadratics-b07",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Giving the $x$ of the vertex when the question asks for the minimum value.",
+   "id": "sb-quadratics-b08",
+   "type": "callout"
+  },
+  {
+   "intro": "$f(x) = 2x^2 - 3x$. Find $f(-2)$.",
+   "lines": [
+    "$2(-2)^2 = 8$",
+    "$-3(-2) = -6$",
+    "$f(-2) = 2$"
+   ],
+   "wrongIndex": 1,
+   "explanation": "$-3(-2) = +6$, so $f(-2) = 14$.",
+   "id": "sb-quadratics-b09",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "sb-quadratics-e1",
+    "sb-quadratics-e2",
+    "sb-quadratics-e6",
+    "sb-quadratics-e7"
+   ],
+   "inline": [],
+   "id": "sb-quadratics-b10",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "The built-in graphing calculator shows a vertex or an intersection in seconds. Use it to check.",
+   "id": "sb-quadratics-b11",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Discriminant counts solutions.",
+    "Vertex at $-\\frac{b}{2a}$.",
+    "Line meets parabola once: set equal, discriminant zero."
+   ],
+   "id": "sb-quadratics-b12",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "sb-quadratics-e1",
+   "skill": "sb-quadratics",
+   "level": 1,
+   "hints": [
+    "Put the negative number in parentheses before you square it."
+   ],
+   "points": 1,
+   "tags": [
+    "s_feval"
+   ],
+   "prompt": [
+    {
+     "md": "The function $f$ is defined by $f(x) = 2x^2 - 2x + 6$. What is the value of $f(-3)$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "30",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$2(9) + 6 + 6 = 30$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sb-quadratics-e2",
+   "skill": "sb-quadratics",
+   "level": 1,
+   "hints": [
+    "Find two numbers that multiply to -54 and add to 3."
+   ],
+   "points": 1,
+   "tags": [
+    "s_quad"
+   ],
+   "prompt": [
+    {
+     "md": "$x^2 + 3x - 54 = 0$\n\nWhat is the positive solution to the given equation?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "6",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "It factors as $(x - 6)(x + 9) = 0$, so $x = 6$ or $x = -9$. The positive one is **6**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sb-quadratics-e3",
+   "skill": "sb-quadratics",
+   "level": 2,
+   "hints": [
+    "The minimum happens at x = −b/(2a). The question asks for the value there, not for x."
+   ],
+   "points": 1,
+   "tags": [
+    "s_vert"
+   ],
+   "prompt": [
+    {
+     "md": "The function $g$ is defined by $g(x) = x^2 + 10x + 13$. What is the minimum value of $g(x)$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "-12",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The vertex is at $x = -5$, and $g(-5) = -12$. In vertex form, $g(x) = (x + 5)^2 - 12$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sb-quadratics-e4",
+   "skill": "sb-quadratics",
+   "level": 3,
+   "hints": [
+    "Exactly one real solution means the discriminant is zero."
+   ],
+   "points": 1,
+   "tags": [
+    "s_disc"
+   ],
+   "prompt": [
+    {
+     "md": "$4x^2 - 56x + c = 0$\n\nIn the given equation, $c$ is a constant. The equation has exactly one real solution. What is the value of $c$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "196",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$b^2 - 4ac = 0$ gives $3136 = 16c$, so $c = 196$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sb-quadratics-e5",
+   "skill": "sb-quadratics",
+   "level": 3,
+   "hints": [
+    "Set the two expressions for y equal, then use the discriminant."
+   ],
+   "points": 1,
+   "tags": [
+    "s_tan"
+   ],
+   "prompt": [
+    {
+     "md": "$y = x^2 + 8x + 6$\n\n$y = 4x + k$\n\nIn the given system, $k$ is a constant. The graphs of the equations intersect at exactly one point in the $xy$-plane. What is the value of $k$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "2",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$x^2 + 4x + (6 - k) = 0$ has one solution when $16 = 4(6 - k)$. So $6 - k = 4$ and $k = 2$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sb-quadratics-e6",
+   "skill": "sb-quadratics",
+   "level": 1,
+   "hints": [
+    "Put the negative number in parentheses before you square it."
+   ],
+   "points": 1,
+   "tags": [
+    "s_feval"
+   ],
+   "prompt": [
+    {
+     "md": "The function $f$ is defined by $f(x) = 2x^2 - 3x + 9$. What is the value of $f(-3)$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "36",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$2(9) + 9 + 9 = 36$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sb-quadratics-e7",
+   "skill": "sb-quadratics",
+   "level": 1,
+   "hints": [
+    "Find two numbers that multiply to -24 and add to 2."
+   ],
+   "points": 1,
+   "tags": [
+    "s_quad"
+   ],
+   "prompt": [
+    {
+     "md": "$x^2 + 2x - 24 = 0$\n\nWhat is the positive solution to the given equation?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "4",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "It factors as $(x - 4)(x + 6) = 0$, so $x = 4$ or $x = -6$. The positive one is **4**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sb-quadratics-e8",
+   "skill": "sb-quadratics",
+   "level": 2,
+   "hints": [
+    "The minimum happens at x = −b/(2a). The question asks for the value there, not for x."
+   ],
+   "points": 1,
+   "tags": [
+    "s_vert"
+   ],
+   "prompt": [
+    {
+     "md": "The function $g$ is defined by $g(x) = 2x^2 - 20x + 54$. What is the minimum value of $g(x)$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "4",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The vertex is at $x = 5$, and $g(5) = 4$. In vertex form, $g(x) = 2(x - 5)^2 + 4$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [
+  {
+   "id": "sb-quadratics-s-feval",
+   "skill": "sb-quadratics",
+   "level": 1,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_feval"
+   ],
+   "generator": "s_feval",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sb-quadratics-s-quad",
+   "skill": "sb-quadratics",
+   "level": 1,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_quad"
+   ],
+   "generator": "s_quad",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sb-quadratics-s-vert",
+   "skill": "sb-quadratics",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_vert"
+   ],
+   "generator": "s_vert",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sb-quadratics-s-disc",
+   "skill": "sb-quadratics",
+   "level": 3,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_disc"
+   ],
+   "generator": "s_disc",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sb-quadratics-s-tan",
+   "skill": "sb-quadratics",
+   "level": 3,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_tan"
+   ],
+   "generator": "s_tan",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "sb-quadratics-c1",
+   "skill": "sb-quadratics",
+   "kind": "basic",
+   "front": "Quadratic formula",
+   "back": "$x = \\frac{-b \\pm \\sqrt{b^2-4ac}}{2a}$",
+   "tags": []
+  },
+  {
+   "id": "sb-quadratics-c2",
+   "skill": "sb-quadratics",
+   "kind": "basic",
+   "front": "No real solutions",
+   "back": "$b^2 - 4ac < 0$",
+   "tags": []
+  },
+  {
+   "id": "sb-quadratics-c3",
+   "skill": "sb-quadratics",
+   "kind": "basic",
+   "front": "Sum of the solutions of $ax^2 + bx + c = 0$",
+   "back": "$-\\frac{b}{a}$",
+   "tags": []
+  },
+  {
+   "id": "sb-quadratics-c4",
+   "skill": "sb-quadratics",
+   "kind": "basic",
+   "front": "Product of the solutions",
+   "back": "$\\frac{c}{a}$",
+   "tags": []
+  },
+  {
+   "id": "sb-quadratics-c5",
+   "skill": "sb-quadratics",
+   "kind": "basic",
+   "front": "Vertex form",
+   "back": "$y = a(x-h)^2 + k$",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "$-3(-2) = -6$",
+   "right": "$-3(-2) = +6$, so $f(-2) = 14$.",
+   "why": "Giving the $x$ of the vertex when the question asks for the minimum value."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

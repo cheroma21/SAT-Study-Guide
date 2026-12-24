@@ -1,0 +1,577 @@
+{
+ "id": "nt-remainders",
+ "title": "GCF, LCM and remainders",
+ "summary": "Connect greatest common factor, least common multiple and remainders.",
+ "objectives": [
+  "Use GCF times LCM equals the product",
+  "Find a number from its remainders",
+  "Find the largest total that cannot be made"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# GCF, LCM and remainders\n\nEggs packed by the dozen leave 5 over, and packed by tens leave 3 over. How many eggs? Remainders turn a story like this into a short list to check.",
+   "id": "nt-remainders-b01",
+   "type": "text"
+  },
+  {
+   "md": "The **GCF** takes the smaller power of each prime and the **LCM** takes the larger. Between them they use up every prime in both numbers.",
+   "id": "nt-remainders-b02",
+   "type": "text"
+  },
+  {
+   "kind": "theorem",
+   "title": "GCF times LCM",
+   "md": "For positive integers $m$ and $n$, $\\gcd(m,n) \\cdot \\operatorname{lcm}(m,n) = mn$.",
+   "id": "nt-remainders-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "Two numbers have GCF 6 and LCM 90. One is 18. Find the other.",
+   "answer": "30",
+   "steps": [
+    {
+     "md": "$6 \\cdot 90 = 18n$"
+    },
+    {
+     "md": "$n = \\frac{540}{18} = 30$"
+    }
+   ],
+   "id": "nt-remainders-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "Find the least positive integer that leaves remainder 2 when divided by 5 and remainder 3 when divided by 7.",
+   "answer": "17",
+   "steps": [
+    {
+     "md": "Start with the larger divisor: 3, 10, 17, 24, …"
+    },
+    {
+     "md": "3 leaves 3 and 10 leaves 0 when divided by 5. 17 leaves 2."
+    },
+    {
+     "md": "The answer is 17. The next is 35 more."
+    }
+   ],
+   "id": "nt-remainders-b05",
+   "type": "example"
+  },
+  {
+   "question": "Two different primes are 11 and 13. What is their LCM?",
+   "explanation": "They share no factors, so the GCF is 1 and the LCM is the product.",
+   "options": [
+    {
+     "md": "143",
+     "correct": true,
+     "why": "They share no factors, so the GCF is 1 and the LCM is the product."
+    },
+    {
+     "md": "1",
+     "correct": false,
+     "why": "That is the GCF."
+    },
+    {
+     "md": "24",
+     "correct": false,
+     "why": "That is the sum."
+    }
+   ],
+   "id": "nt-remainders-b06",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Multiplying the divisors when they share a factor. Use the LCM.",
+   "id": "nt-remainders-b07",
+   "type": "callout"
+  },
+  {
+   "intro": "A number leaves remainder 1 when divided by 4 and by 6. Find the least one greater than 1.",
+   "lines": [
+    "One less than the number is a multiple of 4 and of 6.",
+    "$4 \\cdot 6 = 24$",
+    "The number is 25."
+   ],
+   "wrongIndex": 1,
+   "explanation": "Use the LCM, not the product. The LCM of 4 and 6 is 12, so the number is 13.",
+   "id": "nt-remainders-b08",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "nt-remainders-e1",
+    "nt-remainders-e4",
+    "nt-remainders-e7",
+    "nt-remainders-e2"
+   ],
+   "inline": [],
+   "id": "nt-remainders-b09",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "Boxes of $a$ and $b$ with no common factor: the greatest impossible total is $ab - a - b$.",
+   "id": "nt-remainders-b10",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "GCF times LCM equals the product.",
+    "List by the larger divisor, check with the smaller.",
+    "Answers repeat every LCM."
+   ],
+   "id": "nt-remainders-b11",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "nt-remainders-e1",
+   "skill": "nt-remainders",
+   "level": 1,
+   "hints": [
+    "For any two positive integers, GCF times LCM equals the product of the two integers."
+   ],
+   "points": 1,
+   "tags": [
+    "nt_gcdlcm"
+   ],
+   "prompt": [
+    {
+     "md": "Two positive integers have a greatest common factor of 3 and a least common multiple of 45. One of the integers is 9. What is the other?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "15",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$3 \\cdot 45 = 9 \\cdot n$, so $n = \\frac{135}{9} = 15$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "nt-remainders-e2",
+   "skill": "nt-remainders",
+   "level": 2,
+   "hints": [
+    "List numbers that leave remainder 1 when divided by 8, and check each one against 5."
+   ],
+   "points": 1,
+   "tags": [
+    "nt_rem"
+   ],
+   "prompt": [
+    {
+     "md": "What is the least positive integer that leaves a remainder of 3 when divided by 5 and a remainder of 1 when divided by 8?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "33",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "Numbers that leave remainder 1 on division by 8 are 1, 9, 17, and so on, going up by 8. The first one that also leaves remainder 3 on division by 5 is **33**. The next would be 40 later.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "nt-remainders-e3",
+   "skill": "nt-remainders",
+   "level": 3,
+   "hints": [
+    "Once you can make 5 totals in a row, you can make everything after them."
+   ],
+   "points": 1,
+   "tags": [
+    "nt_frob"
+   ],
+   "prompt": [
+    {
+     "md": "A shop sells muffins only in boxes of 5 and boxes of 7. What is the greatest number of muffins that cannot be bought exactly?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "23",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "muffins",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "5 and 7 have no common factor, so the greatest impossible total is $5 \\cdot 7 - 5 - 7 = 23$. After it, the next 5 totals in a row all work.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "nt-remainders-e4",
+   "skill": "nt-remainders",
+   "level": 1,
+   "hints": [
+    "For any two positive integers, GCF times LCM equals the product of the two integers."
+   ],
+   "points": 1,
+   "tags": [
+    "nt_gcdlcm"
+   ],
+   "prompt": [
+    {
+     "md": "Two positive integers have a greatest common factor of 11 and a least common multiple of 330. One of the integers is 55. What is the other?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "66",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$11 \\cdot 330 = 55 \\cdot n$, so $n = \\frac{3630}{55} = 66$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "nt-remainders-e5",
+   "skill": "nt-remainders",
+   "level": 2,
+   "hints": [
+    "List numbers that leave remainder 7 when divided by 9, and check each one against 7."
+   ],
+   "points": 1,
+   "tags": [
+    "nt_rem"
+   ],
+   "prompt": [
+    {
+     "md": "What is the least positive integer that leaves a remainder of 3 when divided by 7 and a remainder of 7 when divided by 9?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "52",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "Numbers that leave remainder 7 on division by 9 are 7, 16, 25, and so on, going up by 9. The first one that also leaves remainder 3 on division by 7 is **52**. The next would be 63 later.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "nt-remainders-e6",
+   "skill": "nt-remainders",
+   "level": 3,
+   "hints": [
+    "Once you can make 5 totals in a row, you can make everything after them."
+   ],
+   "points": 1,
+   "tags": [
+    "nt_frob"
+   ],
+   "prompt": [
+    {
+     "md": "A shop sells muffins only in boxes of 5 and boxes of 8. What is the greatest number of muffins that cannot be bought exactly?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "27",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "muffins",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "5 and 8 have no common factor, so the greatest impossible total is $5 \\cdot 8 - 5 - 8 = 27$. After it, the next 5 totals in a row all work.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "nt-remainders-e7",
+   "skill": "nt-remainders",
+   "level": 1,
+   "hints": [
+    "For any two positive integers, GCF times LCM equals the product of the two integers."
+   ],
+   "points": 1,
+   "tags": [
+    "nt_gcdlcm"
+   ],
+   "prompt": [
+    {
+     "md": "Two positive integers have a greatest common factor of 5 and a least common multiple of 100. One of the integers is 20. What is the other?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "25",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$5 \\cdot 100 = 20 \\cdot n$, so $n = \\frac{500}{20} = 25$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "nt-remainders-e8",
+   "skill": "nt-remainders",
+   "level": 2,
+   "hints": [
+    "List numbers that leave remainder 3 when divided by 8, and check each one against 5."
+   ],
+   "points": 1,
+   "tags": [
+    "nt_rem"
+   ],
+   "prompt": [
+    {
+     "md": "What is the least positive integer that leaves a remainder of 0 when divided by 5 and a remainder of 3 when divided by 8?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "35",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "Numbers that leave remainder 3 on division by 8 are 3, 11, 19, and so on, going up by 8. The first one that also leaves remainder 0 on division by 5 is **35**. The next would be 40 later.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [
+  {
+   "id": "nt-remainders-nt-gcdlcm",
+   "skill": "nt-remainders",
+   "level": 1,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "nt_gcdlcm"
+   ],
+   "generator": "nt_gcdlcm",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "nt-remainders-nt-rem",
+   "skill": "nt-remainders",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "nt_rem"
+   ],
+   "generator": "nt_rem",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "nt-remainders-nt-frob",
+   "skill": "nt-remainders",
+   "level": 3,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "nt_frob"
+   ],
+   "generator": "nt_frob",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "nt-remainders-c1",
+   "skill": "nt-remainders",
+   "kind": "basic",
+   "front": "$\\gcd(m,n) \\cdot \\operatorname{lcm}(m,n)$",
+   "back": "$mn$",
+   "tags": []
+  },
+  {
+   "id": "nt-remainders-c2",
+   "skill": "nt-remainders",
+   "kind": "basic",
+   "front": "Greatest total you cannot make from $a$ and $b$ (no common factor)",
+   "back": "$ab - a - b$",
+   "tags": []
+  },
+  {
+   "id": "nt-remainders-c3",
+   "skill": "nt-remainders",
+   "kind": "basic",
+   "front": "Test for divisibility by 11",
+   "back": "The alternating sum of the digits is a multiple of 11",
+   "tags": []
+  },
+  {
+   "id": "nt-remainders-c4",
+   "skill": "nt-remainders",
+   "kind": "basic",
+   "front": "Test for divisibility by 9",
+   "back": "The digit sum is a multiple of 9",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "$4 \\cdot 6 = 24$",
+   "right": "Use the LCM, not the product. The LCM of 4 and 6 is 12, so the number is 13.",
+   "why": "Multiplying the divisors when they share a factor. Use the LCM."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

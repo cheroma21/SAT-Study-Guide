@@ -1,0 +1,600 @@
+{
+ "id": "sa-systems",
+ "title": "Systems and inequalities",
+ "summary": "Solve systems and tell when there are no or infinitely many solutions.",
+ "objectives": [
+  "Solve by elimination",
+  "Use the no-solution condition",
+  "Match coefficients for infinitely many solutions",
+  "Round correctly in context"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Systems and inequalities\n\nA system with a mystery constant and “no solution” looks hard. It takes one comparison.",
+   "id": "sa-systems-b01",
+   "type": "text"
+  },
+  {
+   "md": "Two lines can **cross once**, **never meet** (parallel), or **be the same line**. The coefficients tell you which.",
+   "id": "sa-systems-b02",
+   "type": "text"
+  },
+  {
+   "kind": "theorem",
+   "title": "How many solutions",
+   "md": "None: same slope, different intercepts. Infinitely many: the equations are multiples of each other. One: different slopes.",
+   "id": "sa-systems-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "$2x - 3y = 5$ and $kx - 6y = 1$ have no solution. Find $k$.",
+   "answer": "4",
+   "steps": [
+    {
+     "md": "The $y$ coefficient doubled, from $-3$ to $-6$."
+    },
+    {
+     "md": "So $k$ is double 2."
+    },
+    {
+     "md": "The constants did not double, so the lines are parallel and distinct."
+    }
+   ],
+   "id": "sa-systems-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "$3(2x + 5) = px + q$ is true for all $x$. Find $p + q$.",
+   "answer": "21",
+   "steps": [
+    {
+     "md": "Left side: $6x + 15$."
+    },
+    {
+     "md": "$p = 6$, $q = 15$"
+    }
+   ],
+   "id": "sa-systems-b05",
+   "type": "example"
+  },
+  {
+   "question": "How many solutions does $x + 2 = x + 5$ have?",
+   "explanation": "Subtract $x$ and you get $2 = 5$.",
+   "options": [
+    {
+     "md": "None",
+     "correct": true,
+     "why": "Subtract $x$ and you get $2 = 5$."
+    },
+    {
+     "md": "One",
+     "correct": false,
+     "why": "The $x$ terms cancel."
+    },
+    {
+     "md": "Infinitely many",
+     "correct": false,
+     "why": "That needs a true statement."
+    }
+   ],
+   "id": "sa-systems-b06",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Stopping at $x$ when the question asks for $x + y$.",
+   "id": "sa-systems-b07",
+   "type": "callout"
+  },
+  {
+   "intro": "A club has \\$200. The room costs \\$50 and food is \\$12 a guest. Find the most guests.",
+   "lines": [
+    "$50 + 12g \\le 200$",
+    "$g \\le 12.5$",
+    "Round to 13 guests."
+   ],
+   "wrongIndex": 2,
+   "explanation": "13 guests would cost \\$206. Round down to 12.",
+   "id": "sa-systems-b08",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "sa-systems-e1",
+    "sa-systems-e2",
+    "sa-systems-e5",
+    "sa-systems-e6"
+   ],
+   "inline": [],
+   "id": "sa-systems-b09",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "Add or subtract the equations first. Sometimes the question’s answer falls right out.",
+   "id": "sa-systems-b10",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Eliminate a variable.",
+    "No solution: parallel.",
+    "Infinitely many: identical."
+   ],
+   "id": "sa-systems-b11",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "sa-systems-e1",
+   "skill": "sa-systems",
+   "level": 2,
+   "hints": [
+    "Scale one equation so a variable cancels when you add or subtract."
+   ],
+   "points": 1,
+   "tags": [
+    "s_sys"
+   ],
+   "prompt": [
+    {
+     "md": "$5x + 3y = -22$\n\n$3x - 3y = -18$\n\nThe solution to the given system of equations is $(x, y)$. What is the value of $x + y$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "-4",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "Eliminating a variable gives $x = -5$ and $y = 1$. So $x + y = -4$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sa-systems-e2",
+   "skill": "sa-systems",
+   "level": 2,
+   "hints": [
+    "Write an inequality, then think about which way to round."
+   ],
+   "points": 1,
+   "tags": [
+    "s_ineq"
+   ],
+   "prompt": [
+    {
+     "md": "A club has \\$249 to spend on a party. The room costs \\$40, and food costs \\$13 per guest. What is the greatest number of guests the club can afford?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "16",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$40 + 13g \\le 249$ gives $g \\le 16.08$. Guests come in whole numbers, so the greatest is **16**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sa-systems-e3",
+   "skill": "sa-systems",
+   "level": 3,
+   "hints": [
+    "No solution means parallel lines: same slope, different intercepts."
+   ],
+   "points": 1,
+   "tags": [
+    "s_nosol"
+   ],
+   "prompt": [
+    {
+     "md": "$2x - 2y = 3$\n\n$kx - 4y = 11$\n\nIn the given system, $k$ is a constant. The system has no solution. What is the value of $k$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "4",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The $y$ coefficient is multiplied by 2, so the $x$ coefficient must be too: $k = 2 \\cdot 2 = 4$. The constants are not in that ratio ($3 \\cdot 2 \\ne 11$), so the lines never meet.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sa-systems-e4",
+   "skill": "sa-systems",
+   "level": 3,
+   "hints": [
+    "Infinitely many solutions means both sides are the same expression."
+   ],
+   "points": 1,
+   "tags": [
+    "s_inf"
+   ],
+   "prompt": [
+    {
+     "md": "$5(7x + 9) = px + q$\n\nIn the given equation, $p$ and $q$ are constants. The equation has infinitely many solutions. What is the value of $p + q$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "80",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The left side is $35x + 45$. Both sides must match, so $p = 35$, $q = 45$ and $p + q = 80$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sa-systems-e5",
+   "skill": "sa-systems",
+   "level": 2,
+   "hints": [
+    "Scale one equation so a variable cancels when you add or subtract."
+   ],
+   "points": 1,
+   "tags": [
+    "s_sys"
+   ],
+   "prompt": [
+    {
+     "md": "$2x + 3y = 16$\n\n$x - y = -7$\n\nThe solution to the given system of equations is $(x, y)$. What is the value of $x + y$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "5",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "Eliminating a variable gives $x = -1$ and $y = 6$. So $x + y = 5$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sa-systems-e6",
+   "skill": "sa-systems",
+   "level": 2,
+   "hints": [
+    "Write an inequality, then think about which way to round."
+   ],
+   "points": 1,
+   "tags": [
+    "s_ineq"
+   ],
+   "prompt": [
+    {
+     "md": "A club has \\$192 to spend on a party. The room costs \\$30, and food costs \\$8 per guest. What is the greatest number of guests the club can afford?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "20",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$30 + 8g \\le 192$ gives $g \\le 20.25$. Guests come in whole numbers, so the greatest is **20**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sa-systems-e7",
+   "skill": "sa-systems",
+   "level": 3,
+   "hints": [
+    "No solution means parallel lines: same slope, different intercepts."
+   ],
+   "points": 1,
+   "tags": [
+    "s_nosol"
+   ],
+   "prompt": [
+    {
+     "md": "$3x - 5y = 9$\n\n$kx - 15y = 32$\n\nIn the given system, $k$ is a constant. The system has no solution. What is the value of $k$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "9",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The $y$ coefficient is multiplied by 3, so the $x$ coefficient must be too: $k = 3 \\cdot 3 = 9$. The constants are not in that ratio ($9 \\cdot 3 \\ne 32$), so the lines never meet.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sa-systems-e8",
+   "skill": "sa-systems",
+   "level": 3,
+   "hints": [
+    "Infinitely many solutions means both sides are the same expression."
+   ],
+   "points": 1,
+   "tags": [
+    "s_inf"
+   ],
+   "prompt": [
+    {
+     "md": "$4(4x + 8) = px + q$\n\nIn the given equation, $p$ and $q$ are constants. The equation has infinitely many solutions. What is the value of $p + q$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "48",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The left side is $16x + 32$. Both sides must match, so $p = 16$, $q = 32$ and $p + q = 48$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [
+  {
+   "id": "sa-systems-s-sys",
+   "skill": "sa-systems",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_sys"
+   ],
+   "generator": "s_sys",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sa-systems-s-nosol",
+   "skill": "sa-systems",
+   "level": 3,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_nosol"
+   ],
+   "generator": "s_nosol",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sa-systems-s-inf",
+   "skill": "sa-systems",
+   "level": 3,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_inf"
+   ],
+   "generator": "s_inf",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sa-systems-s-ineq",
+   "skill": "sa-systems",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_ineq"
+   ],
+   "generator": "s_ineq",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "sa-systems-c1",
+   "skill": "sa-systems",
+   "kind": "basic",
+   "front": "No solution",
+   "back": "Same slope, different intercepts",
+   "tags": []
+  },
+  {
+   "id": "sa-systems-c2",
+   "skill": "sa-systems",
+   "kind": "basic",
+   "front": "Infinitely many solutions",
+   "back": "Both sides are the same expression",
+   "tags": []
+  },
+  {
+   "id": "sa-systems-c3",
+   "skill": "sa-systems",
+   "kind": "basic",
+   "front": "Dividing an inequality by a negative",
+   "back": "Flips the sign",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "Round to 13 guests.",
+   "right": "13 guests would cost \\$206. Round down to 12.",
+   "why": "Stopping at $x$ when the question asks for $x + y$."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

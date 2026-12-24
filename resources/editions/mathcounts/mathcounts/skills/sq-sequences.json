@@ -1,0 +1,611 @@
+{
+ "id": "sq-sequences",
+ "title": "Sequences and series",
+ "summary": "Find far-off terms and add long lists quickly.",
+ "objectives": [
+  "Find any term of an arithmetic sequence",
+  "Add an arithmetic series",
+  "Add an infinite geometric series",
+  "Telescope a sum of fractions"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Sequences and series\n\nAdd every whole number from 1 to 100. Pair the ends, 1 with 100 and 2 with 99, and you need one multiplication.",
+   "id": "sq-sequences-b01",
+   "type": "text"
+  },
+  {
+   "md": "An arithmetic sum is **how many terms** times **the average of the first and last**.",
+   "id": "sq-sequences-b02",
+   "type": "text"
+  },
+  {
+   "kind": "theorem",
+   "title": "Infinite geometric series",
+   "md": "$a + ar + ar^2 + \\cdots = \\frac{a}{1-r}$ when $|r| < 1$.",
+   "id": "sq-sequences-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "Add $4 + 7 + 10 + \\cdots + 61$.",
+   "answer": "650",
+   "steps": [
+    {
+     "md": "Terms: $\\frac{61-4}{3} + 1 = 20$."
+    },
+    {
+     "md": "Average: $\\frac{4 + 61}{2} = 32.5$."
+    },
+    {
+     "md": "$20 \\cdot 32.5 = 650$"
+    }
+   ],
+   "id": "sq-sequences-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "Find $\\frac{1}{1 \\cdot 2} + \\frac{1}{2 \\cdot 3} + \\cdots + \\frac{1}{9 \\cdot 10}$.",
+   "answer": "$\\frac{9}{10}$",
+   "steps": [
+    {
+     "md": "$\\frac{1}{m(m+1)} = \\frac1m - \\frac{1}{m+1}$"
+    },
+    {
+     "md": "Everything cancels except the first and last pieces."
+    },
+    {
+     "md": "$1 - \\frac{1}{10} = \\frac{9}{10}$"
+    }
+   ],
+   "id": "sq-sequences-b05",
+   "type": "example"
+  },
+  {
+   "question": "Which value does $\\frac12 + \\frac14 + \\frac18 + \\cdots$ reach?",
+   "explanation": "$\\frac{1/2}{1 - 1/2} = 1$",
+   "options": [
+    {
+     "md": "1",
+     "correct": true,
+     "why": "$\\frac{1/2}{1 - 1/2} = 1$"
+    },
+    {
+     "md": "It grows forever",
+     "correct": false,
+     "why": "Each term halves what is left before 1."
+    },
+    {
+     "md": "$\\frac78$",
+     "correct": false,
+     "why": "That is only the first three terms."
+    }
+   ],
+   "id": "sq-sequences-b06",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Counting steps instead of terms. Always add 1.",
+   "id": "sq-sequences-b07",
+   "type": "callout"
+  },
+  {
+   "intro": "How many terms are in 5, 8, 11, …, 50?",
+   "lines": [
+    "$50 - 5 = 45$",
+    "$45 \\div 3 = 15$ steps",
+    "So there are 15 terms."
+   ],
+   "wrongIndex": 2,
+   "explanation": "15 steps connect 16 terms. Add 1.",
+   "id": "sq-sequences-b08",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "sq-sequences-e1",
+    "sq-sequences-e5",
+    "sq-sequences-e2",
+    "sq-sequences-e6"
+   ],
+   "inline": [],
+   "id": "sq-sequences-b09",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "If a sum of fractions has products in the denominators, try to telescope it.",
+   "id": "sq-sequences-b10",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Terms are steps plus 1.",
+    "Sum is count times average.",
+    "Telescoping leaves only the ends."
+   ],
+   "id": "sq-sequences-b11",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "sq-sequences-e1",
+   "skill": "sq-sequences",
+   "level": 1,
+   "hints": [
+    "How many steps are there from term 4 to term 9?"
+   ],
+   "points": 1,
+   "tags": [
+    "sq_nth"
+   ],
+   "prompt": [
+    {
+     "md": "In an arithmetic sequence, term 4 is 15 and term 9 is 30. What is term 31?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "96",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "5 steps add 15, so each step adds 3. Term 31 is $15 + 27 \\cdot 3 = 96$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sq-sequences-e2",
+   "skill": "sq-sequences",
+   "level": 2,
+   "hints": [
+    "Count the terms, then multiply by the average of the first and last."
+   ],
+   "points": 1,
+   "tags": [
+    "sq_sum"
+   ],
+   "prompt": [
+    {
+     "md": "What is the value of the sum $8 + 12 + 16 + \\cdots + 100$, where each term is 4 more than the one before?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "1296",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "There are $\\frac{100 - 8}{4} + 1 = 24$ terms with average $\\frac{8 + 100}{2}$. The sum is **1296**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sq-sequences-e3",
+   "skill": "sq-sequences",
+   "level": 3,
+   "hints": [
+    "Call the sum S. What does multiplying S by the ratio do?"
+   ],
+   "points": 1,
+   "tags": [
+    "sq_geo"
+   ],
+   "prompt": [
+    {
+     "md": "What is the sum of the infinite geometric series with first term 3 and common ratio $\\frac{1}{2}$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "6",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$S = \\frac{a}{1-r} = \\frac{3}{1 - 1/2} = 6$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sq-sequences-e4",
+   "skill": "sq-sequences",
+   "level": 3,
+   "hints": [
+    "Each term splits into a difference of two unit fractions."
+   ],
+   "points": 1,
+   "tags": [
+    "sq_tele"
+   ],
+   "prompt": [
+    {
+     "md": "What is the value of $\\frac{1}{4 \\cdot 5} + \\frac{1}{5 \\cdot 6} + \\cdots + \\frac{1}{29 \\cdot 30}$? Express your answer as a common fraction.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "13/60",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "reducedFraction",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$\\frac{1}{m(m+1)} = \\frac1m - \\frac1{m+1}$, so everything cancels except $\\frac{1}{4} - \\frac{1}{30} = \\frac{13}{60}$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sq-sequences-e5",
+   "skill": "sq-sequences",
+   "level": 1,
+   "hints": [
+    "How many steps are there from term 3 to term 6?"
+   ],
+   "points": 1,
+   "tags": [
+    "sq_nth"
+   ],
+   "prompt": [
+    {
+     "md": "In an arithmetic sequence, term 3 is 20 and term 6 is 35. What is term 21?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "110",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "3 steps add 15, so each step adds 5. Term 21 is $20 + 18 \\cdot 5 = 110$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sq-sequences-e6",
+   "skill": "sq-sequences",
+   "level": 2,
+   "hints": [
+    "Count the terms, then multiply by the average of the first and last."
+   ],
+   "points": 1,
+   "tags": [
+    "sq_sum"
+   ],
+   "prompt": [
+    {
+     "md": "What is the value of the sum $3 + 6 + 9 + \\cdots + 90$, where each term is 3 more than the one before?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "1395",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "There are $\\frac{90 - 3}{3} + 1 = 30$ terms with average $\\frac{3 + 90}{2}$. The sum is **1395**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sq-sequences-e7",
+   "skill": "sq-sequences",
+   "level": 3,
+   "hints": [
+    "Call the sum S. What does multiplying S by the ratio do?"
+   ],
+   "points": 1,
+   "tags": [
+    "sq_geo"
+   ],
+   "prompt": [
+    {
+     "md": "What is the sum of the infinite geometric series with first term 8 and common ratio $\\frac{1}{3}$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "12",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$S = \\frac{a}{1-r} = \\frac{8}{1 - 1/3} = 12$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sq-sequences-e8",
+   "skill": "sq-sequences",
+   "level": 3,
+   "hints": [
+    "Each term splits into a difference of two unit fractions."
+   ],
+   "points": 1,
+   "tags": [
+    "sq_tele"
+   ],
+   "prompt": [
+    {
+     "md": "What is the value of $\\frac{1}{2 \\cdot 3} + \\frac{1}{3 \\cdot 4} + \\cdots + \\frac{1}{27 \\cdot 28}$? Express your answer as a common fraction.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "13/28",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "reducedFraction",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$\\frac{1}{m(m+1)} = \\frac1m - \\frac1{m+1}$, so everything cancels except $\\frac{1}{2} - \\frac{1}{28} = \\frac{13}{28}$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [
+  {
+   "id": "sq-sequences-sq-nth",
+   "skill": "sq-sequences",
+   "level": 1,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "sq_nth"
+   ],
+   "generator": "sq_nth",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sq-sequences-sq-sum",
+   "skill": "sq-sequences",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "sq_sum"
+   ],
+   "generator": "sq_sum",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sq-sequences-sq-geo",
+   "skill": "sq-sequences",
+   "level": 3,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "sq_geo"
+   ],
+   "generator": "sq_geo",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sq-sequences-sq-tele",
+   "skill": "sq-sequences",
+   "level": 3,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "sq_tele"
+   ],
+   "generator": "sq_tele",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "sq-sequences-c1",
+   "skill": "sq-sequences",
+   "kind": "basic",
+   "front": "Sum of an arithmetic series",
+   "back": "Number of terms times the average of the ends",
+   "tags": []
+  },
+  {
+   "id": "sq-sequences-c2",
+   "skill": "sq-sequences",
+   "kind": "basic",
+   "front": "Infinite geometric series",
+   "back": "$\\frac{a}{1-r}$ for $|r| < 1$",
+   "tags": []
+  },
+  {
+   "id": "sq-sequences-c3",
+   "skill": "sq-sequences",
+   "kind": "basic",
+   "front": "$1^2 + 2^2 + \\cdots + n^2$",
+   "back": "$\\frac{n(n+1)(2n+1)}{6}$",
+   "tags": []
+  },
+  {
+   "id": "sq-sequences-c4",
+   "skill": "sq-sequences",
+   "kind": "basic",
+   "front": "$1^3 + 2^3 + \\cdots + n^3$",
+   "back": "$\\left(\\frac{n(n+1)}{2}\\right)^2$",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "So there are 15 terms.",
+   "right": "15 steps connect 16 terms. Add 1.",
+   "why": "Counting steps instead of terms. Always add 1."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

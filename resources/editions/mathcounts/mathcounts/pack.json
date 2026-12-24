@@ -1,0 +1,1765 @@
+{
+ "schema": 1,
+ "id": "mathcounts",
+ "title": "MathCounts",
+ "subject": "Competition math",
+ "language": "en",
+ "icon": "math",
+ "hue": 0.02,
+ "created": "2026-12-24T12:00:00.000Z",
+ "updated": "2026-12-24T12:00:00.000Z",
+ "guidance": "This course prepares a middle school student for MathCounts. Keep answers exact: common fractions in lowest terms, simplified radicals, π left as π. Prefer short, clever solutions over long computation, and name the idea that makes the problem fast. Sprint and Countdown problems must be doable without a calculator. Write original problems. Never copy published competition problems.",
+ "goalKind": "entranceExam",
+ "exam": {
+  "title": "MathCounts competition",
+  "durationMinutes": 40,
+  "totalPoints": 46,
+  "aids": "No calculator in the Sprint and Countdown Rounds. Calculator allowed in the Target and Team Rounds.",
+  "notes": "Exact answers. Fractions in lowest terms, radicals simplified, π left in the answer."
+ },
+ "units": [
+  {
+   "id": "nt",
+   "title": "Number theory",
+   "summary": "Factors, remainders and digits",
+   "skillIDs": [
+    "nt-factors",
+    "nt-remainders",
+    "nt-digits"
+   ]
+  },
+  {
+   "id": "ct",
+   "title": "Counting",
+   "summary": "Arrangements, choices and cases",
+   "skillIDs": [
+    "ct-arrange",
+    "ct-choose",
+    "ct-cases"
+   ]
+  },
+  {
+   "id": "pr",
+   "title": "Probability",
+   "summary": "From dice to areas",
+   "skillIDs": [
+    "pr-count",
+    "pr-beyond"
+   ]
+  },
+  {
+   "id": "al",
+   "title": "Algebra",
+   "summary": "Equations and identities",
+   "skillIDs": [
+    "al-equations",
+    "al-identities"
+   ]
+  },
+  {
+   "id": "ge",
+   "title": "Geometry",
+   "summary": "Triangles, circles, coordinates and solids",
+   "skillIDs": [
+    "ge-triangles",
+    "ge-circles",
+    "ge-coordinates",
+    "ge-solids"
+   ]
+  },
+  {
+   "id": "sq",
+   "title": "Sequences and data",
+   "summary": "Patterns, sums and averages",
+   "skillIDs": [
+    "sq-sequences",
+    "sq-data"
+   ]
+  },
+  {
+   "id": "rt",
+   "title": "Rates and percents",
+   "summary": "Ratios, mixtures and motion",
+   "skillIDs": [
+    "rt-percents",
+    "rt-rates"
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": "nt-factors",
+   "unit": "nt",
+   "title": "Counting factors",
+   "summary": "Use prime factorization to count, filter and add the factors of a number.",
+   "objectives": [
+    "Count the factors of an integer",
+    "Count factors that are perfect squares",
+    "Add all the factors of an integer"
+   ],
+   "prerequisites": [],
+   "weight": 8,
+   "minutes": 25,
+   "order": 0,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 3,
+    "cards": 4,
+    "decks": 0
+   }
+  },
+  {
+   "id": "nt-remainders",
+   "unit": "nt",
+   "title": "GCF, LCM and remainders",
+   "summary": "Connect greatest common factor, least common multiple and remainders.",
+   "objectives": [
+    "Use GCF times LCM equals the product",
+    "Find a number from its remainders",
+    "Find the largest total that cannot be made"
+   ],
+   "prerequisites": [],
+   "weight": 8,
+   "minutes": 25,
+   "order": 1,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 3,
+    "cards": 4,
+    "decks": 0
+   }
+  },
+  {
+   "id": "nt-digits",
+   "unit": "nt",
+   "title": "Digits, cycles and bases",
+   "summary": "Find units digits of huge powers, trailing zeros of factorials and values in other bases.",
+   "objectives": [
+    "Use cycles of units digits",
+    "Count trailing zeros of a factorial",
+    "Convert between bases"
+   ],
+   "prerequisites": [],
+   "weight": 7,
+   "minutes": 25,
+   "order": 2,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 12,
+    "exercises": 8,
+    "templates": 3,
+    "cards": 4,
+    "decks": 0
+   }
+  },
+  {
+   "id": "ct-arrange",
+   "unit": "ct",
+   "title": "Arrangements",
+   "summary": "Count orders, handle repeated letters and keep people together or apart.",
+   "objectives": [
+    "Count arrangements with factorials",
+    "Divide out repeated items",
+    "Count seatings with restrictions"
+   ],
+   "prerequisites": [],
+   "weight": 7,
+   "minutes": 25,
+   "order": 3,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 2,
+    "cards": 4,
+    "decks": 0
+   }
+  },
+  {
+   "id": "ct-choose",
+   "unit": "ct",
+   "title": "Choosing groups and paths",
+   "summary": "Use combinations for teams, handshakes, grid paths and rectangles.",
+   "objectives": [
+    "Count unordered selections",
+    "Combine independent choices",
+    "Turn paths and rectangles into choices"
+   ],
+   "prerequisites": [],
+   "weight": 10,
+   "minutes": 25,
+   "order": 4,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 4,
+    "cards": 4,
+    "decks": 0
+   }
+  },
+  {
+   "id": "ct-cases",
+   "unit": "ct",
+   "title": "Overlaps and dividers",
+   "summary": "Correct for double counting and share out identical items.",
+   "objectives": [
+    "Use inclusion and exclusion for two sets",
+    "Use dividers for identical items"
+   ],
+   "prerequisites": [],
+   "weight": 7,
+   "minutes": 25,
+   "order": 5,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 2,
+    "cards": 3,
+    "decks": 0
+   }
+  },
+  {
+   "id": "pr-count",
+   "unit": "pr",
+   "title": "Counting outcomes",
+   "summary": "Find probabilities by counting equally likely outcomes.",
+   "objectives": [
+    "Count favorable and total outcomes",
+    "Work without replacement",
+    "Give answers as reduced fractions"
+   ],
+   "prerequisites": [],
+   "weight": 8,
+   "minutes": 25,
+   "order": 6,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 12,
+    "exercises": 8,
+    "templates": 3,
+    "cards": 3,
+    "decks": 0
+   }
+  },
+  {
+   "id": "pr-beyond",
+   "unit": "pr",
+   "title": "At least, at most and areas",
+   "summary": "Use complements, “at most” differences and geometric probability.",
+   "objectives": [
+    "Use the complement",
+    "Count “the greatest is exactly k”",
+    "Turn a probability into an area"
+   ],
+   "prerequisites": [],
+   "weight": 8,
+   "minutes": 25,
+   "order": 7,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 12,
+    "exercises": 8,
+    "templates": 3,
+    "cards": 3,
+    "decks": 0
+   }
+  },
+  {
+   "id": "al-equations",
+   "unit": "al",
+   "title": "Equations from words",
+   "summary": "Turn stories, new symbols and consecutive integers into quick equations.",
+   "objectives": [
+    "Compare two situations to eliminate a variable",
+    "Follow a made-up operation",
+    "Use the middle of consecutive integers"
+   ],
+   "prerequisites": [],
+   "weight": 7,
+   "minutes": 25,
+   "order": 8,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 3,
+    "cards": 3,
+    "decks": 0
+   }
+  },
+  {
+   "id": "al-identities",
+   "unit": "al",
+   "title": "Identities that save time",
+   "summary": "Find the value of an expression without solving for the variables.",
+   "objectives": [
+    "Use the square of a sum",
+    "Use the sum and product of solutions",
+    "Factor by adding a constant"
+   ],
+   "prerequisites": [],
+   "weight": 9,
+   "minutes": 25,
+   "order": 9,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 4,
+    "cards": 4,
+    "decks": 0
+   }
+  },
+  {
+   "id": "ge-triangles",
+   "unit": "ge",
+   "title": "Triangle areas",
+   "summary": "Use right triangles, Heron’s formula and the inradius.",
+   "objectives": [
+    "Recognize common right triangles",
+    "Find an area from three sides",
+    "Find the radius of an inscribed circle"
+   ],
+   "prerequisites": [],
+   "weight": 9,
+   "minutes": 25,
+   "order": 10,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 12,
+    "exercises": 8,
+    "templates": 3,
+    "cards": 4,
+    "decks": 0
+   }
+  },
+  {
+   "id": "ge-circles",
+   "unit": "ge",
+   "title": "Polygons and sectors",
+   "summary": "Work with angles of polygons and slices of circles.",
+   "objectives": [
+    "Use exterior angles",
+    "Count diagonals",
+    "Find arc lengths and sector areas"
+   ],
+   "prerequisites": [],
+   "weight": 6,
+   "minutes": 25,
+   "order": 11,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 2,
+    "cards": 4,
+    "decks": 0
+   }
+  },
+  {
+   "id": "ge-coordinates",
+   "unit": "ge",
+   "title": "Coordinates and similarity",
+   "summary": "Find areas on a grid and scale areas between similar figures.",
+   "objectives": [
+    "Find the area of a triangle from its vertices",
+    "Scale areas by the square of the ratio"
+   ],
+   "prerequisites": [],
+   "weight": 7,
+   "minutes": 25,
+   "order": 12,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 12,
+    "exercises": 8,
+    "templates": 2,
+    "cards": 3,
+    "decks": 0
+   }
+  },
+  {
+   "id": "ge-solids",
+   "unit": "ge",
+   "title": "Boxes and diagonals",
+   "summary": "Find volumes from face areas and lengths through space.",
+   "objectives": [
+    "Find a volume from three face areas",
+    "Find a space diagonal"
+   ],
+   "prerequisites": [],
+   "weight": 6,
+   "minutes": 25,
+   "order": 13,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 2,
+    "cards": 4,
+    "decks": 0
+   }
+  },
+  {
+   "id": "sq-sequences",
+   "unit": "sq",
+   "title": "Sequences and series",
+   "summary": "Find far-off terms and add long lists quickly.",
+   "objectives": [
+    "Find any term of an arithmetic sequence",
+    "Add an arithmetic series",
+    "Add an infinite geometric series",
+    "Telescope a sum of fractions"
+   ],
+   "prerequisites": [],
+   "weight": 9,
+   "minutes": 25,
+   "order": 14,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 4,
+    "cards": 4,
+    "decks": 0
+   }
+  },
+  {
+   "id": "sq-data",
+   "unit": "sq",
+   "title": "Averages and data",
+   "summary": "Turn means into totals and build lists with a given median and mode.",
+   "objectives": [
+    "Convert between mean and total",
+    "Build an extreme list from its statistics"
+   ],
+   "prerequisites": [],
+   "weight": 6,
+   "minutes": 25,
+   "order": 15,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 2,
+    "cards": 2,
+    "decks": 0
+   }
+  },
+  {
+   "id": "rt-percents",
+   "unit": "rt",
+   "title": "Ratios, percents and mixtures",
+   "summary": "Use parts, multipliers and the ingredient that stays the same.",
+   "objectives": [
+    "Use ratio parts",
+    "Chain percent changes",
+    "Solve dilution problems"
+   ],
+   "prerequisites": [],
+   "weight": 8,
+   "minutes": 25,
+   "order": 16,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 3,
+    "cards": 3,
+    "decks": 0
+   }
+  },
+  {
+   "id": "rt-rates",
+   "unit": "rt",
+   "title": "Work, speed and clocks",
+   "summary": "Add rates, average speeds correctly and find clock angles.",
+   "objectives": [
+    "Combine work rates",
+    "Find average speed over a round trip",
+    "Find the angle between clock hands"
+   ],
+   "prerequisites": [],
+   "weight": 9,
+   "minutes": 25,
+   "order": 17,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 4,
+    "cards": 4,
+    "decks": 0
+   }
+  }
+ ],
+ "blueprint": {
+  "durationMinutes": 40,
+  "totalPoints": 46,
+  "sections": [
+   {
+    "title": "Number theory",
+    "skillIDs": [
+     "nt-factors",
+     "nt-remainders",
+     "nt-digits"
+    ],
+    "count": 4,
+    "minLevel": 1,
+    "maxLevel": 3,
+    "pointsEach": 1
+   },
+   {
+    "title": "Counting",
+    "skillIDs": [
+     "ct-arrange",
+     "ct-choose",
+     "ct-cases"
+    ],
+    "count": 4,
+    "minLevel": 1,
+    "maxLevel": 3,
+    "pointsEach": 1
+   },
+   {
+    "title": "Probability",
+    "skillIDs": [
+     "pr-count",
+     "pr-beyond"
+    ],
+    "count": 4,
+    "minLevel": 1,
+    "maxLevel": 3,
+    "pointsEach": 1
+   },
+   {
+    "title": "Algebra",
+    "skillIDs": [
+     "al-equations",
+     "al-identities"
+    ],
+    "count": 4,
+    "minLevel": 1,
+    "maxLevel": 3,
+    "pointsEach": 1
+   },
+   {
+    "title": "Geometry",
+    "skillIDs": [
+     "ge-triangles",
+     "ge-circles",
+     "ge-coordinates",
+     "ge-solids"
+    ],
+    "count": 4,
+    "minLevel": 1,
+    "maxLevel": 3,
+    "pointsEach": 1
+   },
+   {
+    "title": "Sequences and data",
+    "skillIDs": [
+     "sq-sequences",
+     "sq-data"
+    ],
+    "count": 4,
+    "minLevel": 1,
+    "maxLevel": 3,
+    "pointsEach": 1
+   },
+   {
+    "title": "Rates and percents",
+    "skillIDs": [
+     "rt-percents",
+     "rt-rates"
+    ],
+    "count": 4,
+    "minLevel": 1,
+    "maxLevel": 3,
+    "pointsEach": 1
+   }
+  ],
+  "rounds": [
+   {
+    "id": "sprint",
+    "title": "Sprint Round",
+    "summary": "30 problems in 40 minutes, easiest first. No calculator.",
+    "instructions": "No calculator. Each problem is worth 1 point. There is no penalty for a wrong answer, so leave nothing blank.",
+    "segments": [
+     {
+      "title": "Sprint",
+      "seconds": 2400,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 12,
+        "minLevel": 1,
+        "maxLevel": 1,
+        "pointsEach": 1
+       },
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 10,
+        "minLevel": 2,
+        "maxLevel": 2,
+        "pointsEach": 1
+       },
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 8,
+        "minLevel": 3,
+        "maxLevel": 3,
+        "pointsEach": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "target",
+    "title": "Target Round",
+    "summary": "4 pairs of problems, 6 minutes a pair. Calculator allowed.",
+    "instructions": "You may use a calculator. Each problem is worth 2 points. Once a pair is finished you cannot go back to it.",
+    "segments": [
+     {
+      "title": "Pair 1",
+      "seconds": 360,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 2,
+        "maxLevel": 2,
+        "pointsEach": 2
+       },
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 3,
+        "maxLevel": 3,
+        "pointsEach": 2
+       }
+      ]
+     },
+     {
+      "title": "Pair 2",
+      "seconds": 360,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 2,
+        "maxLevel": 2,
+        "pointsEach": 2
+       },
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 3,
+        "maxLevel": 3,
+        "pointsEach": 2
+       }
+      ]
+     },
+     {
+      "title": "Pair 3",
+      "seconds": 360,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 2,
+        "maxLevel": 2,
+        "pointsEach": 2
+       },
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 3,
+        "maxLevel": 3,
+        "pointsEach": 2
+       }
+      ]
+     },
+     {
+      "title": "Pair 4",
+      "seconds": 360,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 2,
+        "maxLevel": 2,
+        "pointsEach": 2
+       },
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 3,
+        "maxLevel": 3,
+        "pointsEach": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "individual",
+    "title": "Full individual score",
+    "summary": "Sprint and Target back to back, scored out of 46.",
+    "instructions": "Sprint first with no calculator, then the four Target pairs with one. The score is out of 46, as in a real competition.",
+    "segments": [
+     {
+      "title": "Sprint",
+      "seconds": 2400,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 12,
+        "minLevel": 1,
+        "maxLevel": 1,
+        "pointsEach": 1
+       },
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 10,
+        "minLevel": 2,
+        "maxLevel": 2,
+        "pointsEach": 1
+       },
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 8,
+        "minLevel": 3,
+        "maxLevel": 3,
+        "pointsEach": 1
+       }
+      ]
+     },
+     {
+      "title": "Target pair 1",
+      "seconds": 360,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 2,
+        "maxLevel": 2,
+        "pointsEach": 2
+       },
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 3,
+        "maxLevel": 3,
+        "pointsEach": 2
+       }
+      ]
+     },
+     {
+      "title": "Target pair 2",
+      "seconds": 360,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 2,
+        "maxLevel": 2,
+        "pointsEach": 2
+       },
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 3,
+        "maxLevel": 3,
+        "pointsEach": 2
+       }
+      ]
+     },
+     {
+      "title": "Target pair 3",
+      "seconds": 360,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 2,
+        "maxLevel": 2,
+        "pointsEach": 2
+       },
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 3,
+        "maxLevel": 3,
+        "pointsEach": 2
+       }
+      ]
+     },
+     {
+      "title": "Target pair 4",
+      "seconds": 360,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 2,
+        "maxLevel": 2,
+        "pointsEach": 2
+       },
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 3,
+        "maxLevel": 3,
+        "pointsEach": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "countdown",
+    "title": "Countdown Round",
+    "summary": "10 problems, up to 45 seconds each. No calculator.",
+    "instructions": "Each problem has its own 45 second clock. Press Enter to lock in an answer and move on.",
+    "segments": [
+     {
+      "title": "Problem 1",
+      "seconds": 45,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 1,
+        "maxLevel": 1,
+        "pointsEach": 1
+       }
+      ]
+     },
+     {
+      "title": "Problem 2",
+      "seconds": 45,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 1,
+        "maxLevel": 1,
+        "pointsEach": 1
+       }
+      ]
+     },
+     {
+      "title": "Problem 3",
+      "seconds": 45,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 1,
+        "maxLevel": 1,
+        "pointsEach": 1
+       }
+      ]
+     },
+     {
+      "title": "Problem 4",
+      "seconds": 45,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 1,
+        "maxLevel": 1,
+        "pointsEach": 1
+       }
+      ]
+     },
+     {
+      "title": "Problem 5",
+      "seconds": 45,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 1,
+        "maxLevel": 1,
+        "pointsEach": 1
+       }
+      ]
+     },
+     {
+      "title": "Problem 6",
+      "seconds": 45,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 1,
+        "maxLevel": 1,
+        "pointsEach": 1
+       }
+      ]
+     },
+     {
+      "title": "Problem 7",
+      "seconds": 45,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 2,
+        "maxLevel": 2,
+        "pointsEach": 1
+       }
+      ]
+     },
+     {
+      "title": "Problem 8",
+      "seconds": 45,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 2,
+        "maxLevel": 2,
+        "pointsEach": 1
+       }
+      ]
+     },
+     {
+      "title": "Problem 9",
+      "seconds": 45,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 2,
+        "maxLevel": 2,
+        "pointsEach": 1
+       }
+      ]
+     },
+     {
+      "title": "Problem 10",
+      "seconds": 45,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 1,
+        "minLevel": 2,
+        "maxLevel": 2,
+        "pointsEach": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "team",
+    "title": "Team Round practice",
+    "summary": "10 harder problems in 20 minutes. Calculator allowed.",
+    "instructions": "In competition four teammates solve these together. Work with a friend, or treat it as a hard solo set.",
+    "segments": [
+     {
+      "title": "Team",
+      "seconds": 1200,
+      "sections": [
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 4,
+        "minLevel": 2,
+        "maxLevel": 2,
+        "pointsEach": 2
+       },
+       {
+        "title": "Problems",
+        "skillIDs": [
+         "nt-factors",
+         "nt-remainders",
+         "nt-digits",
+         "ct-arrange",
+         "ct-choose",
+         "ct-cases",
+         "pr-count",
+         "pr-beyond",
+         "al-equations",
+         "al-identities",
+         "ge-triangles",
+         "ge-circles",
+         "ge-coordinates",
+         "ge-solids",
+         "sq-sequences",
+         "sq-data",
+         "rt-percents",
+         "rt-rates"
+        ],
+        "count": 6,
+        "minLevel": 3,
+        "maxLevel": 3,
+        "pointsEach": 2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "glossary": [],
+ "formulaSheet": [
+  {
+   "title": "Number theory",
+   "items": [
+    {
+     "name": "Number of factors of $p^a q^b$",
+     "tex": "(a+1)(b+1)",
+     "vars": []
+    },
+    {
+     "name": "GCF and LCM",
+     "tex": "\\gcd(m,n)\\cdot\\operatorname{lcm}(m,n)=mn",
+     "vars": []
+    }
+   ]
+  },
+  {
+   "title": "Counting",
+   "items": [
+    {
+     "name": "Choose $k$ from $n$",
+     "tex": "\\binom{n}{k}=\\frac{n!}{k!\\,(n-k)!}",
+     "vars": []
+    },
+    {
+     "name": "$n$ identical items to $k$ people, at least one each",
+     "tex": "\\binom{n-1}{k-1}",
+     "vars": []
+    }
+   ]
+  },
+  {
+   "title": "Algebra",
+   "items": [
+    {
+     "name": "Square of a sum",
+     "tex": "(x+y)^2=x^2+2xy+y^2",
+     "vars": []
+    },
+    {
+     "name": "Sum of cubes",
+     "tex": "(x+y)^3=x^3+y^3+3xy(x+y)",
+     "vars": []
+    }
+   ]
+  },
+  {
+   "title": "Geometry",
+   "items": [
+    {
+     "name": "Heron’s formula",
+     "tex": "A=\\sqrt{s(s-a)(s-b)(s-c)}",
+     "vars": []
+    },
+    {
+     "name": "Area from the inradius",
+     "tex": "A=rs",
+     "vars": []
+    },
+    {
+     "name": "Diagonals of an $n$-sided polygon",
+     "tex": "\\frac{n(n-3)}{2}",
+     "vars": []
+    },
+    {
+     "name": "Space diagonal of a box",
+     "tex": "\\sqrt{a^2+b^2+c^2}",
+     "vars": []
+    }
+   ]
+  },
+  {
+   "title": "Sequences",
+   "items": [
+    {
+     "name": "Arithmetic series",
+     "tex": "S=\\frac{n(a_1+a_n)}{2}",
+     "vars": []
+    },
+    {
+     "name": "Infinite geometric series",
+     "tex": "S=\\frac{a}{1-r},\\quad |r|<1",
+     "vars": []
+    }
+   ]
+  }
+ ],
+ "sources": [],
+ "generation": []
+}

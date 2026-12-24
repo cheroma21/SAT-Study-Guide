@@ -1,0 +1,758 @@
+{
+ "id": "sa-linear",
+ "title": "Linear equations and lines",
+ "summary": "Solve equations, write lines and read what the numbers mean.",
+ "objectives": [
+  "Solve a linear equation",
+  "Write the equation of a line",
+  "Interpret slope and intercept",
+  "Use perpendicular slopes"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Linear equations and lines\n\nAbout a third of the Math section is algebra, and most of that is lines.",
+   "id": "sa-linear-b01",
+   "type": "text"
+  },
+  {
+   "md": "In $y = mx + b$, **$m$ is the change in $y$ for each 1 unit of $x$** and $b$ is the value when $x = 0$.",
+   "id": "sa-linear-b02",
+   "type": "text"
+  },
+  {
+   "kind": "theorem",
+   "title": "Perpendicular lines",
+   "md": "Their slopes are negative reciprocals: $\\frac23$ and $-\\frac32$.",
+   "id": "sa-linear-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "Solve $4(x - 2) = x + 7$.",
+   "answer": "5",
+   "steps": [
+    {
+     "md": "$4x - 8 = x + 7$"
+    },
+    {
+     "md": "$3x = 15$"
+    },
+    {
+     "md": "$x = 5$"
+    }
+   ],
+   "id": "sa-linear-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "A line passes through $(1, 5)$ and $(3, 11)$. Write its equation.",
+   "answer": "$y = 3x + 2$",
+   "steps": [
+    {
+     "md": "Slope: $\\frac{11-5}{3-1} = 3$."
+    },
+    {
+     "md": "$5 = 3(1) + b$, so $b = 2$."
+    }
+   ],
+   "id": "sa-linear-b05",
+   "type": "example"
+  },
+  {
+   "title": "Slope and intercept",
+   "prompts": [
+    "What does a negative slope look like?",
+    "Which slider moves the line without tilting it?"
+   ],
+   "plot": {
+    "xMin": -6,
+    "xMax": 6,
+    "yMin": -6,
+    "yMax": 6,
+    "xPi": false,
+    "grid": true,
+    "axes": true,
+    "equalAspect": false,
+    "curves": [
+     {
+      "id": "sc88z",
+      "expr": "a*x+b",
+      "degrees": false,
+      "label": "y = ax + b",
+      "color": "accent",
+      "dashed": false,
+      "width": 2.2,
+      "domainMinOpen": false,
+      "domainMaxOpen": false
+     }
+    ],
+    "parametric": [],
+    "polar": [],
+    "points": [],
+    "lines": [],
+    "regions": [],
+    "labels": []
+   },
+   "params": [
+    {
+     "name": "a",
+     "label": "Slope",
+     "min": -3,
+     "max": 3,
+     "step": 0.5,
+     "value": 2
+    },
+    {
+     "name": "b",
+     "label": "Intercept",
+     "min": -5,
+     "max": 5,
+     "step": 1,
+     "value": 1
+    }
+   ],
+   "id": "sa-linear-b06",
+   "type": "explore"
+  },
+  {
+   "question": "$C = 12h + 40$ is the cost of $h$ hours of work. What does 40 mean?",
+   "explanation": "It is the cost when $h = 0$.",
+   "options": [
+    {
+     "md": "A fee charged before any hours",
+     "correct": true,
+     "why": "It is the cost when $h = 0$."
+    },
+    {
+     "md": "The cost per hour",
+     "correct": false,
+     "why": "That is 12."
+    },
+    {
+     "md": "The number of hours",
+     "correct": false,
+     "why": "That is $h$."
+    }
+   ],
+   "id": "sa-linear-b07",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Distributing to only the first term in parentheses.",
+   "id": "sa-linear-b08",
+   "type": "callout"
+  },
+  {
+   "intro": "Find the slope of $2x + 3y = 12$.",
+   "lines": [
+    "$3y = 12 - 2x$",
+    "$y = 4 - \\frac23 x$",
+    "The slope is 4."
+   ],
+   "wrongIndex": 2,
+   "explanation": "4 is the intercept. The slope is the coefficient of $x$, $-\\frac23$.",
+   "id": "sa-linear-b09",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "sa-linear-e1",
+    "sa-linear-e2",
+    "sa-linear-e3",
+    "sa-linear-e5"
+   ],
+   "inline": [],
+   "id": "sa-linear-b10",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "When choices are equations, plug in a point instead of deriving the line.",
+   "id": "sa-linear-b11",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Slope is change per 1.",
+    "Intercept is the start.",
+    "Perpendicular: flip and change the sign."
+   ],
+   "id": "sa-linear-b12",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "sa-linear-e1",
+   "skill": "sa-linear",
+   "level": 1,
+   "hints": [
+    "Distribute first, then collect the x terms on one side."
+   ],
+   "points": 1,
+   "tags": [
+    "s_lin"
+   ],
+   "prompt": [
+    {
+     "md": "If $4(x - 5) = 2x - 34$, what is the value of $x$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "-7",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$4x - 20 = 2x - 34$, so $2x = -14$ and $x = -7$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sa-linear-e2",
+   "skill": "sa-linear",
+   "level": 1,
+   "hints": [
+    "Find the slope, or just test the points in each choice."
+   ],
+   "points": 1,
+   "tags": [
+    "s_line"
+   ],
+   "prompt": [
+    {
+     "md": "Line $\\ell$ in the $xy$-plane passes through the points $(1, 6)$ and $(4, 15)$. Which equation defines line $\\ell$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "$y = 3x + 3$",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "$y = -3x + 3$",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "$y = 3x - 3$",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "$y = -3x - 3$",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The slope is $\\frac{15 - 6}{4 - 1} = 3$. Using $(1, 6)$, the $y$-intercept is $3$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sa-linear-e3",
+   "skill": "sa-linear",
+   "level": 1,
+   "hints": [
+    "What happens to C when x goes up by 1?"
+   ],
+   "points": 1,
+   "tags": [
+    "s_mean"
+   ],
+   "prompt": [
+    {
+     "md": "The function $C(x) = 2x + 15$ gives the total cost, in dollars, that a plumber charges for $x$ hours. What is the best interpretation of $2$ in this context?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "The cost goes up by \\$2 for each additional hour.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "The cost is \\$2 before any hours are counted.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "The total cost for 15 hours is \\$2.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "The cost goes up by \\$1 for every 2 additional hours.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "$2$ multiplies $x$, so each additional hour adds \\$2. The 15 is a flat fee for the visit.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sa-linear-e4",
+   "skill": "sa-linear",
+   "level": 2,
+   "hints": [
+    "Put line k in the form y = mx + b, then take the negative reciprocal of m."
+   ],
+   "points": 1,
+   "tags": [
+    "s_perp"
+   ],
+   "prompt": [
+    {
+     "md": "Line $k$ is defined by $5x + 3y = 18$. Line $n$ is perpendicular to line $k$. What is the slope of line $n$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "$\\frac{3}{5}$",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "$-\\frac{3}{5}$",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "$\\frac{5}{3}$",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "$-\\frac{5}{3}$",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Line $k$ has slope $-\\frac{5}{3}$. The slope of a perpendicular line is the negative reciprocal, $\\frac{3}{5}$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sa-linear-e5",
+   "skill": "sa-linear",
+   "level": 1,
+   "hints": [
+    "Distribute first, then collect the x terms on one side."
+   ],
+   "points": 1,
+   "tags": [
+    "s_lin"
+   ],
+   "prompt": [
+    {
+     "md": "If $7(x - 2) = 2x - 29$, what is the value of $x$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "-3",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$7x - 14 = 2x - 29$, so $5x = -15$ and $x = -3$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sa-linear-e6",
+   "skill": "sa-linear",
+   "level": 1,
+   "hints": [
+    "Find the slope, or just test the points in each choice."
+   ],
+   "points": 1,
+   "tags": [
+    "s_line"
+   ],
+   "prompt": [
+    {
+     "md": "Line $\\ell$ in the $xy$-plane passes through the points $(3, -10)$ and $(5, -14)$. Which equation defines line $\\ell$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "$y = -2x - 4$",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "$y = 2x - 4$",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "$y = -2x + 4$",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "$y = 2x + 4$",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The slope is $\\frac{-14 - (-10)}{5 - 3} = -2$. Using $(3, -10)$, the $y$-intercept is $-4$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sa-linear-e7",
+   "skill": "sa-linear",
+   "level": 1,
+   "hints": [
+    "What happens to C when x goes up by 1?"
+   ],
+   "points": 1,
+   "tags": [
+    "s_mean"
+   ],
+   "prompt": [
+    {
+     "md": "The function $C(x) = 6x + 20$ gives the total cost, in dollars, that a kayak rental shop charges for $x$ hours. What is the best interpretation of $6$ in this context?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "The cost goes up by \\$6 for each additional hour.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "The cost is \\$6 before any hours are counted.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "The total cost for 20 hours is \\$6.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "The cost goes up by \\$1 for every 6 additional hours.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "$6$ multiplies $x$, so each additional hour adds \\$6. The 20 is a flat fee before any time is counted.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sa-linear-e8",
+   "skill": "sa-linear",
+   "level": 2,
+   "hints": [
+    "Put line k in the form y = mx + b, then take the negative reciprocal of m."
+   ],
+   "points": 1,
+   "tags": [
+    "s_perp"
+   ],
+   "prompt": [
+    {
+     "md": "Line $k$ is defined by $5x + 2y = 13$. Line $n$ is perpendicular to line $k$. What is the slope of line $n$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "$\\frac{2}{5}$",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "$-\\frac{2}{5}$",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "$\\frac{5}{2}$",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "$-\\frac{5}{2}$",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Line $k$ has slope $-\\frac{5}{2}$. The slope of a perpendicular line is the negative reciprocal, $\\frac{2}{5}$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [
+  {
+   "id": "sa-linear-s-lin",
+   "skill": "sa-linear",
+   "level": 1,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_lin"
+   ],
+   "generator": "s_lin",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sa-linear-s-line",
+   "skill": "sa-linear",
+   "level": 1,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_line"
+   ],
+   "generator": "s_line",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sa-linear-s-mean",
+   "skill": "sa-linear",
+   "level": 1,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_mean"
+   ],
+   "generator": "s_mean",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sa-linear-s-perp",
+   "skill": "sa-linear",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_perp"
+   ],
+   "generator": "s_perp",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "sa-linear-c1",
+   "skill": "sa-linear",
+   "kind": "basic",
+   "front": "Slopes of perpendicular lines",
+   "back": "Their product is $-1$",
+   "tags": []
+  },
+  {
+   "id": "sa-linear-c2",
+   "skill": "sa-linear",
+   "kind": "basic",
+   "front": "Slope from two points",
+   "back": "$\\frac{y_2-y_1}{x_2-x_1}$",
+   "tags": []
+  },
+  {
+   "id": "sa-linear-c3",
+   "skill": "sa-linear",
+   "kind": "basic",
+   "front": "Parallel lines",
+   "back": "Same slope, different intercepts",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "The slope is 4.",
+   "right": "4 is the intercept. The slope is the coefficient of $x$, $-\\frac23$.",
+   "why": "Distributing to only the first term in parentheses."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

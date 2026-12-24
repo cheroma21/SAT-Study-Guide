@@ -1,0 +1,462 @@
+{
+ "id": "wx-notes",
+ "title": "Using notes",
+ "summary": "Pick the sentence that uses notes to meet a stated goal.",
+ "objectives": [
+  "Read the goal before the notes",
+  "Choose the sentence that does that one job"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Using notes\n\nEvery choice is true. Every choice is grammatical. Only one does what the student wants.",
+   "id": "wx-notes-b01",
+   "type": "text"
+  },
+  {
+   "md": "Read the **goal** in the question first. Then you may barely need the notes.",
+   "id": "wx-notes-b02",
+   "type": "text"
+  },
+  {
+   "kind": "remember",
+   "title": "Goal words",
+   "md": "“Emphasize a similarity” needs something both share. “Introduce” means the reader does not know the topic yet. “Emphasize a difference” needs both sides.",
+   "id": "wx-notes-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "Goal: emphasize a similarity between two bridges. Notes: opened in 1911 and 1964, steel and concrete, both carry two lanes.",
+   "answer": "A sentence saying both carry two lanes",
+   "steps": [
+    {
+     "md": "A similarity must be true of both."
+    },
+    {
+     "md": "Only the two lanes qualify."
+    }
+   ],
+   "id": "wx-notes-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "Goal: show the effect of otters on kelp.",
+   "answer": "A sentence linking the return of otters to more kelp",
+   "steps": [
+    {
+     "md": "You need otters, kelp and a cause."
+    },
+    {
+     "md": "Skip any choice missing one of them."
+    }
+   ],
+   "id": "wx-notes-b05",
+   "type": "example"
+  },
+  {
+   "question": "A choice is accurate but does not match the goal. What should you do?",
+   "explanation": "Accuracy is not the test. The goal is.",
+   "options": [
+    {
+     "md": "Cross it out",
+     "correct": true,
+     "why": "Accuracy is not the test. The goal is."
+    },
+    {
+     "md": "Keep it as a backup",
+     "correct": false,
+     "why": "Every choice is accurate."
+    },
+    {
+     "md": "Pick it if it is longest",
+     "correct": false,
+     "why": "Length does not matter."
+    }
+   ],
+   "id": "wx-notes-b06",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Reading all the notes carefully first. It costs time and the goal decides everything.",
+   "id": "wx-notes-b07",
+   "type": "callout"
+  },
+  {
+   "intro": "Goal: emphasize the difference in the ages of two trees.",
+   "lines": [
+    "The notes give an age for each tree.",
+    "The goal is a difference.",
+    "Choose the sentence that says one is very old."
+   ],
+   "wrongIndex": 2,
+   "explanation": "A difference needs both trees. Choose the sentence that compares their ages.",
+   "id": "wx-notes-b08",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "wx-notes-e3",
+    "wx-notes-e5",
+    "wx-notes-e1",
+    "wx-notes-e2"
+   ],
+   "inline": [],
+   "id": "wx-notes-b09",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "Check each choice for every word in the goal.",
+   "id": "wx-notes-b10",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Goal first.",
+    "All choices are true.",
+    "Match every part of the goal."
+   ],
+   "id": "wx-notes-b11",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "wx-notes-e1",
+   "skill": "wx-notes",
+   "level": 3,
+   "hints": [
+    "The answer must include both otters and a change in kelp."
+   ],
+   "points": 1,
+   "tags": [
+    "wx-notes-e1"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "While researching a topic, a student has taken the following notes:\n- Kelp forests grow in cool, shallow coastal water.\n- Sea urchins eat kelp and can destroy a forest.\n- Sea otters eat sea urchins.\n- Where otters returned to one stretch of coast, kelp cover rose from 10% to 60% in fifteen years.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**The student wants to emphasize the effect of otters on kelp. Which choice most effectively uses relevant information from the notes to accomplish this goal?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "By eating the urchins that destroy kelp, returning otters helped kelp cover on one coast rise from 10% to 60%.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Kelp forests, which grow in cool and shallow coastal water, can be destroyed by sea urchins that feed on them.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "Sea otters eat sea urchins, and sea urchins eat the kelp that grows in cool, shallow water along the coast.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "Over fifteen years, kelp cover on one stretch of coast increased from 10% to 60%, a sixfold change in area.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The goal needs otters, kelp and an effect. Only one choice says how otters caused kelp to change.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wx-notes-e2",
+   "skill": "wx-notes",
+   "level": 3,
+   "hints": [
+    "Which fact in the notes is true of both?"
+   ],
+   "points": 1,
+   "tags": [
+    "wx-notes-e2"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "While researching a topic, a student has taken the following notes:\n- Two bridges cross the Aven River.\n- The North Bridge opened in 1911 and is made of riveted steel.\n- The South Bridge opened in 1964 and is made of concrete.\n- Both bridges carry two lanes of traffic.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**The student wants to emphasize a similarity between the two bridges. Which choice most effectively uses relevant information from the notes to accomplish this goal?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "Though they opened decades apart and use different materials, both bridges carry two lanes of traffic.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "The North Bridge is made of riveted steel, while the South Bridge, which opened later, is made of concrete.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "Two bridges cross the Aven River, and the older of the two, the North Bridge, opened in 1911.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "The South Bridge opened in 1964, more than fifty years after the North Bridge was completed.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Both bridges carrying two lanes is the only similarity in the notes, and only one choice states it.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wx-notes-e3",
+   "skill": "wx-notes",
+   "level": 2,
+   "hints": [
+    "Which note answers “how”?"
+   ],
+   "points": 1,
+   "tags": [
+    "wx-notes-e3"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "While researching a topic, a student has taken the following notes:\n- Quipus were knotted cords used by the Inca.\n- The Inca used them to record numbers such as harvests and taxes.\n- The type and position of each knot stood for a value.\n- About 1,000 quipus survive today.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**The student wants to explain how quipus recorded information. Which choice most effectively uses relevant information from the notes to accomplish this goal?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "On a quipu, the type and position of each knot along a cord stood for a value.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Quipus, of which about 1,000 survive today, were knotted cords used by the Inca.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "The Inca used quipus to keep track of numbers such as those for harvests and taxes.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "Though only about 1,000 quipus survive, they were once an important tool for the Inca.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The goal is how information was recorded. Only one choice explains the system of knots.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wx-notes-e4",
+   "skill": "wx-notes",
+   "level": 3,
+   "hints": [
+    "You need one fact about the past view and one about today."
+   ],
+   "points": 1,
+   "tags": [
+    "wx-notes-e4"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "While researching a topic, a student has taken the following notes:\n- Kudzu is a vine that was brought to the United States from Japan in 1876.\n- In the 1930s, farmers were paid to plant it to stop soil erosion.\n- It can grow a foot in a day.\n- It now covers and kills trees across the Southeast.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**The student wants to emphasize a contrast between how kudzu was once viewed and its effects today. Which choice most effectively uses relevant information from the notes to accomplish this goal?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "Kudzu, which farmers were once paid to plant to protect soil, now covers and kills trees across the Southeast.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Kudzu, a vine that can grow a foot in a day, was brought to the United States from Japan in 1876.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "Because it can grow a foot in a day, kudzu now covers and kills trees across the Southeast.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "In the 1930s, farmers were paid to plant kudzu, a vine from Japan, in order to stop soil erosion.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The contrast needs both halves: once welcomed as useful, now harmful. Only one choice has both.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wx-notes-e5",
+   "skill": "wx-notes",
+   "level": 2,
+   "hints": [
+    "What does someone who has never heard of her need first?"
+   ],
+   "points": 1,
+   "tags": [
+    "wx-notes-e5"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "While researching a topic, a student has taken the following notes:\n- Ada Brandvold (1902–1981) was a Norwegian bridge engineer.\n- She designed bridges that could be assembled without cranes.\n- Her designs were used in remote valleys.\n- Forty of her bridges are still in use.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**The student wants to introduce Brandvold to an audience unfamiliar with her. Which choice most effectively uses relevant information from the notes to accomplish this goal?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "Ada Brandvold (1902–1981) was a Norwegian engineer who designed bridges that could be built without cranes.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Brandvold’s bridges were used in remote valleys, where bringing in a crane would have been difficult.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "Forty bridges are still in use today, decades after Brandvold’s death in 1981.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "Unlike other bridges, Brandvold’s could be assembled without cranes and were used in remote valleys.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "An audience that does not know her needs to be told who she was. Only one choice does that and says what she is known for.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [],
+ "cards": [
+  {
+   "id": "wx-notes-c1",
+   "skill": "wx-notes",
+   "kind": "basic",
+   "front": "Notes questions: read this first",
+   "back": "The goal in the question",
+   "tags": []
+  },
+  {
+   "id": "wx-notes-c2",
+   "skill": "wx-notes",
+   "kind": "basic",
+   "front": "“Emphasize a similarity” needs",
+   "back": "One fact that is true of both",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "Choose the sentence that says one is very old.",
+   "right": "A difference needs both trees. Choose the sentence that compares their ages.",
+   "why": "Reading all the notes carefully first. It costs time and the goal decides everything."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

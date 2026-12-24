@@ -1,0 +1,912 @@
+{
+ "id": "ge-coordinates",
+ "title": "Coordinates and similarity",
+ "summary": "Find areas on a grid and scale areas between similar figures.",
+ "objectives": [
+  "Find the area of a triangle from its vertices",
+  "Scale areas by the square of the ratio"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Coordinates and similarity\n\nDouble the sides of a photo and it takes four times as much paper. Contest writers count on people forgetting that.",
+   "id": "ge-coordinates-b01",
+   "type": "text"
+  },
+  {
+   "md": "If lengths scale by $k$, areas scale by $k^2$ and volumes by $k^3$.",
+   "id": "ge-coordinates-b02",
+   "type": "text"
+  },
+  {
+   "kind": "theorem",
+   "title": "Shoelace formula",
+   "md": "A triangle with vertices $(x_1,y_1)$, $(x_2,y_2)$, $(x_3,y_3)$ has area $\\frac12\\left|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\right|$.",
+   "id": "ge-coordinates-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "Similar triangles have perimeters in the ratio 2:3. The smaller has area 20. Find the larger area.",
+   "answer": "45",
+   "steps": [
+    {
+     "md": "Areas are in the ratio $4:9$."
+    },
+    {
+     "md": "$20 \\cdot \\frac94 = 45$"
+    }
+   ],
+   "id": "ge-coordinates-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "Find the area of the triangle with vertices (0, 0), (6, 0) and (2, 5).",
+   "answer": "15",
+   "steps": [
+    {
+     "md": "The base on the x-axis is 6."
+    },
+    {
+     "md": "The height is the y-coordinate 5."
+    },
+    {
+     "md": "$\\frac12 \\cdot 6 \\cdot 5 = 15$"
+    }
+   ],
+   "id": "ge-coordinates-b05",
+   "type": "example"
+  },
+  {
+   "title": "The triangle in the second example",
+   "xMin": -0.5,
+   "xMax": 7,
+   "yMin": -0.5,
+   "yMax": 6,
+   "xPi": false,
+   "xTickStep": 1,
+   "yTickStep": 1,
+   "grid": true,
+   "axes": true,
+   "equalAspect": true,
+   "curves": [],
+   "parametric": [],
+   "polar": [],
+   "points": [
+    {
+     "x": "0",
+     "y": "0",
+     "label": "(0, 0)",
+     "style": "filled",
+     "color": "accent"
+    },
+    {
+     "x": "6",
+     "y": "0",
+     "label": "(6, 0)",
+     "style": "filled",
+     "color": "accent"
+    },
+    {
+     "x": "2",
+     "y": "5",
+     "label": "(2, 5)",
+     "style": "filled",
+     "color": "accent"
+    }
+   ],
+   "lines": [
+    {
+     "kind": "segment",
+     "x1": "0",
+     "y1": "0",
+     "x2": "6",
+     "y2": "0",
+     "color": "accent",
+     "dashed": true,
+     "arrow": false
+    },
+    {
+     "kind": "segment",
+     "x1": "6",
+     "y1": "0",
+     "x2": "2",
+     "y2": "5",
+     "color": "accent",
+     "dashed": true,
+     "arrow": false
+    },
+    {
+     "kind": "segment",
+     "x1": "2",
+     "y1": "5",
+     "x2": "0",
+     "y2": "0",
+     "color": "accent",
+     "dashed": true,
+     "arrow": false
+    }
+   ],
+   "regions": [],
+   "labels": [],
+   "id": "ge-coordinates-b06",
+   "type": "plot"
+  },
+  {
+   "question": "Two similar triangles have areas 16 and 25. What is the ratio of their sides?",
+   "explanation": "Take square roots of the areas.",
+   "options": [
+    {
+     "md": "4 to 5",
+     "correct": true,
+     "why": "Take square roots of the areas."
+    },
+    {
+     "md": "16 to 25",
+     "correct": false,
+     "why": "That is the ratio of the areas."
+    },
+    {
+     "md": "8 to 12.5",
+     "correct": false,
+     "why": "Square roots, not halves."
+    }
+   ],
+   "id": "ge-coordinates-b07",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Scaling an area by the length ratio.",
+   "id": "ge-coordinates-b08",
+   "type": "callout"
+  },
+  {
+   "intro": "Each side of a square triples. The old area was 5. Find the new area.",
+   "lines": [
+    "The sides are 3 times as long.",
+    "The scale factor is 3.",
+    "The new area is 5 · 3 = 15."
+   ],
+   "wrongIndex": 2,
+   "explanation": "Areas scale by $3^2 = 9$, so the new area is 45.",
+   "id": "ge-coordinates-b09",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "ge-coordinates-e1",
+    "ge-coordinates-e2",
+    "ge-coordinates-e3",
+    "ge-coordinates-e4"
+   ],
+   "inline": [],
+   "id": "ge-coordinates-b10",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "No base along an axis? Draw a box around the triangle and subtract the corners.",
+   "id": "ge-coordinates-b11",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Lengths $k$, areas $k^2$, volumes $k^3$.",
+    "Box and subtract, or use the shoelace formula."
+   ],
+   "id": "ge-coordinates-b12",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "ge-coordinates-e1",
+   "skill": "ge-coordinates",
+   "level": 2,
+   "hints": [
+    "Draw the smallest rectangle around it with sides on grid lines, then subtract the corner pieces. The shoelace formula works too."
+   ],
+   "points": 1,
+   "tags": [
+    "ge_shoe"
+   ],
+   "prompt": [
+    {
+     "md": "What is the area, in square units, of the triangle with vertices (0, 1), (7, 4), (4, 7)?",
+     "id": "q",
+     "type": "text"
+    },
+    {
+     "xMin": -0.5,
+     "xMax": 9.5,
+     "yMin": -0.5,
+     "yMax": 7.5,
+     "xPi": false,
+     "xTickStep": 1,
+     "yTickStep": 1,
+     "grid": true,
+     "axes": true,
+     "equalAspect": true,
+     "curves": [],
+     "parametric": [],
+     "polar": [],
+     "points": [
+      {
+       "x": "0",
+       "y": "1",
+       "label": "(0, 1)",
+       "style": "filled",
+       "color": "accent"
+      },
+      {
+       "x": "7",
+       "y": "4",
+       "label": "(7, 4)",
+       "style": "filled",
+       "color": "accent"
+      },
+      {
+       "x": "4",
+       "y": "7",
+       "label": "(4, 7)",
+       "style": "filled",
+       "color": "accent"
+      }
+     ],
+     "lines": [
+      {
+       "kind": "segment",
+       "x1": "0",
+       "y1": "1",
+       "x2": "7",
+       "y2": "4",
+       "color": "accent",
+       "dashed": true,
+       "arrow": false
+      },
+      {
+       "kind": "segment",
+       "x1": "7",
+       "y1": "4",
+       "x2": "4",
+       "y2": "7",
+       "color": "accent",
+       "dashed": true,
+       "arrow": false
+      },
+      {
+       "kind": "segment",
+       "x1": "4",
+       "y1": "7",
+       "x2": "0",
+       "y2": "1",
+       "color": "accent",
+       "dashed": true,
+       "arrow": false
+      }
+     ],
+     "regions": [],
+     "labels": [],
+     "id": "f",
+     "type": "plot"
+    }
+   ],
+   "answer": {
+    "value": "15",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "units²",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "By the shoelace formula, twice the area is 30, so the area is $15$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "ge-coordinates-e2",
+   "skill": "ge-coordinates",
+   "level": 2,
+   "hints": [
+    "Areas scale by the square of the length ratio."
+   ],
+   "points": 1,
+   "tags": [
+    "ge_simil"
+   ],
+   "prompt": [
+    {
+     "md": "Two similar triangles have perimeters in the ratio 2:5. The smaller triangle has area 20 cm². What is the area, in square centimeters, of the larger triangle?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "125",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "cm²",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The area ratio is $4:25$, so the larger area is $20 \\cdot \\frac{25}{4} = 125$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "ge-coordinates-e3",
+   "skill": "ge-coordinates",
+   "level": 2,
+   "hints": [
+    "Draw the smallest rectangle around it with sides on grid lines, then subtract the corner pieces. The shoelace formula works too."
+   ],
+   "points": 1,
+   "tags": [
+    "ge_shoe"
+   ],
+   "prompt": [
+    {
+     "md": "What is the area, in square units, of the triangle with vertices (0, 0), (5, 0), (8, 5)? Express your answer as a common fraction.",
+     "id": "q",
+     "type": "text"
+    },
+    {
+     "xMin": -0.5,
+     "xMax": 9.5,
+     "yMin": -0.5,
+     "yMax": 7.5,
+     "xPi": false,
+     "xTickStep": 1,
+     "yTickStep": 1,
+     "grid": true,
+     "axes": true,
+     "equalAspect": true,
+     "curves": [],
+     "parametric": [],
+     "polar": [],
+     "points": [
+      {
+       "x": "0",
+       "y": "0",
+       "label": "(0, 0)",
+       "style": "filled",
+       "color": "accent"
+      },
+      {
+       "x": "5",
+       "y": "0",
+       "label": "(5, 0)",
+       "style": "filled",
+       "color": "accent"
+      },
+      {
+       "x": "8",
+       "y": "5",
+       "label": "(8, 5)",
+       "style": "filled",
+       "color": "accent"
+      }
+     ],
+     "lines": [
+      {
+       "kind": "segment",
+       "x1": "0",
+       "y1": "0",
+       "x2": "5",
+       "y2": "0",
+       "color": "accent",
+       "dashed": true,
+       "arrow": false
+      },
+      {
+       "kind": "segment",
+       "x1": "5",
+       "y1": "0",
+       "x2": "8",
+       "y2": "5",
+       "color": "accent",
+       "dashed": true,
+       "arrow": false
+      },
+      {
+       "kind": "segment",
+       "x1": "8",
+       "y1": "5",
+       "x2": "0",
+       "y2": "0",
+       "color": "accent",
+       "dashed": true,
+       "arrow": false
+      }
+     ],
+     "regions": [],
+     "labels": [],
+     "id": "f",
+     "type": "plot"
+    }
+   ],
+   "answer": {
+    "value": "25/2",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "reducedFraction",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "units²",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "By the shoelace formula, twice the area is 25, so the area is $\\frac{25}{2}$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "ge-coordinates-e4",
+   "skill": "ge-coordinates",
+   "level": 2,
+   "hints": [
+    "Areas scale by the square of the length ratio."
+   ],
+   "points": 1,
+   "tags": [
+    "ge_simil"
+   ],
+   "prompt": [
+    {
+     "md": "Two similar triangles have perimeters in the ratio 4:5. The smaller triangle has area 96 cm². What is the area, in square centimeters, of the larger triangle?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "150",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "cm²",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The area ratio is $16:25$, so the larger area is $96 \\cdot \\frac{25}{16} = 150$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "ge-coordinates-e5",
+   "skill": "ge-coordinates",
+   "level": 2,
+   "hints": [
+    "Draw the smallest rectangle around it with sides on grid lines, then subtract the corner pieces. The shoelace formula works too."
+   ],
+   "points": 1,
+   "tags": [
+    "ge_shoe"
+   ],
+   "prompt": [
+    {
+     "md": "What is the area, in square units, of the triangle with vertices (0, 3), (7, 1), (8, 5)?",
+     "id": "q",
+     "type": "text"
+    },
+    {
+     "xMin": -0.5,
+     "xMax": 9.5,
+     "yMin": -0.5,
+     "yMax": 7.5,
+     "xPi": false,
+     "xTickStep": 1,
+     "yTickStep": 1,
+     "grid": true,
+     "axes": true,
+     "equalAspect": true,
+     "curves": [],
+     "parametric": [],
+     "polar": [],
+     "points": [
+      {
+       "x": "0",
+       "y": "3",
+       "label": "(0, 3)",
+       "style": "filled",
+       "color": "accent"
+      },
+      {
+       "x": "7",
+       "y": "1",
+       "label": "(7, 1)",
+       "style": "filled",
+       "color": "accent"
+      },
+      {
+       "x": "8",
+       "y": "5",
+       "label": "(8, 5)",
+       "style": "filled",
+       "color": "accent"
+      }
+     ],
+     "lines": [
+      {
+       "kind": "segment",
+       "x1": "0",
+       "y1": "3",
+       "x2": "7",
+       "y2": "1",
+       "color": "accent",
+       "dashed": true,
+       "arrow": false
+      },
+      {
+       "kind": "segment",
+       "x1": "7",
+       "y1": "1",
+       "x2": "8",
+       "y2": "5",
+       "color": "accent",
+       "dashed": true,
+       "arrow": false
+      },
+      {
+       "kind": "segment",
+       "x1": "8",
+       "y1": "5",
+       "x2": "0",
+       "y2": "3",
+       "color": "accent",
+       "dashed": true,
+       "arrow": false
+      }
+     ],
+     "regions": [],
+     "labels": [],
+     "id": "f",
+     "type": "plot"
+    }
+   ],
+   "answer": {
+    "value": "15",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "units²",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "By the shoelace formula, twice the area is 30, so the area is $15$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "ge-coordinates-e6",
+   "skill": "ge-coordinates",
+   "level": 2,
+   "hints": [
+    "Areas scale by the square of the length ratio."
+   ],
+   "points": 1,
+   "tags": [
+    "ge_simil"
+   ],
+   "prompt": [
+    {
+     "md": "Two similar triangles have perimeters in the ratio 3:4. The smaller triangle has area 27 cm². What is the area, in square centimeters, of the larger triangle?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "48",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "cm²",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The area ratio is $9:16$, so the larger area is $27 \\cdot \\frac{16}{9} = 48$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "ge-coordinates-e7",
+   "skill": "ge-coordinates",
+   "level": 2,
+   "hints": [
+    "Draw the smallest rectangle around it with sides on grid lines, then subtract the corner pieces. The shoelace formula works too."
+   ],
+   "points": 1,
+   "tags": [
+    "ge_shoe"
+   ],
+   "prompt": [
+    {
+     "md": "What is the area, in square units, of the triangle with vertices (1, 2), (7, 4), (7, 7)?",
+     "id": "q",
+     "type": "text"
+    },
+    {
+     "xMin": -0.5,
+     "xMax": 9.5,
+     "yMin": -0.5,
+     "yMax": 7.5,
+     "xPi": false,
+     "xTickStep": 1,
+     "yTickStep": 1,
+     "grid": true,
+     "axes": true,
+     "equalAspect": true,
+     "curves": [],
+     "parametric": [],
+     "polar": [],
+     "points": [
+      {
+       "x": "1",
+       "y": "2",
+       "label": "(1, 2)",
+       "style": "filled",
+       "color": "accent"
+      },
+      {
+       "x": "7",
+       "y": "4",
+       "label": "(7, 4)",
+       "style": "filled",
+       "color": "accent"
+      },
+      {
+       "x": "7",
+       "y": "7",
+       "label": "(7, 7)",
+       "style": "filled",
+       "color": "accent"
+      }
+     ],
+     "lines": [
+      {
+       "kind": "segment",
+       "x1": "1",
+       "y1": "2",
+       "x2": "7",
+       "y2": "4",
+       "color": "accent",
+       "dashed": true,
+       "arrow": false
+      },
+      {
+       "kind": "segment",
+       "x1": "7",
+       "y1": "4",
+       "x2": "7",
+       "y2": "7",
+       "color": "accent",
+       "dashed": true,
+       "arrow": false
+      },
+      {
+       "kind": "segment",
+       "x1": "7",
+       "y1": "7",
+       "x2": "1",
+       "y2": "2",
+       "color": "accent",
+       "dashed": true,
+       "arrow": false
+      }
+     ],
+     "regions": [],
+     "labels": [],
+     "id": "f",
+     "type": "plot"
+    }
+   ],
+   "answer": {
+    "value": "9",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "units²",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "By the shoelace formula, twice the area is 18, so the area is $9$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "ge-coordinates-e8",
+   "skill": "ge-coordinates",
+   "level": 2,
+   "hints": [
+    "Areas scale by the square of the length ratio."
+   ],
+   "points": 1,
+   "tags": [
+    "ge_simil"
+   ],
+   "prompt": [
+    {
+     "md": "Two similar triangles have perimeters in the ratio 2:5. The smaller triangle has area 24 cm². What is the area, in square centimeters, of the larger triangle?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "150",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "cm²",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The area ratio is $4:25$, so the larger area is $24 \\cdot \\frac{25}{4} = 150$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [
+  {
+   "id": "ge-coordinates-ge-shoe",
+   "skill": "ge-coordinates",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "ge_shoe"
+   ],
+   "generator": "ge_shoe",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "ge-coordinates-ge-simil",
+   "skill": "ge-coordinates",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "ge_simil"
+   ],
+   "generator": "ge_simil",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "ge-coordinates-c1",
+   "skill": "ge-coordinates",
+   "kind": "basic",
+   "front": "Pick’s theorem",
+   "back": "$A = I + \\frac{B}{2} - 1$, with $I$ interior and $B$ boundary points",
+   "tags": []
+  },
+  {
+   "id": "ge-coordinates-c2",
+   "skill": "ge-coordinates",
+   "kind": "basic",
+   "front": "Lengths scale by $k$. Areas scale by",
+   "back": "$k^2$",
+   "tags": []
+  },
+  {
+   "id": "ge-coordinates-c3",
+   "skill": "ge-coordinates",
+   "kind": "basic",
+   "front": "Distance between two points",
+   "back": "$\\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "The new area is 5 · 3 = 15.",
+   "right": "Areas scale by $3^2 = 9$, so the new area is 45.",
+   "why": "Scaling an area by the length ratio."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

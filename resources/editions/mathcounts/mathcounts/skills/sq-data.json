@@ -1,0 +1,533 @@
+{
+ "id": "sq-data",
+ "title": "Averages and data",
+ "summary": "Turn means into totals and build lists with a given median and mode.",
+ "objectives": [
+  "Convert between mean and total",
+  "Build an extreme list from its statistics"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Averages and data\n\nYour average on four tests is 85. What must you score on the fifth to reach 87? Averages hide the answer. Totals show it.",
+   "id": "sq-data-b01",
+   "type": "text"
+  },
+  {
+   "md": "The moment you see a mean, write down the **total**.",
+   "id": "sq-data-b02",
+   "type": "text"
+  },
+  {
+   "kind": "definition",
+   "title": "Mean, median, mode",
+   "md": "Mean: total divided by count. Median: the middle value in order. Mode: the most frequent value.",
+   "id": "sq-data-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "Four tests average 85. What fifth score makes the average 87?",
+   "answer": "95",
+   "steps": [
+    {
+     "md": "Total now: $4 \\cdot 85 = 340$."
+    },
+    {
+     "md": "Total needed: $5 \\cdot 87 = 435$."
+    },
+    {
+     "md": "$435 - 340 = 95$"
+    }
+   ],
+   "id": "sq-data-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "Five positive integers have median 10 and unique mode 14. Find their greatest possible sum.",
+   "answer": "55",
+   "steps": [
+    {
+     "md": "In order: $a, b, 10, 14, 14$."
+    },
+    {
+     "md": "The mode is unique, so a, b and 10 are all different."
+    },
+    {
+     "md": "Best choice: 8 and 9. $8 + 9 + 10 + 14 + 14 = 55$"
+    }
+   ],
+   "id": "sq-data-b05",
+   "type": "example"
+  },
+  {
+   "question": "The mean of 3 numbers is 10. A fourth number, 10, is added. What is the new mean?",
+   "explanation": "Adding the mean itself changes nothing.",
+   "options": [
+    {
+     "md": "10",
+     "correct": true,
+     "why": "Adding the mean itself changes nothing."
+    },
+    {
+     "md": "13.3",
+     "correct": false,
+     "why": "40 ÷ 4 is 10."
+    },
+    {
+     "md": "7.5",
+     "correct": false,
+     "why": "The total grows too."
+    }
+   ],
+   "id": "sq-data-b06",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Averaging two averages when the groups have different sizes.",
+   "id": "sq-data-b07",
+   "type": "callout"
+  },
+  {
+   "intro": "Two classes average 80 and 90. Find the average of all the students.",
+   "lines": [
+    "Class one has 10 students and class two has 30.",
+    "$\\frac{80 + 90}{2} = 85$",
+    "The average is 85."
+   ],
+   "wrongIndex": 1,
+   "explanation": "Weight by class size: $\\frac{10 \\cdot 80 + 30 \\cdot 90}{40} = 87.5$.",
+   "id": "sq-data-b08",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "sq-data-e1",
+    "sq-data-e3",
+    "sq-data-e5",
+    "sq-data-e7"
+   ],
+   "inline": [],
+   "id": "sq-data-b09",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "For “greatest possible” questions, write blanks in order and fill in what you know.",
+   "id": "sq-data-b10",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Mean means total.",
+    "Write lists in order.",
+    "A unique mode forces the other values to be different."
+   ],
+   "id": "sq-data-b11",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "sq-data-e1",
+   "skill": "sq-data",
+   "level": 1,
+   "hints": [
+    "Work with totals, not means."
+   ],
+   "points": 1,
+   "tags": [
+    "st_mean"
+   ],
+   "prompt": [
+    {
+     "md": "The mean of Kai’s first 4 test scores is 83. What score on the next test would raise the mean to 84?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "88",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "points",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The total now is $4 \\cdot 83 = 332$. It needs to be $5 \\cdot 84 = 420$. The next score must be **88**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sq-data-e2",
+   "skill": "sq-data",
+   "level": 2,
+   "hints": [
+    "Put them in order. Where do 20 and the two copies of 26 go?"
+   ],
+   "points": 1,
+   "tags": [
+    "st_medrange"
+   ],
+   "prompt": [
+    {
+     "md": "Five positive integers have a median of 20 and a unique mode of 26. What is the greatest possible sum of the five integers?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "109",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "In order they are $a, b, 20, 26, 26$. The mode is unique, so $a$, $b$ and 20 must all differ. The greatest choices are 18 and 19. The sum is **109**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sq-data-e3",
+   "skill": "sq-data",
+   "level": 1,
+   "hints": [
+    "Work with totals, not means."
+   ],
+   "points": 1,
+   "tags": [
+    "st_mean"
+   ],
+   "prompt": [
+    {
+     "md": "The mean of Kai’s first 4 test scores is 80. What score on the next test would raise the mean to 81?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "85",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "points",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The total now is $4 \\cdot 80 = 320$. It needs to be $5 \\cdot 81 = 405$. The next score must be **85**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sq-data-e4",
+   "skill": "sq-data",
+   "level": 2,
+   "hints": [
+    "Put them in order. Where do 28 and the two copies of 34 go?"
+   ],
+   "points": 1,
+   "tags": [
+    "st_medrange"
+   ],
+   "prompt": [
+    {
+     "md": "Five positive integers have a median of 28 and a unique mode of 34. What is the greatest possible sum of the five integers?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "149",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "In order they are $a, b, 28, 34, 34$. The mode is unique, so $a$, $b$ and 28 must all differ. The greatest choices are 26 and 27. The sum is **149**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sq-data-e5",
+   "skill": "sq-data",
+   "level": 1,
+   "hints": [
+    "Work with totals, not means."
+   ],
+   "points": 1,
+   "tags": [
+    "st_mean"
+   ],
+   "prompt": [
+    {
+     "md": "The mean of Kai’s first 4 test scores is 87. What score on the next test would raise the mean to 88?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "92",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "points",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The total now is $4 \\cdot 87 = 348$. It needs to be $5 \\cdot 88 = 440$. The next score must be **92**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sq-data-e6",
+   "skill": "sq-data",
+   "level": 2,
+   "hints": [
+    "Put them in order. Where do 15 and the two copies of 18 go?"
+   ],
+   "points": 1,
+   "tags": [
+    "st_medrange"
+   ],
+   "prompt": [
+    {
+     "md": "Five positive integers have a median of 15 and a unique mode of 18. What is the greatest possible sum of the five integers?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "78",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "In order they are $a, b, 15, 18, 18$. The mode is unique, so $a$, $b$ and 15 must all differ. The greatest choices are 13 and 14. The sum is **78**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sq-data-e7",
+   "skill": "sq-data",
+   "level": 1,
+   "hints": [
+    "Work with totals, not means."
+   ],
+   "points": 1,
+   "tags": [
+    "st_mean"
+   ],
+   "prompt": [
+    {
+     "md": "The mean of Kai’s first 4 test scores is 84. What score on the next test would raise the mean to 85?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "89",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "points",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The total now is $4 \\cdot 84 = 336$. It needs to be $5 \\cdot 85 = 425$. The next score must be **89**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sq-data-e8",
+   "skill": "sq-data",
+   "level": 2,
+   "hints": [
+    "Put them in order. Where do 18 and the two copies of 24 go?"
+   ],
+   "points": 1,
+   "tags": [
+    "st_medrange"
+   ],
+   "prompt": [
+    {
+     "md": "Five positive integers have a median of 18 and a unique mode of 24. What is the greatest possible sum of the five integers?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "99",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "In order they are $a, b, 18, 24, 24$. The mode is unique, so $a$, $b$ and 18 must all differ. The greatest choices are 16 and 17. The sum is **99**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [
+  {
+   "id": "sq-data-st-mean",
+   "skill": "sq-data",
+   "level": 1,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "st_mean"
+   ],
+   "generator": "st_mean",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sq-data-st-medrange",
+   "skill": "sq-data",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "st_medrange"
+   ],
+   "generator": "st_medrange",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "sq-data-c1",
+   "skill": "sq-data",
+   "kind": "basic",
+   "front": "Turn a mean into a total",
+   "back": "Multiply by the count",
+   "tags": []
+  },
+  {
+   "id": "sq-data-c2",
+   "skill": "sq-data",
+   "kind": "basic",
+   "front": "Median of an even number of values",
+   "back": "The average of the two middle values",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "$\\frac{80 + 90}{2} = 85$",
+   "right": "Weight by class size: $\\frac{10 \\cdot 80 + 30 \\cdot 90}{40} = 87.5$.",
+   "why": "Averaging two averages when the groups have different sizes."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

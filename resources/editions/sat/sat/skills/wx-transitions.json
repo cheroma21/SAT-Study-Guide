@@ -1,0 +1,614 @@
+{
+ "id": "wx-transitions",
+ "title": "Transitions",
+ "summary": "Pick the word that shows how two sentences are related.",
+ "objectives": [
+  "Name the relationship before choosing",
+  "Tell contrast, cause, addition and example apart"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Transitions\n\nCover the choices and these become easy. Read them first and all four start to sound good.",
+   "id": "wx-transitions-b01",
+   "type": "text"
+  },
+  {
+   "md": "Ask how the second sentence relates to the first: **against** it, **because** of it, **more** of the same, or an **example** of it?",
+   "id": "wx-transitions-b02",
+   "type": "text"
+  },
+  {
+   "kind": "remember",
+   "title": "Families",
+   "md": "**Against:** however, nevertheless, instead. **Because of:** consequently, thus. **More:** moreover, likewise. **Example:** for instance, specifically.",
+   "id": "wx-transitions-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "“It rained all day. ______ the match went on.”",
+   "answer": "Nevertheless",
+   "steps": [
+    {
+     "md": "The second sentence goes against what you expect."
+    },
+    {
+     "md": "You need the “against” family."
+    }
+   ],
+   "id": "wx-transitions-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "“Critics expected audiences to be bored. ______ the film sold out.”",
+   "answer": "Instead",
+   "steps": [
+    {
+     "md": "What happened replaces what was expected."
+    },
+    {
+     "md": "“Instead” fits a replaced expectation."
+    }
+   ],
+   "id": "wx-transitions-b05",
+   "type": "example"
+  },
+  {
+   "question": "Two choices are “therefore” and “consequently”. What does that tell you?",
+   "explanation": "They mean the same thing, and there is only one answer.",
+   "options": [
+    {
+     "md": "Neither is likely to be right",
+     "correct": true,
+     "why": "They mean the same thing, and there is only one answer."
+    },
+    {
+     "md": "One of them is right",
+     "correct": false,
+     "why": "Nothing would separate them."
+    },
+    {
+     "md": "Nothing",
+     "correct": false,
+     "why": "Synonyms rule each other out."
+    }
+   ],
+   "id": "wx-transitions-b06",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Choosing a transition because it sounds formal.",
+   "id": "wx-transitions-b07",
+   "type": "callout"
+  },
+  {
+   "intro": "“Cotton paper lasts for centuries. Wood pulp paper turns brittle in decades.” Join them.",
+   "lines": [
+    "Centuries and decades are both lengths of time.",
+    "The sentences are similar.",
+    "Use “likewise”."
+   ],
+   "wrongIndex": 1,
+   "explanation": "They are about the same thing but say opposite things. Use “however”.",
+   "id": "wx-transitions-b08",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "wx-transitions-e1",
+    "wx-transitions-e2",
+    "wx-transitions-e6",
+    "wx-transitions-e3"
+   ],
+   "inline": [],
+   "id": "wx-transitions-b09",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "Read the two sentences with no transition at all. Hear the relationship first.",
+   "id": "wx-transitions-b10",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Cover the choices.",
+    "Name the relationship.",
+    "Synonyms cancel out."
+   ],
+   "id": "wx-transitions-b11",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "wx-transitions-e1",
+   "skill": "wx-transitions",
+   "level": 1,
+   "hints": [
+    "Does the second sentence follow from the first or go against it?"
+   ],
+   "points": 1,
+   "tags": [
+    "wx-transitions-e1"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The first trial of the vaccine used only forty volunteers. \\_\\_\\_\\_\\_\\_ its results, while promising, could not show how often rare side effects occur.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical transition?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "Consequently,",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Similarly,",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "Nevertheless,",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "For example,",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The small number of volunteers is the reason the results are limited. That is cause and effect.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wx-transitions-e2",
+   "skill": "wx-transitions",
+   "level": 1,
+   "hints": [
+    "Is pink like the other fish, or unlike them?"
+   ],
+   "points": 1,
+   "tags": [
+    "wx-transitions-e2"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Most deep-sea fish are dark or nearly transparent. \\_\\_\\_\\_\\_\\_ the coffinfish is a bright rosy pink.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical transition?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "By contrast,",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Therefore,",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "In addition,",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "In other words,",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The coffinfish goes against the pattern in the first sentence.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wx-transitions-e3",
+   "skill": "wx-transitions",
+   "level": 2,
+   "hints": [
+    "Compare how long each paper lasts."
+   ],
+   "points": 1,
+   "tags": [
+    "wx-transitions-e3"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Paper made from cotton rags can last for centuries. Paper made from untreated wood pulp, \\_\\_\\_\\_\\_\\_ turns brittle within decades because acid left in the pulp breaks down its fibers.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical transition?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "however,",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "likewise,",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "thus,",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "moreover,",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Centuries against decades is a contrast.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wx-transitions-e4",
+   "skill": "wx-transitions",
+   "level": 2,
+   "hints": [
+    "What happened next?"
+   ],
+   "points": 1,
+   "tags": [
+    "wx-transitions-e4"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The composer wrote the opera’s final scene first. \\_\\_\\_\\_\\_\\_ she worked backward, shaping each earlier scene so that it would lead to an ending she already knew.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical transition?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "From there,",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "In contrast,",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "Regardless,",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "For instance,",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The sentences describe steps in order: the final scene, then the earlier ones.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wx-transitions-e5",
+   "skill": "wx-transitions",
+   "level": 2,
+   "hints": [
+    "Did the prediction come true?"
+   ],
+   "points": 1,
+   "tags": [
+    "wx-transitions-e5"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Critics predicted that audiences would find the three-hour film exhausting. \\_\\_\\_\\_\\_\\_ it sold out for five weeks, and many viewers went back a second time.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical transition?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "Instead,",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Accordingly,",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "Specifically,",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "Likewise,",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "What happened is the opposite of the prediction.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wx-transitions-e6",
+   "skill": "wx-transitions",
+   "level": 1,
+   "hints": [
+    "Does wear make a coin easier or harder to read?"
+   ],
+   "points": 1,
+   "tags": [
+    "wx-transitions-e6"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The museum’s oldest coin is badly worn. \\_\\_\\_\\_\\_\\_ experts can still make out the ruler’s profile and part of a date.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical transition?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "Even so,",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "As a result,",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "In addition,",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "That is,",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "You would expect a worn coin to be unreadable. The second sentence goes against that.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wx-transitions-e7",
+   "skill": "wx-transitions",
+   "level": 2,
+   "hints": [
+    "Does the second sentence argue with the first or strengthen it?"
+   ],
+   "points": 1,
+   "tags": [
+    "wx-transitions-e7"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Sea level is not the same everywhere. \\_\\_\\_\\_\\_\\_ water along one coast can stand several inches higher than water along another because of currents and winds.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical transition?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "Indeed,",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Regardless,",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "Instead,",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "Afterward,",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The second sentence backs up the first with a concrete fact. “Indeed” signals that kind of support.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [],
+ "cards": [
+  {
+   "id": "wx-transitions-c1",
+   "skill": "wx-transitions",
+   "kind": "basic",
+   "front": "nevertheless",
+   "back": "Contrast: in spite of that",
+   "tags": []
+  },
+  {
+   "id": "wx-transitions-c2",
+   "skill": "wx-transitions",
+   "kind": "basic",
+   "front": "consequently",
+   "back": "Result: because of that",
+   "tags": []
+  },
+  {
+   "id": "wx-transitions-c3",
+   "skill": "wx-transitions",
+   "kind": "basic",
+   "front": "likewise",
+   "back": "Similarity: in the same way",
+   "tags": []
+  },
+  {
+   "id": "wx-transitions-c4",
+   "skill": "wx-transitions",
+   "kind": "basic",
+   "front": "specifically",
+   "back": "Gives a more exact detail",
+   "tags": []
+  },
+  {
+   "id": "wx-transitions-c5",
+   "skill": "wx-transitions",
+   "kind": "basic",
+   "front": "subsequently",
+   "back": "Later in time",
+   "tags": []
+  },
+  {
+   "id": "wx-transitions-c6",
+   "skill": "wx-transitions",
+   "kind": "basic",
+   "front": "conversely",
+   "back": "Contrast: the opposite case",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "The sentences are similar.",
+   "right": "They are about the same thing but say opposite things. Use “however”.",
+   "why": "Choosing a transition because it sounds formal."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

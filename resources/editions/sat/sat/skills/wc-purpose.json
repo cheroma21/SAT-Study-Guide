@@ -1,0 +1,657 @@
+{
+ "id": "wc-purpose",
+ "title": "Purpose and paired texts",
+ "summary": "Say what a sentence or text does, and how two authors relate.",
+ "objectives": [
+  "State the function of a sentence",
+  "State the main purpose of a text",
+  "Connect the views of two authors"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Purpose and paired texts\n\n“What does this sentence say?” and “What does this sentence do?” have different answers. The SAT asks the second one.",
+   "id": "wc-purpose-b01",
+   "type": "text"
+  },
+  {
+   "md": "Name the **job**: does it present a claim, give an example, raise a problem, or push back? Verbs like “challenge”, “illustrate” and “explain” matter more than the topic.",
+   "id": "wc-purpose-b02",
+   "type": "text"
+  },
+  {
+   "kind": "remember",
+   "title": "Two texts",
+   "md": "Write one line for each author’s view. Then ask: do they agree, disagree, or does one add a condition?",
+   "id": "wc-purpose-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "A text says a practice is called folklore. The next sentence starts with “But” and gives measurements that support the practice. What is its function?",
+   "answer": "It presents evidence that challenges a view",
+   "steps": [
+    {
+     "md": "“But” signals a turn."
+    },
+    {
+     "md": "Measurements are evidence."
+    },
+    {
+     "md": "So it gives evidence against the view that the practice is folklore."
+    }
+   ],
+   "id": "wc-purpose-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "Text 1 says city trees cool by evaporation, so plant thirsty trees. Text 2 finds this works only with irrigation. How would Text 2 respond?",
+   "answer": "By noting that the advice may fail in dry places unless trees are watered",
+   "steps": [
+    {
+     "md": "Text 1: choose thirsty trees."
+    },
+    {
+     "md": "Text 2: the benefit depends on water."
+    },
+    {
+     "md": "Text 2 adds a condition. It does not reject trees."
+    }
+   ],
+   "id": "wc-purpose-b05",
+   "type": "example"
+  },
+  {
+   "question": "Which verb best fits a sentence that begins “For instance”?",
+   "explanation": "It gives an example of what came before.",
+   "options": [
+    {
+     "md": "Illustrates",
+     "correct": true,
+     "why": "It gives an example of what came before."
+    },
+    {
+     "md": "Challenges",
+     "correct": false,
+     "why": "That would begin with “however” or “but”."
+    },
+    {
+     "md": "Concludes",
+     "correct": false,
+     "why": "That would begin with “therefore” or “thus”."
+    }
+   ],
+   "id": "wc-purpose-b06",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Choosing an answer that is true in the passage but is not the job of that sentence.",
+   "id": "wc-purpose-b07",
+   "type": "callout"
+  },
+  {
+   "intro": "Find the main purpose of a text about a painter whose work was rediscovered.",
+   "lines": [
+    "The text says letters called her work a hobby.",
+    "It then lists canvases and sales records.",
+    "Purpose: to describe how paintings are sold."
+   ],
+   "wrongIndex": 2,
+   "explanation": "The sales records are a detail. The purpose is to show that her career was larger than people had believed.",
+   "id": "wc-purpose-b08",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "wc-purpose-e1",
+    "wc-purpose-e2",
+    "wc-purpose-e4",
+    "wc-purpose-e5"
+   ],
+   "inline": [],
+   "id": "wc-purpose-b09",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "Check every word of the choice. One wrong verb makes the whole choice wrong.",
+   "id": "wc-purpose-b10",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Ask what it does, not what it says.",
+    "Look at the first word for a signal.",
+    "For two texts, write one line for each view."
+   ],
+   "id": "wc-purpose-b11",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "wc-purpose-e1",
+   "skill": "wc-purpose",
+   "level": 2,
+   "hints": [
+    "What does “But” push back against?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-purpose-e1"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Gardeners have long buried fish scraps beside young corn. The practice is sometimes dismissed as folklore. **But when soil scientists compared treated and untreated plots over four seasons, they measured higher nitrogen levels wherever scraps had been buried.** The effect was greatest in sandy ground, which holds few nutrients by itself.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice best describes the function of the bold sentence in the text as a whole?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "It presents evidence that challenges a view mentioned just before it.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "It explains why a farming practice was first adopted.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "It introduces a view that the rest of the text goes on to reject.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "It describes a flaw in the way a study was carried out.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The sentence before says the practice is dismissed as folklore. The underlined sentence begins with “But” and reports measurements that go against that dismissal.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-purpose-e2",
+   "skill": "wc-purpose",
+   "level": 2,
+   "hints": [
+    "What job is “In truth” doing?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-purpose-e2"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Marta kept the shop exactly as her father had left it, down to the calendar turned to a March eleven years gone. Customers took this for devotion. In truth she had simply never decided what to change first, and each year the deciding grew heavier.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice best states the main purpose of the text?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "To correct an impression that others have of a character’s behavior",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "To describe how a character came to own a business",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "To show a character’s pride in keeping up a family tradition",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "To contrast the way two characters respond to a loss",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Customers assume devotion. “In truth” replaces that assumption with the real reason, which is indecision.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-purpose-e3",
+   "skill": "wc-purpose",
+   "level": 3,
+   "hints": [
+    "Under what condition did the trees in Text 2 deliver the benefit?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-purpose-e3"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "**Text 1**\n\nCity trees are usually praised for shade. Yet their greatest cooling benefit comes from the water that evaporates from their leaves. Planting programs should therefore favor the species that release the most water.\n\n\n\n**Text 2**\n\nIn a two-year survey of six dry cities, streets lined with high-evaporation species were cooler only where the trees were irrigated. Where they were not, those species closed their leaf pores by midday and cooled the air no more than others did.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Based on the texts, how would the author of Text 2 most likely respond to the recommendation in Text 1?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "By noting that it may not work in dry places unless the trees are watered",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "By arguing that shade has no measurable effect on the temperature of streets",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "By agreeing that high-evaporation species cool streets under all conditions",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "By claiming that dry cities should stop planting trees along their streets",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Text 2 finds the benefit only where trees were irrigated. That puts a condition on the advice in Text 1 without rejecting trees or shade.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-purpose-e4",
+   "skill": "wc-purpose",
+   "level": 2,
+   "hints": [
+    "Would you put “because” or “however” in front of it?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-purpose-e4"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Most maps of the ocean floor are less detailed than maps of the Moon. **Radar, which charted the Moon from orbit, cannot pass through deep water.** To see the seabed, ships must use sound instead, crossing back and forth in narrow strips.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice best describes the function of the bold sentence in the text as a whole?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "It gives a reason for the situation described in the previous sentence.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "It describes an exception to a claim made in the previous sentence.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "It introduces a method that the next sentence shows to be effective.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "It questions whether the comparison in the first sentence is accurate.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The first sentence says ocean maps are less detailed. The underlined one explains why: the tool used for the Moon does not work through water.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-purpose-e5",
+   "skill": "wc-purpose",
+   "level": 2,
+   "hints": [
+    "What do all the sentences lead up to?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-purpose-e5"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "When Dana Whitcombe opened her observatory to the public in 1931, she charged no fee but asked each visitor to write down one question. She kept every slip of paper. The 12,000 questions, now held in an archive, show what puzzled ordinary people about the sky and how those puzzles changed after the war.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice best states the main purpose of the text?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "To explain the origin and value of an unusual collection",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "To argue that observatories should not charge visitors",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "To compare two periods in the history of astronomy",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "To describe the career of an influential scientist",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The text tells where the questions came from and what they show. Her career and the fee are background details.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-purpose-e6",
+   "skill": "wc-purpose",
+   "level": 3,
+   "hints": [
+    "What use is a ticket if the trip is off?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-purpose-e6"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "He had rehearsed the apology on the train until it was as smooth as a stone. At the door he found his sister already laughing, a plate in each hand, asking whether he had eaten. **The speech stayed in his pocket like a ticket for a journey that had been canceled.**",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice best describes the function of the bold sentence in the text as a whole?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "It conveys that a prepared action has become unnecessary.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "It suggests that a character regrets having made a trip.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "It reveals that a character has misplaced something important.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "It shows that a conflict between characters has grown worse.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "His sister’s warm welcome means the apology is not needed. A ticket for a canceled journey is something you no longer have a use for.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-purpose-e7",
+   "skill": "wc-purpose",
+   "level": 3,
+   "hints": [
+    "Does Text 2 say the sleds were not used?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-purpose-e7"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "**Text 1**\n\nAncient builders must have moved the great stones on wooden sleds. Paintings of the period show teams of workers pulling exactly such sleds.\n\n\n\n**Text 2**\n\nThe paintings do show sleds, but always on ground that a figure is wetting with water. Tests confirm that a sled on dry sand digs in and stalls. On sand that is slightly damp, the force needed falls by half.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "By agreeing with it while adding a detail that explains how the method worked",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "By rejecting it because the paintings do not actually show any sleds",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "By arguing that wetting the sand would have made the sleds harder to pull",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "By suggesting that the paintings were made long after the stones were moved",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Text 2 accepts the sleds and adds that damp sand was what made them practical.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-purpose-e8",
+   "skill": "wc-purpose",
+   "level": 2,
+   "hints": [
+    "What else changes with distance?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-purpose-e8"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Beekeepers have long reported that hives near highways produce less honey. In a recent study, biologists placed identical hives at five distances from a busy road. Honey production rose steadily with distance. **The team noted, however, that wildflowers were also more common farther from the road.**",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice best describes the function of the bold sentence in the text as a whole?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "It raises another possible explanation for the result just described.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "It provides further proof that highways reduce honey production.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "It summarizes what beekeepers believed before the study was done.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "It explains why the biologists chose hives of the same kind.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "If flowers also increase with distance, then flowers rather than traffic might explain the honey. “However” signals the complication.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [],
+ "cards": [
+  {
+   "id": "wc-purpose-c1",
+   "skill": "wc-purpose",
+   "kind": "basic",
+   "front": "Function question",
+   "back": "What a sentence does in the text, not what it says",
+   "tags": []
+  },
+  {
+   "id": "wc-purpose-c2",
+   "skill": "wc-purpose",
+   "kind": "basic",
+   "front": "Paired texts: first step",
+   "back": "State each author’s view in one line",
+   "tags": []
+  },
+  {
+   "id": "wc-purpose-c3",
+   "skill": "wc-purpose",
+   "kind": "basic",
+   "front": "A choice with one wrong word is",
+   "back": "Wrong",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "Purpose: to describe how paintings are sold.",
+   "right": "The sales records are a detail. The purpose is to show that her career was larger than people had believed.",
+   "why": "Choosing an answer that is true in the passage but is not the job of that sentence."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

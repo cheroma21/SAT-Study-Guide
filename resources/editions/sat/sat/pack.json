@@ -1,0 +1,1525 @@
+{
+ "schema": 1,
+ "id": "sat",
+ "title": "Digital SAT",
+ "subject": "SAT",
+ "language": "en",
+ "icon": "graduation",
+ "hue": 0.6,
+ "created": "2026-12-24T12:00:00.000Z",
+ "updated": "2026-12-24T12:00:00.000Z",
+ "guidance": "This course prepares a high school student for the digital SAT. Match the test: Reading and Writing questions use one short passage (25 to 150 words) and one question with four choices. Math is about three quarters multiple choice and one quarter typed answers. Teach how to rule out tempting wrong choices, and explain every wrong choice. Write original passages and problems. Never copy College Board questions. Do not predict a scaled score.",
+ "goalKind": "entranceExam",
+ "exam": {
+  "title": "Digital SAT",
+  "durationMinutes": 134,
+  "totalPoints": 98,
+  "aids": "Calculator allowed in all of Math. A reference sheet of geometry formulas is provided.",
+  "notes": "Reading and Writing: two 32-minute modules of 27 questions. Math: two 35-minute modules of 22 questions."
+ },
+ "units": [
+  {
+   "id": "wc",
+   "title": "Craft and structure",
+   "summary": "Words, purpose and paired texts",
+   "skillIDs": [
+    "wc-words",
+    "wc-purpose"
+   ]
+  },
+  {
+   "id": "wi",
+   "title": "Information and ideas",
+   "summary": "Main ideas, evidence and inference",
+   "skillIDs": [
+    "wi-ideas",
+    "wi-evidence",
+    "wi-inference"
+   ]
+  },
+  {
+   "id": "we",
+   "title": "Standard English",
+   "summary": "Punctuation and grammar",
+   "skillIDs": [
+    "we-boundaries",
+    "we-forms"
+   ]
+  },
+  {
+   "id": "wx",
+   "title": "Expression of ideas",
+   "summary": "Transitions and notes",
+   "skillIDs": [
+    "wx-transitions",
+    "wx-notes"
+   ]
+  },
+  {
+   "id": "sa",
+   "title": "Algebra",
+   "summary": "Lines, systems and inequalities",
+   "skillIDs": [
+    "sa-linear",
+    "sa-systems"
+   ]
+  },
+  {
+   "id": "sb",
+   "title": "Advanced math",
+   "summary": "Quadratics, exponents and equivalent forms",
+   "skillIDs": [
+    "sb-quadratics",
+    "sb-expressions"
+   ]
+  },
+  {
+   "id": "sc",
+   "title": "Data analysis",
+   "summary": "Percents, rates and statistics",
+   "skillIDs": [
+    "sc-percents",
+    "sc-data"
+   ]
+  },
+  {
+   "id": "sd",
+   "title": "Geometry and trigonometry",
+   "summary": "Circles, solids and triangles",
+   "skillIDs": [
+    "sd-circles",
+    "sd-trig"
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": "wc-words",
+   "unit": "wc",
+   "title": "Words in context",
+   "summary": "Pick the most logical and precise word for a blank.",
+   "objectives": [
+    "Predict a word from the clues",
+    "Use contrast and restatement clues",
+    "Reject words that are only roughly right"
+   ],
+   "prerequisites": [],
+   "weight": 10,
+   "minutes": 25,
+   "order": 0,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 12,
+    "exercises": 11,
+    "templates": 0,
+    "cards": 12,
+    "decks": 0
+   }
+  },
+  {
+   "id": "wc-purpose",
+   "unit": "wc",
+   "title": "Purpose and paired texts",
+   "summary": "Say what a sentence or text does, and how two authors relate.",
+   "objectives": [
+    "State the function of a sentence",
+    "State the main purpose of a text",
+    "Connect the views of two authors"
+   ],
+   "prerequisites": [],
+   "weight": 9,
+   "minutes": 25,
+   "order": 1,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 0,
+    "cards": 3,
+    "decks": 0
+   }
+  },
+  {
+   "id": "wi-ideas",
+   "unit": "wi",
+   "title": "Details and main ideas",
+   "summary": "Find what a text states and what it is mostly about.",
+   "objectives": [
+    "Locate a stated detail",
+    "Sum up a text in one sentence"
+   ],
+   "prerequisites": [],
+   "weight": 6,
+   "minutes": 25,
+   "order": 2,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 5,
+    "templates": 0,
+    "cards": 3,
+    "decks": 0
+   }
+  },
+  {
+   "id": "wi-evidence",
+   "unit": "wi",
+   "title": "Command of evidence",
+   "summary": "Choose the finding, quotation or data that supports a claim.",
+   "objectives": [
+    "Test whether evidence fits a claim",
+    "Read a small table for a comparison",
+    "Choose a quotation that shows every part of a claim"
+   ],
+   "prerequisites": [],
+   "weight": 9,
+   "minutes": 25,
+   "order": 3,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 12,
+    "exercises": 7,
+    "templates": 0,
+    "cards": 2,
+    "decks": 0
+   }
+  },
+  {
+   "id": "wi-inference",
+   "unit": "wi",
+   "title": "Inference",
+   "summary": "Complete a text with the conclusion it logically leads to.",
+   "objectives": [
+    "Follow a chain of reasoning to its end",
+    "Avoid conclusions that go too far"
+   ],
+   "prerequisites": [],
+   "weight": 6,
+   "minutes": 25,
+   "order": 4,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 5,
+    "templates": 0,
+    "cards": 2,
+    "decks": 0
+   }
+  },
+  {
+   "id": "we-boundaries",
+   "unit": "we",
+   "title": "Sentence boundaries",
+   "summary": "Use periods, semicolons, colons, commas and dashes correctly.",
+   "objectives": [
+    "Join or separate complete sentences",
+    "Set off extra information",
+    "Introduce a list or explanation"
+   ],
+   "prerequisites": [],
+   "weight": 10,
+   "minutes": 25,
+   "order": 5,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 12,
+    "exercises": 9,
+    "templates": 0,
+    "cards": 5,
+    "decks": 0
+   }
+  },
+  {
+   "id": "we-forms",
+   "unit": "we",
+   "title": "Agreement and verb forms",
+   "summary": "Match subjects, verbs, pronouns, modifiers and tenses.",
+   "objectives": [
+    "Find the true subject",
+    "Keep verbs parallel and in the right tense",
+    "Attach a modifier to the right noun",
+    "Form possessives"
+   ],
+   "prerequisites": [],
+   "weight": 9,
+   "minutes": 25,
+   "order": 6,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 10,
+    "templates": 0,
+    "cards": 5,
+    "decks": 0
+   }
+  },
+  {
+   "id": "wx-transitions",
+   "unit": "wx",
+   "title": "Transitions",
+   "summary": "Pick the word that shows how two sentences are related.",
+   "objectives": [
+    "Name the relationship before choosing",
+    "Tell contrast, cause, addition and example apart"
+   ],
+   "prerequisites": [],
+   "weight": 8,
+   "minutes": 25,
+   "order": 7,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 7,
+    "templates": 0,
+    "cards": 6,
+    "decks": 0
+   }
+  },
+  {
+   "id": "wx-notes",
+   "unit": "wx",
+   "title": "Using notes",
+   "summary": "Pick the sentence that uses notes to meet a stated goal.",
+   "objectives": [
+    "Read the goal before the notes",
+    "Choose the sentence that does that one job"
+   ],
+   "prerequisites": [],
+   "weight": 6,
+   "minutes": 25,
+   "order": 8,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 5,
+    "templates": 0,
+    "cards": 2,
+    "decks": 0
+   }
+  },
+  {
+   "id": "sa-linear",
+   "unit": "sa",
+   "title": "Linear equations and lines",
+   "summary": "Solve equations, write lines and read what the numbers mean.",
+   "objectives": [
+    "Solve a linear equation",
+    "Write the equation of a line",
+    "Interpret slope and intercept",
+    "Use perpendicular slopes"
+   ],
+   "prerequisites": [],
+   "weight": 9,
+   "minutes": 25,
+   "order": 9,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 12,
+    "exercises": 8,
+    "templates": 4,
+    "cards": 3,
+    "decks": 0
+   }
+  },
+  {
+   "id": "sa-systems",
+   "unit": "sa",
+   "title": "Systems and inequalities",
+   "summary": "Solve systems and tell when there are no or infinitely many solutions.",
+   "objectives": [
+    "Solve by elimination",
+    "Use the no-solution condition",
+    "Match coefficients for infinitely many solutions",
+    "Round correctly in context"
+   ],
+   "prerequisites": [],
+   "weight": 9,
+   "minutes": 25,
+   "order": 10,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 4,
+    "cards": 3,
+    "decks": 0
+   }
+  },
+  {
+   "id": "sb-quadratics",
+   "unit": "sb",
+   "title": "Quadratics",
+   "summary": "Factor, find the vertex and use the discriminant.",
+   "objectives": [
+    "Solve by factoring",
+    "Find a minimum or maximum",
+    "Use the discriminant to find a constant"
+   ],
+   "prerequisites": [],
+   "weight": 11,
+   "minutes": 25,
+   "order": 11,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 12,
+    "exercises": 8,
+    "templates": 5,
+    "cards": 5,
+    "decks": 0
+   }
+  },
+  {
+   "id": "sb-expressions",
+   "unit": "sb",
+   "title": "Exponents and equivalent forms",
+   "summary": "Model growth and rewrite expressions.",
+   "objectives": [
+    "Write an exponential model",
+    "Convert radicals and exponents",
+    "Factor and combine fractions"
+   ],
+   "prerequisites": [],
+   "weight": 10,
+   "minutes": 25,
+   "order": 12,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 4,
+    "cards": 4,
+    "decks": 0
+   }
+  },
+  {
+   "id": "sc-percents",
+   "unit": "sc",
+   "title": "Percents and units",
+   "summary": "Use multipliers forward and backward and convert rates.",
+   "objectives": [
+    "Turn a percent change into a multiplier",
+    "Undo a percent change",
+    "Convert units in a rate"
+   ],
+   "prerequisites": [],
+   "weight": 6,
+   "minutes": 25,
+   "order": 13,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 11,
+    "exercises": 8,
+    "templates": 4,
+    "cards": 3,
+    "decks": 0
+   }
+  },
+  {
+   "id": "sc-data",
+   "unit": "sc",
+   "title": "Tables, graphs and samples",
+   "summary": "Read data, compare mean and median, and judge conclusions.",
+   "objectives": [
+    "Find a conditional probability",
+    "Use a line of best fit",
+    "Predict the effect of an outlier",
+    "Interpret a margin of error"
+   ],
+   "prerequisites": [],
+   "weight": 7,
+   "minutes": 25,
+   "order": 14,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 12,
+    "exercises": 8,
+    "templates": 4,
+    "cards": 3,
+    "decks": 0
+   }
+  },
+  {
+   "id": "sd-circles",
+   "unit": "sd",
+   "title": "Circles, solids and scale",
+   "summary": "Work with circle equations, arcs, cylinders and scale factors.",
+   "objectives": [
+    "Complete the square for a circle",
+    "Find an arc length",
+    "Scale areas and volumes"
+   ],
+   "prerequisites": [],
+   "weight": 7,
+   "minutes": 25,
+   "order": 15,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 12,
+    "exercises": 8,
+    "templates": 4,
+    "cards": 4,
+    "decks": 0
+   }
+  },
+  {
+   "id": "sd-trig",
+   "unit": "sd",
+   "title": "Right triangles and trigonometry",
+   "summary": "Use ratios, special triangles, cofunctions and radians.",
+   "objectives": [
+    "Find one ratio from another",
+    "Use 30-60-90 and 45-45-90 triangles",
+    "Use sine and cosine of complementary angles",
+    "Convert radians to degrees"
+   ],
+   "prerequisites": [],
+   "weight": 7,
+   "minutes": 25,
+   "order": 16,
+   "status": "ready",
+   "counts": {
+    "lessonBlocks": 12,
+    "exercises": 8,
+    "templates": 4,
+    "cards": 5,
+    "decks": 0
+   }
+  }
+ ],
+ "blueprint": {
+  "durationMinutes": 134,
+  "totalPoints": 98,
+  "sections": [
+   {
+    "title": "Craft and structure",
+    "skillIDs": [
+     "wc-words",
+     "wc-purpose"
+    ],
+    "count": 4,
+    "minLevel": 1,
+    "maxLevel": 3,
+    "pointsEach": 1
+   },
+   {
+    "title": "Information and ideas",
+    "skillIDs": [
+     "wi-ideas",
+     "wi-evidence",
+     "wi-inference"
+    ],
+    "count": 4,
+    "minLevel": 1,
+    "maxLevel": 3,
+    "pointsEach": 1
+   },
+   {
+    "title": "Standard English",
+    "skillIDs": [
+     "we-boundaries",
+     "we-forms"
+    ],
+    "count": 4,
+    "minLevel": 1,
+    "maxLevel": 3,
+    "pointsEach": 1
+   },
+   {
+    "title": "Expression of ideas",
+    "skillIDs": [
+     "wx-transitions",
+     "wx-notes"
+    ],
+    "count": 4,
+    "minLevel": 1,
+    "maxLevel": 3,
+    "pointsEach": 1
+   },
+   {
+    "title": "Algebra",
+    "skillIDs": [
+     "sa-linear",
+     "sa-systems"
+    ],
+    "count": 4,
+    "minLevel": 1,
+    "maxLevel": 3,
+    "pointsEach": 1
+   },
+   {
+    "title": "Advanced math",
+    "skillIDs": [
+     "sb-quadratics",
+     "sb-expressions"
+    ],
+    "count": 4,
+    "minLevel": 1,
+    "maxLevel": 3,
+    "pointsEach": 1
+   },
+   {
+    "title": "Data analysis",
+    "skillIDs": [
+     "sc-percents",
+     "sc-data"
+    ],
+    "count": 4,
+    "minLevel": 1,
+    "maxLevel": 3,
+    "pointsEach": 1
+   },
+   {
+    "title": "Geometry and trigonometry",
+    "skillIDs": [
+     "sd-circles",
+     "sd-trig"
+    ],
+    "count": 4,
+    "minLevel": 1,
+    "maxLevel": 3,
+    "pointsEach": 1
+   }
+  ],
+  "rounds": [
+   {
+    "id": "rw",
+    "title": "Reading and Writing section",
+    "summary": "Two modules of 27 questions, 32 minutes each.",
+    "instructions": "Once a module is finished you cannot go back to it. There is no penalty for guessing, so answer everything.",
+    "segments": [
+     {
+      "title": "Reading and Writing, module 1",
+      "seconds": 1920,
+      "sections": [
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wc-words"
+        ],
+        "count": 5,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wc-purpose"
+        ],
+        "count": 3,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wi-ideas"
+        ],
+        "count": 2,
+        "minLevel": 1,
+        "maxLevel": 2,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wi-evidence"
+        ],
+        "count": 3,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wi-inference"
+        ],
+        "count": 2,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "we-boundaries"
+        ],
+        "count": 4,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "we-forms"
+        ],
+        "count": 3,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wx-transitions"
+        ],
+        "count": 3,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wx-notes"
+        ],
+        "count": 2,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       }
+      ]
+     },
+     {
+      "title": "Reading and Writing, module 2",
+      "seconds": 1920,
+      "sections": [
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wc-words"
+        ],
+        "count": 5,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wc-purpose"
+        ],
+        "count": 3,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wi-ideas"
+        ],
+        "count": 2,
+        "minLevel": 1,
+        "maxLevel": 2,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wi-evidence"
+        ],
+        "count": 3,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wi-inference"
+        ],
+        "count": 2,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "we-boundaries"
+        ],
+        "count": 4,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "we-forms"
+        ],
+        "count": 3,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wx-transitions"
+        ],
+        "count": 3,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wx-notes"
+        ],
+        "count": 2,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "math",
+    "title": "Math section",
+    "summary": "Two modules of 22 questions, 35 minutes each. The second adapts to how you did on the first.",
+    "instructions": "You may use a calculator. For typed answers, enter a fraction or a decimal. Get at least 60% of module 1 right to see the harder module 2.",
+    "segments": [
+     {
+      "title": "Math, module 1",
+      "seconds": 2100,
+      "sections": [
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sa-linear",
+         "sa-systems"
+        ],
+        "count": 7,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sb-quadratics",
+         "sb-expressions"
+        ],
+        "count": 7,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sc-percents",
+         "sc-data"
+        ],
+        "count": 4,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sd-circles",
+         "sd-trig"
+        ],
+        "count": 4,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       }
+      ]
+     },
+     {
+      "title": "Math, module 2",
+      "seconds": 2100,
+      "threshold": 0.6,
+      "sections": [
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sa-linear",
+         "sa-systems"
+        ],
+        "count": 7,
+        "minLevel": 1,
+        "maxLevel": 2,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sb-quadratics",
+         "sb-expressions"
+        ],
+        "count": 7,
+        "minLevel": 1,
+        "maxLevel": 2,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sc-percents",
+         "sc-data"
+        ],
+        "count": 4,
+        "minLevel": 1,
+        "maxLevel": 2,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sd-circles",
+         "sd-trig"
+        ],
+        "count": 4,
+        "minLevel": 1,
+        "maxLevel": 2,
+        "pointsEach": 1
+       }
+      ],
+      "harder": [
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sa-linear",
+         "sa-systems"
+        ],
+        "count": 7,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sb-quadratics",
+         "sb-expressions"
+        ],
+        "count": 7,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sc-percents",
+         "sc-data"
+        ],
+        "count": 4,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sd-circles",
+         "sd-trig"
+        ],
+        "count": 4,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "full",
+    "title": "Full-length test",
+    "summary": "Both sections back to back: 98 questions in 2 hours 14 minutes.",
+    "instructions": "The real test gives you a 10-minute break between sections. To take one, leave the test after module 2 of Reading and Writing. The clock pauses.",
+    "segments": [
+     {
+      "title": "Reading and Writing, module 1",
+      "seconds": 1920,
+      "sections": [
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wc-words"
+        ],
+        "count": 5,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wc-purpose"
+        ],
+        "count": 3,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wi-ideas"
+        ],
+        "count": 2,
+        "minLevel": 1,
+        "maxLevel": 2,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wi-evidence"
+        ],
+        "count": 3,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wi-inference"
+        ],
+        "count": 2,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "we-boundaries"
+        ],
+        "count": 4,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "we-forms"
+        ],
+        "count": 3,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wx-transitions"
+        ],
+        "count": 3,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wx-notes"
+        ],
+        "count": 2,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       }
+      ]
+     },
+     {
+      "title": "Reading and Writing, module 2",
+      "seconds": 1920,
+      "sections": [
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wc-words"
+        ],
+        "count": 5,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wc-purpose"
+        ],
+        "count": 3,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wi-ideas"
+        ],
+        "count": 2,
+        "minLevel": 1,
+        "maxLevel": 2,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wi-evidence"
+        ],
+        "count": 3,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wi-inference"
+        ],
+        "count": 2,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "we-boundaries"
+        ],
+        "count": 4,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "we-forms"
+        ],
+        "count": 3,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wx-transitions"
+        ],
+        "count": 3,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wx-notes"
+        ],
+        "count": 2,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       }
+      ]
+     },
+     {
+      "title": "Math, module 1",
+      "seconds": 2100,
+      "sections": [
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sa-linear",
+         "sa-systems"
+        ],
+        "count": 7,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sb-quadratics",
+         "sb-expressions"
+        ],
+        "count": 7,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sc-percents",
+         "sc-data"
+        ],
+        "count": 4,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sd-circles",
+         "sd-trig"
+        ],
+        "count": 4,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       }
+      ]
+     },
+     {
+      "title": "Math, module 2",
+      "seconds": 2100,
+      "threshold": 0.6,
+      "sections": [
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sa-linear",
+         "sa-systems"
+        ],
+        "count": 7,
+        "minLevel": 1,
+        "maxLevel": 2,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sb-quadratics",
+         "sb-expressions"
+        ],
+        "count": 7,
+        "minLevel": 1,
+        "maxLevel": 2,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sc-percents",
+         "sc-data"
+        ],
+        "count": 4,
+        "minLevel": 1,
+        "maxLevel": 2,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sd-circles",
+         "sd-trig"
+        ],
+        "count": 4,
+        "minLevel": 1,
+        "maxLevel": 2,
+        "pointsEach": 1
+       }
+      ],
+      "harder": [
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sa-linear",
+         "sa-systems"
+        ],
+        "count": 7,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sb-quadratics",
+         "sb-expressions"
+        ],
+        "count": 7,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sc-percents",
+         "sc-data"
+        ],
+        "count": 4,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sd-circles",
+         "sd-trig"
+        ],
+        "count": 4,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "math-quick",
+    "title": "One math module",
+    "summary": "22 questions in 35 minutes, for a weekday evening.",
+    "instructions": "You may use a calculator.",
+    "segments": [
+     {
+      "title": "Math, module 1",
+      "seconds": 2100,
+      "sections": [
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sa-linear",
+         "sa-systems"
+        ],
+        "count": 7,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sb-quadratics",
+         "sb-expressions"
+        ],
+        "count": 7,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sc-percents",
+         "sc-data"
+        ],
+        "count": 4,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "sd-circles",
+         "sd-trig"
+        ],
+        "count": 4,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "rw-quick",
+    "title": "One Reading and Writing module",
+    "summary": "27 questions in 32 minutes.",
+    "instructions": "There is no penalty for guessing, so answer everything.",
+    "segments": [
+     {
+      "title": "Reading and Writing, module 1",
+      "seconds": 1920,
+      "sections": [
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wc-words"
+        ],
+        "count": 5,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wc-purpose"
+        ],
+        "count": 3,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wi-ideas"
+        ],
+        "count": 2,
+        "minLevel": 1,
+        "maxLevel": 2,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wi-evidence"
+        ],
+        "count": 3,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wi-inference"
+        ],
+        "count": 2,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "we-boundaries"
+        ],
+        "count": 4,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "we-forms"
+        ],
+        "count": 3,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wx-transitions"
+        ],
+        "count": 3,
+        "minLevel": 1,
+        "maxLevel": 3,
+        "pointsEach": 1
+       },
+       {
+        "title": "Questions",
+        "skillIDs": [
+         "wx-notes"
+        ],
+        "count": 2,
+        "minLevel": 2,
+        "maxLevel": 3,
+        "pointsEach": 1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "glossary": [],
+ "formulaSheet": [
+  {
+   "title": "Algebra",
+   "items": [
+    {
+     "name": "Slope",
+     "tex": "m=\\frac{y_2-y_1}{x_2-x_1}",
+     "vars": []
+    },
+    {
+     "name": "Slope-intercept form",
+     "tex": "y=mx+b",
+     "vars": []
+    }
+   ]
+  },
+  {
+   "title": "Quadratics",
+   "items": [
+    {
+     "name": "Quadratic formula",
+     "tex": "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+     "vars": []
+    },
+    {
+     "name": "Vertex",
+     "tex": "x=-\\frac{b}{2a}",
+     "vars": []
+    },
+    {
+     "name": "One real solution",
+     "tex": "b^2-4ac=0",
+     "vars": []
+    }
+   ]
+  },
+  {
+   "title": "Geometry",
+   "items": [
+    {
+     "name": "Circle with center (h, k)",
+     "tex": "(x-h)^2+(y-k)^2=r^2",
+     "vars": []
+    },
+    {
+     "name": "Cylinder",
+     "tex": "V=\\pi r^2h",
+     "vars": []
+    },
+    {
+     "name": "Arc length",
+     "tex": "\\frac{\\theta}{360}\\cdot 2\\pi r",
+     "vars": []
+    }
+   ]
+  },
+  {
+   "title": "Trigonometry",
+   "items": [
+    {
+     "name": "Cofunctions",
+     "tex": "\\sin x^\\circ=\\cos(90-x)^\\circ",
+     "vars": []
+    },
+    {
+     "name": "Radians",
+     "tex": "\\pi\\text{ radians}=180^\\circ",
+     "vars": []
+    }
+   ]
+  }
+ ],
+ "sources": [],
+ "generation": []
+}

@@ -1,0 +1,865 @@
+{
+ "id": "sd-trig",
+ "title": "Right triangles and trigonometry",
+ "summary": "Use ratios, special triangles, cofunctions and radians.",
+ "objectives": [
+  "Find one ratio from another",
+  "Use 30-60-90 and 45-45-90 triangles",
+  "Use sine and cosine of complementary angles",
+  "Convert radians to degrees"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Right triangles and trigonometry\n\n$\\sin 25^\\circ$ and $\\cos 65^\\circ$ are the same number. One question on many tests is just that fact in disguise.",
+   "id": "sd-trig-b01",
+   "type": "text"
+  },
+  {
+   "md": "**Sketch the triangle.** Label the sides from the ratio you were given, find the third side, and read off what you need.",
+   "id": "sd-trig-b02",
+   "type": "text"
+  },
+  {
+   "kind": "theorem",
+   "title": "Complementary angles",
+   "md": "If $\\sin a^\\circ = \\cos b^\\circ$ for acute angles, then $a + b = 90$.",
+   "id": "sd-trig-b03",
+   "type": "callout"
+  },
+  {
+   "width": 300,
+   "height": 190,
+   "caption": "A 30-60-90 triangle. The longer leg is √3 times the shorter one.",
+   "items": [
+    {
+     "kind": "polygon",
+     "points": [
+      [
+       40,
+       160
+      ],
+      [
+       250,
+       160
+      ],
+      [
+       250,
+       39
+      ]
+     ]
+    },
+    {
+     "kind": "polyline",
+     "points": [
+      [
+       236,
+       160
+      ],
+      [
+       236,
+       146
+      ],
+      [
+       250,
+       146
+      ]
+     ]
+    },
+    {
+     "kind": "text",
+     "x": 272,
+     "y": 104,
+     "text": "$s$"
+    },
+    {
+     "kind": "text",
+     "x": 145,
+     "y": 178,
+     "text": "$s\\sqrt{3}$"
+    },
+    {
+     "kind": "text",
+     "x": 130,
+     "y": 88,
+     "text": "$2s$"
+    },
+    {
+     "kind": "text",
+     "x": 92,
+     "y": 148,
+     "text": "$30^\\circ$"
+    }
+   ],
+   "id": "sd-trig-b04",
+   "type": "drawing"
+  },
+  {
+   "title": "Worked example",
+   "problem": "In a right triangle, $\\sin A = \\frac35$. Find $\\tan A$.",
+   "answer": "$\\frac34$",
+   "steps": [
+    {
+     "md": "Opposite 3, hypotenuse 5, so adjacent 4."
+    },
+    {
+     "md": "$\\tan A = \\frac34$"
+    }
+   ],
+   "id": "sd-trig-b05",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "$\\sin(2x + 10)^\\circ = \\cos(3x)^\\circ$ for acute angles. Find $x$.",
+   "answer": "16",
+   "steps": [
+    {
+     "md": "$2x + 10 + 3x = 90$"
+    },
+    {
+     "md": "$x = 16$"
+    }
+   ],
+   "id": "sd-trig-b06",
+   "type": "example"
+  },
+  {
+   "question": "$\\frac{\\pi}{6}$ radians is how many degrees?",
+   "explanation": "$180 \\div 6$",
+   "options": [
+    {
+     "md": "30",
+     "correct": true,
+     "why": "$180 \\div 6$"
+    },
+    {
+     "md": "60",
+     "correct": false,
+     "why": "That is $\\frac{\\pi}{3}$."
+    },
+    {
+     "md": "6",
+     "correct": false,
+     "why": "π stands for 180 degrees here."
+    }
+   ],
+   "id": "sd-trig-b07",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Mixing up the $\\sqrt2$ and $\\sqrt3$ triangles.",
+   "id": "sd-trig-b08",
+   "type": "callout"
+  },
+  {
+   "intro": "The hypotenuse of a 30-60-90 triangle is 10. Find the longer leg.",
+   "lines": [
+    "The hypotenuse is twice the shorter leg.",
+    "The shorter leg is half: 5.",
+    "The longer leg is $5\\sqrt2$."
+   ],
+   "wrongIndex": 2,
+   "explanation": "$\\sqrt2$ belongs to 45-45-90 triangles. The longer leg is $5\\sqrt3$.",
+   "id": "sd-trig-b09",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "sd-trig-e1",
+    "sd-trig-e2",
+    "sd-trig-e5",
+    "sd-trig-e6"
+   ],
+   "inline": [],
+   "id": "sd-trig-b10",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "The special triangles are on the reference sheet.",
+   "id": "sd-trig-b11",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Sketch and label.",
+    "Sine of an angle is cosine of its complement.",
+    "$\\pi$ radians is 180°."
+   ],
+   "id": "sd-trig-b12",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "sd-trig-e1",
+   "skill": "sd-trig",
+   "level": 2,
+   "hints": [
+    "Sketch the triangle, label opposite and hypotenuse, and find the third side."
+   ],
+   "points": 1,
+   "tags": [
+    "s_trig"
+   ],
+   "prompt": [
+    {
+     "md": "In triangle $ABC$, angle $C$ is a right angle and $\\sin A = \\frac{3}{5}$. What is the value of $\\tan A$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "3/4",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The opposite side is 3k and the hypotenuse is 5k, so the adjacent side is 4k. $\\tan A = \\frac{3}{4}$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sd-trig-e2",
+   "skill": "sd-trig",
+   "level": 2,
+   "hints": [
+    "The sides of a 30-60-90 triangle are in the ratio 1 : √3 : 2."
+   ],
+   "points": 1,
+   "tags": [
+    "s_3060"
+   ],
+   "prompt": [
+    {
+     "md": "In a right triangle, one angle measures 30° and the side opposite that angle has length 7. What is the length of the longer leg?",
+     "id": "q",
+     "type": "text"
+    },
+    {
+     "width": 260,
+     "height": 180,
+     "items": [
+      {
+       "kind": "polygon",
+       "opacity": 0.12,
+       "points": [
+        [
+         210,
+         60
+        ],
+        [
+         210,
+         150
+        ],
+        [
+         54,
+         150
+        ]
+       ],
+       "fill": "accent"
+      },
+      {
+       "kind": "polygon",
+       "points": [
+        [
+         210,
+         60
+        ],
+        [
+         210,
+         150
+        ],
+        [
+         54,
+         150
+        ]
+       ]
+      },
+      {
+       "kind": "polyline",
+       "points": [
+        [
+         210,
+         138
+        ],
+        [
+         198,
+         138
+        ],
+        [
+         198,
+         150
+        ]
+       ]
+      },
+      {
+       "kind": "text",
+       "x": 228,
+       "y": 105,
+       "text": "$7$"
+      },
+      {
+       "kind": "text",
+       "x": 98,
+       "y": 139,
+       "text": "$30^\\circ$"
+      }
+     ],
+     "id": "f",
+     "type": "drawing"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "$7\\sqrt{3}$",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "$14$",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "$7\\sqrt{2}$",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "$14\\sqrt{3}$",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The side opposite 30° is the shorter leg, 7. The longer leg is $\\sqrt3$ times that: $7\\sqrt3$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sd-trig-e3",
+   "skill": "sd-trig",
+   "level": 3,
+   "hints": [
+    "If the sine of one acute angle equals the cosine of another, what do the angles add to?"
+   ],
+   "points": 1,
+   "tags": [
+    "s_cof"
+   ],
+   "prompt": [
+    {
+     "md": "Two acute angles have measures $(2x + 1)^\\circ$ and $(x + 74)^\\circ$, and $\\sin(2x + 1)^\\circ = \\cos(x + 74)^\\circ$. What is the value of $x$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "5",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The angles are complementary: $3x + 75 = 90$, so $x = 5$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sd-trig-e4",
+   "skill": "sd-trig",
+   "level": 3,
+   "hints": [
+    "π radians is 180°."
+   ],
+   "points": 1,
+   "tags": [
+    "s_rad2"
+   ],
+   "prompt": [
+    {
+     "md": "An angle has a measure of $\\frac{7\\pi}{9}$ radians. What is the measure of the angle, in degrees?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "140",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$\\frac{7}{9} \\cdot 180 = 140$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sd-trig-e5",
+   "skill": "sd-trig",
+   "level": 2,
+   "hints": [
+    "Sketch the triangle, label opposite and hypotenuse, and find the third side."
+   ],
+   "points": 1,
+   "tags": [
+    "s_trig"
+   ],
+   "prompt": [
+    {
+     "md": "In triangle $ABC$, angle $C$ is a right angle and $\\sin A = \\frac{5}{13}$. What is the value of $\\tan A$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "5/12",
+    "alternatives": [
+     "0.417",
+     "0.416",
+     "0.4167",
+     "0.4166"
+    ],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The opposite side is 5k and the hypotenuse is 13k, so the adjacent side is 12k. $\\tan A = \\frac{5}{12}$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sd-trig-e6",
+   "skill": "sd-trig",
+   "level": 2,
+   "hints": [
+    "The sides of a 30-60-90 triangle are in the ratio 1 : √3 : 2."
+   ],
+   "points": 1,
+   "tags": [
+    "s_3060"
+   ],
+   "prompt": [
+    {
+     "md": "In a right triangle, one angle measures 30° and the side opposite that angle has length 5. What is the length of the longer leg?",
+     "id": "q",
+     "type": "text"
+    },
+    {
+     "width": 260,
+     "height": 180,
+     "items": [
+      {
+       "kind": "polygon",
+       "opacity": 0.12,
+       "points": [
+        [
+         210,
+         60
+        ],
+        [
+         210,
+         150
+        ],
+        [
+         54,
+         150
+        ]
+       ],
+       "fill": "accent"
+      },
+      {
+       "kind": "polygon",
+       "points": [
+        [
+         210,
+         60
+        ],
+        [
+         210,
+         150
+        ],
+        [
+         54,
+         150
+        ]
+       ]
+      },
+      {
+       "kind": "polyline",
+       "points": [
+        [
+         210,
+         138
+        ],
+        [
+         198,
+         138
+        ],
+        [
+         198,
+         150
+        ]
+       ]
+      },
+      {
+       "kind": "text",
+       "x": 228,
+       "y": 105,
+       "text": "$5$"
+      },
+      {
+       "kind": "text",
+       "x": 98,
+       "y": 139,
+       "text": "$30^\\circ$"
+      }
+     ],
+     "id": "f",
+     "type": "drawing"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "$5\\sqrt{3}$",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "$10$",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "$5\\sqrt{2}$",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "$10\\sqrt{3}$",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The side opposite 30° is the shorter leg, 5. The longer leg is $\\sqrt3$ times that: $5\\sqrt3$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sd-trig-e7",
+   "skill": "sd-trig",
+   "level": 3,
+   "hints": [
+    "If the sine of one acute angle equals the cosine of another, what do the angles add to?"
+   ],
+   "points": 1,
+   "tags": [
+    "s_cof"
+   ],
+   "prompt": [
+    {
+     "md": "Two acute angles have measures $(3x + 5)^\\circ$ and $(3x + 49)^\\circ$, and $\\sin(3x + 5)^\\circ = \\cos(3x + 49)^\\circ$. What is the value of $x$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "6",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The angles are complementary: $6x + 54 = 90$, so $x = 6$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sd-trig-e8",
+   "skill": "sd-trig",
+   "level": 3,
+   "hints": [
+    "π radians is 180°."
+   ],
+   "points": 1,
+   "tags": [
+    "s_rad2"
+   ],
+   "prompt": [
+    {
+     "md": "An angle has a measure of $\\frac{5\\pi}{6}$ radians. What is the measure of the angle, in degrees?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "150",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$\\frac{5}{6} \\cdot 180 = 150$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [
+  {
+   "id": "sd-trig-s-trig",
+   "skill": "sd-trig",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_trig"
+   ],
+   "generator": "s_trig",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sd-trig-s-cof",
+   "skill": "sd-trig",
+   "level": 3,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_cof"
+   ],
+   "generator": "s_cof",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sd-trig-s-3060",
+   "skill": "sd-trig",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_3060"
+   ],
+   "generator": "s_3060",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sd-trig-s-rad2",
+   "skill": "sd-trig",
+   "level": 3,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_rad2"
+   ],
+   "generator": "s_rad2",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "sd-trig-c1",
+   "skill": "sd-trig",
+   "kind": "basic",
+   "front": "$\\sin x^\\circ$ in terms of cosine",
+   "back": "$\\cos(90 - x)^\\circ$",
+   "tags": []
+  },
+  {
+   "id": "sd-trig-c2",
+   "skill": "sd-trig",
+   "kind": "basic",
+   "front": "30-60-90 sides",
+   "back": "$1 : \\sqrt3 : 2$",
+   "tags": []
+  },
+  {
+   "id": "sd-trig-c3",
+   "skill": "sd-trig",
+   "kind": "basic",
+   "front": "45-45-90 sides",
+   "back": "$1 : 1 : \\sqrt2$",
+   "tags": []
+  },
+  {
+   "id": "sd-trig-c4",
+   "skill": "sd-trig",
+   "kind": "basic",
+   "front": "SOH CAH TOA",
+   "back": "Sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, tangent is opposite over adjacent",
+   "tags": []
+  },
+  {
+   "id": "sd-trig-c5",
+   "skill": "sd-trig",
+   "kind": "basic",
+   "front": "$\\frac{\\pi}{4}$ radians",
+   "back": "45°",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "The longer leg is $5\\sqrt2$.",
+   "right": "$\\sqrt2$ belongs to 45-45-90 triangles. The longer leg is $5\\sqrt3$.",
+   "why": "Mixing up the $\\sqrt2$ and $\\sqrt3$ triangles."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

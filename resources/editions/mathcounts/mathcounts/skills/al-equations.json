@@ -1,0 +1,567 @@
+{
+ "id": "al-equations",
+ "title": "Equations from words",
+ "summary": "Turn stories, new symbols and consecutive integers into quick equations.",
+ "objectives": [
+  "Compare two situations to eliminate a variable",
+  "Follow a made-up operation",
+  "Use the middle of consecutive integers"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Equations from words\n\nThree pens and two notebooks cost \\$16. Five pens and two notebooks cost \\$22. You already know the price of a pen.",
+   "id": "al-equations-b01",
+   "type": "text"
+  },
+  {
+   "md": "Before writing equations, ask **what changed**. Whatever changed explains the difference.",
+   "id": "al-equations-b02",
+   "type": "text"
+  },
+  {
+   "kind": "remember",
+   "title": "Consecutive integers",
+   "md": "For an odd number of consecutive integers, the middle one equals the average.",
+   "id": "al-equations-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "3 pens and 2 notebooks cost \\$16. 5 pens and 2 notebooks cost \\$22. What does a notebook cost?",
+   "answer": "\\$3.50",
+   "steps": [
+    {
+     "md": "2 extra pens cost \\$6, so a pen is \\$3."
+    },
+    {
+     "md": "3 pens cost \\$9, leaving \\$7 for 2 notebooks."
+    }
+   ],
+   "id": "al-equations-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "If $a \\star b = 2a - b$, find $(5 \\star 3) \\star 4$.",
+   "answer": "10",
+   "steps": [
+    {
+     "md": "$5 \\star 3 = 10 - 3 = 7$"
+    },
+    {
+     "md": "$7 \\star 4 = 14 - 4 = 10$"
+    }
+   ],
+   "id": "al-equations-b05",
+   "type": "example"
+  },
+  {
+   "question": "Seven consecutive integers add to 70. What is the middle one?",
+   "explanation": "70 ÷ 7 = 10.",
+   "options": [
+    {
+     "md": "10",
+     "correct": true,
+     "why": "70 ÷ 7 = 10."
+    },
+    {
+     "md": "7",
+     "correct": false,
+     "why": "That is how many there are."
+    },
+    {
+     "md": "13",
+     "correct": false,
+     "why": "That is the greatest."
+    }
+   ],
+   "id": "al-equations-b06",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Solving for the wrong thing. Underline what the question asks before you start.",
+   "id": "al-equations-b07",
+   "type": "callout"
+  },
+  {
+   "intro": "Five consecutive integers add to 100. Find the greatest.",
+   "lines": [
+    "The average is 100 ÷ 5 = 20.",
+    "The middle integer is 20.",
+    "The greatest is 5 more: 25."
+   ],
+   "wrongIndex": 2,
+   "explanation": "From the middle of five integers to the end is only 2 steps, so the greatest is 22.",
+   "id": "al-equations-b08",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "al-equations-e1",
+    "al-equations-e2",
+    "al-equations-e4",
+    "al-equations-e5"
+   ],
+   "inline": [],
+   "id": "al-equations-b09",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "With a new symbol, copy the rule and put parentheses around whatever you substitute.",
+   "id": "al-equations-b10",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Compare before you compute.",
+    "Follow a new rule exactly as written.",
+    "Odd count of consecutive integers: average is the middle."
+   ],
+   "id": "al-equations-b11",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "al-equations-e1",
+   "skill": "al-equations",
+   "level": 1,
+   "hints": [
+    "The number of notebooks is the same both times. What explains the difference in cost?"
+   ],
+   "points": 1,
+   "tags": [
+    "al_shop"
+   ],
+   "prompt": [
+    {
+     "md": "3 pens and 5 notebooks cost \\$31. 5 pens and 5 notebooks cost \\$35. In dollars, how much does one notebook cost?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "5",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "dollars",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "2 extra pens cost $35 - 31 = 4$ dollars, so a pen is 2 dollars. Then $5n = 31 - 6 = 25$ and $n = 5$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "al-equations-e2",
+   "skill": "al-equations",
+   "level": 1,
+   "hints": [
+    "Do the parentheses first, then use the result as the new first number."
+   ],
+   "points": 1,
+   "tags": [
+    "al_op"
+   ],
+   "prompt": [
+    {
+     "md": "The operation \\star is defined by $a \\star b = 3a - b$. What is the value of $(8 \\star 7) \\star 2$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "49",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$8 \\star 7 = 24 - 7 = 17$. Then $17 \\star 2 = 51 - 2 = 49$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "al-equations-e3",
+   "skill": "al-equations",
+   "level": 2,
+   "hints": [
+    "With an odd number of consecutive integers, the middle one is the average."
+   ],
+   "points": 1,
+   "tags": [
+    "al_consec"
+   ],
+   "prompt": [
+    {
+     "md": "The sum of 5 consecutive integers is 60. What is the greatest of these integers?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "14",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The middle integer is $60 \\div 5 = 12$. The greatest is 2 more, **14**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "al-equations-e4",
+   "skill": "al-equations",
+   "level": 1,
+   "hints": [
+    "The number of notebooks is the same both times. What explains the difference in cost?"
+   ],
+   "points": 1,
+   "tags": [
+    "al_shop"
+   ],
+   "prompt": [
+    {
+     "md": "5 pens and 4 notebooks cost \\$61. 8 pens and 4 notebooks cost \\$76. In dollars, how much does one notebook cost?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "9",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "dollars",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "3 extra pens cost $76 - 61 = 15$ dollars, so a pen is 5 dollars. Then $4n = 61 - 25 = 36$ and $n = 9$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "al-equations-e5",
+   "skill": "al-equations",
+   "level": 1,
+   "hints": [
+    "Do the parentheses first, then use the result as the new first number."
+   ],
+   "points": 1,
+   "tags": [
+    "al_op"
+   ],
+   "prompt": [
+    {
+     "md": "The operation \\star is defined by $a \\star b = 3a - b$. What is the value of $(8 \\star 3) \\star 3$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "60",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$8 \\star 3 = 24 - 3 = 21$. Then $21 \\star 3 = 63 - 3 = 60$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "al-equations-e6",
+   "skill": "al-equations",
+   "level": 2,
+   "hints": [
+    "With an odd number of consecutive integers, the middle one is the average."
+   ],
+   "points": 1,
+   "tags": [
+    "al_consec"
+   ],
+   "prompt": [
+    {
+     "md": "The sum of 7 consecutive integers is 161. What is the greatest of these integers?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "26",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The middle integer is $161 \\div 7 = 23$. The greatest is 3 more, **26**.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "al-equations-e7",
+   "skill": "al-equations",
+   "level": 1,
+   "hints": [
+    "The number of notebooks is the same both times. What explains the difference in cost?"
+   ],
+   "points": 1,
+   "tags": [
+    "al_shop"
+   ],
+   "prompt": [
+    {
+     "md": "3 pens and 5 notebooks cost \\$44. 6 pens and 5 notebooks cost \\$53. In dollars, how much does one notebook cost?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "7",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "dollars",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "3 extra pens cost $53 - 44 = 9$ dollars, so a pen is 3 dollars. Then $5n = 44 - 9 = 35$ and $n = 7$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "al-equations-e8",
+   "skill": "al-equations",
+   "level": 1,
+   "hints": [
+    "Do the parentheses first, then use the result as the new first number."
+   ],
+   "points": 1,
+   "tags": [
+    "al_op"
+   ],
+   "prompt": [
+    {
+     "md": "The operation \\star is defined by $a \\star b = 3a - b$. What is the value of $(8 \\star 7) \\star 4$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "47",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$8 \\star 7 = 24 - 7 = 17$. Then $17 \\star 4 = 51 - 4 = 47$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [
+  {
+   "id": "al-equations-al-shop",
+   "skill": "al-equations",
+   "level": 1,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "al_shop"
+   ],
+   "generator": "al_shop",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "al-equations-al-op",
+   "skill": "al-equations",
+   "level": 1,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "al_op"
+   ],
+   "generator": "al_op",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "al-equations-al-consec",
+   "skill": "al-equations",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "al_consec"
+   ],
+   "generator": "al_consec",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "al-equations-c1",
+   "skill": "al-equations",
+   "kind": "basic",
+   "front": "Middle of an odd number of consecutive integers",
+   "back": "The average",
+   "tags": []
+  },
+  {
+   "id": "al-equations-c2",
+   "skill": "al-equations",
+   "kind": "basic",
+   "front": "Sum of the first $n$ odd numbers",
+   "back": "$n^2$",
+   "tags": []
+  },
+  {
+   "id": "al-equations-c3",
+   "skill": "al-equations",
+   "kind": "basic",
+   "front": "$1 + 2 + \\cdots + n$",
+   "back": "$\\frac{n(n+1)}{2}$",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "The greatest is 5 more: 25.",
+   "right": "From the middle of five integers to the end is only 2 steps, so the greatest is 22.",
+   "why": "Solving for the wrong thing. Underline what the question asks before you start."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

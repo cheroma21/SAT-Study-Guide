@@ -1,0 +1,676 @@
+{
+ "id": "sd-circles",
+ "title": "Circles, solids and scale",
+ "summary": "Work with circle equations, arcs, cylinders and scale factors.",
+ "objectives": [
+  "Complete the square for a circle",
+  "Find an arc length",
+  "Scale areas and volumes"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Circles, solids and scale\n\n$x^2 - 6x + y^2 + 4y = 12$ is a circle. Its center and radius are hiding one step away.",
+   "id": "sd-circles-b01",
+   "type": "text"
+  },
+  {
+   "md": "**Complete the square** twice. Take half of each middle number, square it, and add it to both sides.",
+   "id": "sd-circles-b02",
+   "type": "text"
+  },
+  {
+   "kind": "theorem",
+   "title": "Circle",
+   "md": "$(x-h)^2 + (y-k)^2 = r^2$ has center $(h, k)$ and radius $r$.",
+   "id": "sd-circles-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "Find the radius of $x^2 - 6x + y^2 + 4y = 12$.",
+   "answer": "5",
+   "steps": [
+    {
+     "md": "Add 9 and 4: $(x-3)^2 + (y+2)^2 = 25$."
+    },
+    {
+     "md": "$r = \\sqrt{25} = 5$"
+    }
+   ],
+   "id": "sd-circles-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "A circle has circumference 24. Find the arc for a 60° angle.",
+   "answer": "4",
+   "steps": [
+    {
+     "md": "$\\frac{60}{360} = \\frac16$"
+    },
+    {
+     "md": "$\\frac16 \\cdot 24 = 4$"
+    }
+   ],
+   "id": "sd-circles-b05",
+   "type": "example"
+  },
+  {
+   "title": "Move the circle",
+   "prompts": [
+    "Which way does the circle move when h grows?"
+   ],
+   "plot": {
+    "xMin": -8,
+    "xMax": 8,
+    "yMin": -6,
+    "yMax": 6,
+    "xPi": false,
+    "grid": true,
+    "axes": true,
+    "equalAspect": true,
+    "curves": [
+     {
+      "id": "egj2v",
+      "expr": "k+sqrt(r^2-(x-h)^2)",
+      "degrees": false,
+      "color": "accent",
+      "dashed": false,
+      "width": 2.2,
+      "domainMinOpen": false,
+      "domainMaxOpen": false
+     },
+     {
+      "id": "z38zo",
+      "expr": "k-sqrt(r^2-(x-h)^2)",
+      "degrees": false,
+      "color": "accent",
+      "dashed": false,
+      "width": 2.2,
+      "domainMinOpen": false,
+      "domainMaxOpen": false
+     }
+    ],
+    "parametric": [],
+    "polar": [],
+    "points": [],
+    "lines": [],
+    "regions": [],
+    "labels": []
+   },
+   "params": [
+    {
+     "name": "h",
+     "label": "h",
+     "min": -3,
+     "max": 3,
+     "step": 1,
+     "value": 2
+    },
+    {
+     "name": "k",
+     "label": "k",
+     "min": -2,
+     "max": 2,
+     "step": 1,
+     "value": 1
+    },
+    {
+     "name": "r",
+     "label": "r",
+     "min": 1,
+     "max": 4,
+     "step": 1,
+     "value": 3
+    }
+   ],
+   "id": "sd-circles-b06",
+   "type": "explore"
+  },
+  {
+   "question": "Each edge of a cube doubles. The volume is multiplied by what?",
+   "explanation": "$2^3$",
+   "options": [
+    {
+     "md": "8",
+     "correct": true,
+     "why": "$2^3$"
+    },
+    {
+     "md": "2",
+     "correct": false,
+     "why": "That is the edge."
+    },
+    {
+     "md": "4",
+     "correct": false,
+     "why": "That is the area of a face."
+    }
+   ],
+   "id": "sd-circles-b07",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Giving $r^2$ when the question asks for the radius.",
+   "id": "sd-circles-b08",
+   "type": "callout"
+  },
+  {
+   "intro": "Find the center of $(x + 3)^2 + (y - 1)^2 = 16$.",
+   "lines": [
+    "The form is $(x-h)^2 + (y-k)^2 = r^2$.",
+    "The center is $(3, 1)$.",
+    "The radius is 4."
+   ],
+   "wrongIndex": 1,
+   "explanation": "$x + 3 = x - (-3)$, so the center is $(-3, 1)$.",
+   "id": "sd-circles-b09",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "sd-circles-e1",
+    "sd-circles-e5",
+    "sd-circles-e2",
+    "sd-circles-e3"
+   ],
+   "inline": [],
+   "id": "sd-circles-b10",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "The reference sheet has volume formulas. It does not have the circle equation, so learn it.",
+   "id": "sd-circles-b11",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Complete the square twice.",
+    "Arc and sector are fractions of the circle.",
+    "Volume scales by $k^3$."
+   ],
+   "id": "sd-circles-b12",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "sd-circles-e1",
+   "skill": "sd-circles",
+   "level": 1,
+   "hints": [
+    "V = πr²h."
+   ],
+   "points": 1,
+   "tags": [
+    "s_cyl"
+   ],
+   "prompt": [
+    {
+     "md": "A right circular cylinder has a volume of $24\\pi$ cubic centimeters and a height of 6 centimeters. What is the radius of the base, in centimeters?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "2",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$\\pi r^2 \\cdot 6 = 24\\pi$, so $r^2 = 4$ and $r = 2$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sd-circles-e2",
+   "skill": "sd-circles",
+   "level": 2,
+   "hints": [
+    "Complete the square for x and for y."
+   ],
+   "points": 1,
+   "tags": [
+    "s_circ"
+   ],
+   "prompt": [
+    {
+     "md": "$x^2 - 8x + y^2 - 4y = -16$\n\nThe given equation defines a circle in the $xy$-plane. What is the radius of the circle?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "2",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "Add 16 and 4 to both sides: $(x - 4)^2 + (y - 2)^2 = 4$. The radius is $\\sqrt{4} = 2$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sd-circles-e3",
+   "skill": "sd-circles",
+   "level": 2,
+   "hints": [
+    "The arc is the same fraction of the circumference as the angle is of 360°."
+   ],
+   "points": 1,
+   "tags": [
+    "s_arc"
+   ],
+   "prompt": [
+    {
+     "md": "Points $A$ and $B$ lie on a circle with center $O$ and a circumference of 24. The measure of angle $AOB$ is 30°. What is the length of minor arc $AB$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "2",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$\\frac{30}{360} \\cdot 24 = 2$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sd-circles-e4",
+   "skill": "sd-circles",
+   "level": 3,
+   "hints": [
+    "Lengths, areas and volumes scale by different powers."
+   ],
+   "points": 1,
+   "tags": [
+    "s_scale"
+   ],
+   "prompt": [
+    {
+     "md": "Square $M$ has an area of 15 square inches. Each side of square $N$ is 5 times as long as a side of square $M$. What is the area of square $N$, in square inches?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "375",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "Area scales by $5^2 = 25$, so the answer is $15 \\cdot 25 = 375$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sd-circles-e5",
+   "skill": "sd-circles",
+   "level": 1,
+   "hints": [
+    "V = πr²h."
+   ],
+   "points": 1,
+   "tags": [
+    "s_cyl"
+   ],
+   "prompt": [
+    {
+     "md": "A right circular cylinder has a volume of $99\\pi$ cubic centimeters and a height of 11 centimeters. What is the radius of the base, in centimeters?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "3",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$\\pi r^2 \\cdot 11 = 99\\pi$, so $r^2 = 9$ and $r = 3$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sd-circles-e6",
+   "skill": "sd-circles",
+   "level": 2,
+   "hints": [
+    "Complete the square for x and for y."
+   ],
+   "points": 1,
+   "tags": [
+    "s_circ"
+   ],
+   "prompt": [
+    {
+     "md": "$x^2 + 6x + y^2 + 6y = 63$\n\nThe given equation defines a circle in the $xy$-plane. What is the radius of the circle?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "9",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "Add 9 and 9 to both sides: $(x + 3)^2 + (y + 3)^2 = 81$. The radius is $\\sqrt{81} = 9$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sd-circles-e7",
+   "skill": "sd-circles",
+   "level": 2,
+   "hints": [
+    "The arc is the same fraction of the circumference as the angle is of 360°."
+   ],
+   "points": 1,
+   "tags": [
+    "s_arc"
+   ],
+   "prompt": [
+    {
+     "md": "Points $A$ and $B$ lie on a circle with center $O$ and a circumference of 48. The measure of angle $AOB$ is 45°. What is the length of minor arc $AB$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "6",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$\\frac{45}{360} \\cdot 48 = 6$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sd-circles-e8",
+   "skill": "sd-circles",
+   "level": 3,
+   "hints": [
+    "Lengths, areas and volumes scale by different powers."
+   ],
+   "points": 1,
+   "tags": [
+    "s_scale"
+   ],
+   "prompt": [
+    {
+     "md": "Square $M$ has an area of 13 square inches. Each side of square $N$ is 3 times as long as a side of square $M$. What is the area of square $N$, in square inches?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "117",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "Area scales by $3^2 = 9$, so the answer is $13 \\cdot 9 = 117$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [
+  {
+   "id": "sd-circles-s-cyl",
+   "skill": "sd-circles",
+   "level": 1,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_cyl"
+   ],
+   "generator": "s_cyl",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sd-circles-s-circ",
+   "skill": "sd-circles",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_circ"
+   ],
+   "generator": "s_circ",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sd-circles-s-arc",
+   "skill": "sd-circles",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_arc"
+   ],
+   "generator": "s_arc",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sd-circles-s-scale",
+   "skill": "sd-circles",
+   "level": 3,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_scale"
+   ],
+   "generator": "s_scale",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "sd-circles-c1",
+   "skill": "sd-circles",
+   "kind": "basic",
+   "front": "$(x-h)^2 + (y-k)^2 = r^2$",
+   "back": "Center $(h, k)$, radius $r$",
+   "tags": []
+  },
+  {
+   "id": "sd-circles-c2",
+   "skill": "sd-circles",
+   "kind": "basic",
+   "front": "Arc length",
+   "back": "$\\frac{\\theta}{360} \\cdot 2\\pi r$",
+   "tags": []
+  },
+  {
+   "id": "sd-circles-c3",
+   "skill": "sd-circles",
+   "kind": "basic",
+   "front": "Sector area",
+   "back": "$\\frac{\\theta}{360} \\cdot \\pi r^2$",
+   "tags": []
+  },
+  {
+   "id": "sd-circles-c4",
+   "skill": "sd-circles",
+   "kind": "basic",
+   "front": "Volume of a cylinder",
+   "back": "$\\pi r^2 h$",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "The center is $(3, 1)$.",
+   "right": "$x + 3 = x - (-3)$, so the center is $(-3, 1)$.",
+   "why": "Giving $r^2$ when the question asks for the radius."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

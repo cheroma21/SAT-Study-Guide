@@ -1,0 +1,930 @@
+{
+ "id": "wc-words",
+ "title": "Words in context",
+ "summary": "Pick the most logical and precise word for a blank.",
+ "objectives": [
+  "Predict a word from the clues",
+  "Use contrast and restatement clues",
+  "Reject words that are only roughly right"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Words in context\n\nThese come first in every module. Done well, they take 30 seconds each and leave time for the harder reading.",
+   "id": "wc-words-b01",
+   "type": "text"
+  },
+  {
+   "md": "Every blank has a **clue** somewhere in the text: a contrast word, a restatement after a colon, or an example. Cover the choices, find the clue, and write your own word.",
+   "id": "wc-words-b02",
+   "type": "text"
+  },
+  {
+   "kind": "remember",
+   "title": "Clue words",
+   "md": "**Same direction:** because, so, indeed, a colon. **Opposite direction:** although, instead, far from, yet.",
+   "id": "wc-words-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "“Far from ______, the critic praised every scene.” What kind of word fits?",
+   "answer": "A negative word such as “dismissive”",
+   "steps": [
+    {
+     "md": "“Praised every scene” is the clue. It is positive."
+    },
+    {
+     "md": "“Far from” flips it, so the blank is negative."
+    },
+    {
+     "md": "Your own word: harsh. Look for the choice closest to that."
+    }
+   ],
+   "id": "wc-words-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "“The path was ______: hikers found loose rock at every turn.” What kind of word fits?",
+   "answer": "A word such as “treacherous”",
+   "steps": [
+    {
+     "md": "The colon says the rest explains the blank."
+    },
+    {
+     "md": "Loose rock at every turn makes a path unsafe."
+    }
+   ],
+   "id": "wc-words-b05",
+   "type": "example"
+  },
+  {
+   "title": "Trap and fix",
+   "leftTitle": "The trap",
+   "rightTitle": "What to do",
+   "rows": [
+    {
+     "label": "Topic word",
+     "left": "It sounds like the subject of the passage",
+     "right": "Ask whether the clue supports it"
+    },
+    {
+     "label": "Half right",
+     "left": "It fits the tone but not the meaning",
+     "right": "Put it in the sentence and reread"
+    },
+    {
+     "label": "Hard word",
+     "left": "It is picked because it sounds smart",
+     "right": "Choose it only if its meaning matches yours"
+    }
+   ],
+   "id": "wc-words-b06",
+   "type": "compare"
+  },
+  {
+   "question": "“Although the bridge looks fragile, it is ______.” Which direction does the blank go?",
+   "explanation": "“Although” sets up a contrast.",
+   "options": [
+    {
+     "md": "Opposite of fragile",
+     "correct": true,
+     "why": "“Although” sets up a contrast."
+    },
+    {
+     "md": "Same as fragile",
+     "correct": false,
+     "why": "That would need “because” or “indeed”."
+    },
+    {
+     "md": "No direction is given",
+     "correct": false,
+     "why": "“Although” is the clue."
+    }
+   ],
+   "id": "wc-words-b07",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Reading the choices first. A tempting word makes you bend the sentence to fit it.",
+   "id": "wc-words-b08",
+   "type": "callout"
+  },
+  {
+   "intro": "“The speech was anything but brief: it lasted ______ hours.” Pick a word.",
+   "lines": [
+    "“Anything but brief” means long.",
+    "The blank describes the length.",
+    "So “two short” works."
+   ],
+   "wrongIndex": 2,
+   "explanation": "The blank must show length, such as “four”. “Short” goes the wrong way.",
+   "id": "wc-words-b09",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "wc-words-e1",
+    "wc-words-e2",
+    "wc-words-e7",
+    "wc-words-e3"
+   ],
+   "inline": [],
+   "id": "wc-words-b10",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "If two choices mean the same thing, neither can be right.",
+   "id": "wc-words-b11",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Cover the choices.",
+    "Find the clue and its direction.",
+    "Match the meaning of your own word."
+   ],
+   "id": "wc-words-b12",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "wc-words-e1",
+   "skill": "wc-words",
+   "level": 1,
+   "hints": [
+    "What does “Instead” tell you about the blank?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-words-e1"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Early reviewers expected the pianist’s second album to repeat the formula of her first. Instead, the recording was strikingly \\_\\_\\_\\_\\_\\_: she traded solo ballads for a full brass section and sang in three languages.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical and precise word or phrase?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "inventive",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "predictable",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "cautious",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "brief",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "“Instead” contrasts with repeating a formula, and the brass section and three languages show new ideas. “Inventive” fits both clues.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-words-e2",
+   "skill": "wc-words",
+   "level": 1,
+   "hints": [
+    "The second sentence explains the first. Which phrase matches the blank?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-words-e2"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Because the wooden bridge had been repaired so many times, engineers could not say which of its beams were \\_\\_\\_\\_\\_\\_. Records from the year it was built were too vague to separate first materials from later replacements.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical and precise word or phrase?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "original",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "sturdy",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "expensive",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "visible",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The second sentence restates the problem as separating “first materials” from replacements. The missing word must mean “first”.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-words-e3",
+   "skill": "wc-words",
+   "level": 2,
+   "hints": [
+    "How strong is the evidence described here?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-words-e3"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The historian’s argument rests on a single letter whose author and date are both uncertain. Colleagues who admire her prose have nonetheless called the claim \\_\\_\\_\\_\\_\\_, noting that no second source supports it.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical and precise word or phrase?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "tenuous",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "meticulous",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "derivative",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "conventional",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The claim depends on one uncertain source with no backup, so it is weakly supported. That is what “tenuous” means.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-words-e4",
+   "skill": "wc-words",
+   "level": 2,
+   "hints": [
+    "The example shows flooding that is still there, but smaller."
+   ],
+   "points": 1,
+   "tags": [
+    "wc-words-e4"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Tidal marshes do not stop a storm surge outright, but they can \\_\\_\\_\\_\\_\\_ its effects. As water pushes through dense grass it slows, and homes behind the marsh flood less deeply than homes behind open mud.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical and precise word or phrase?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "mitigate",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "forecast",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "replicate",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "exaggerate",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The marsh does not stop the surge but makes flooding less deep. “Mitigate” means to make less severe.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-words-e5",
+   "skill": "wc-words",
+   "level": 3,
+   "hints": [
+    "“Far from” flips the meaning. Which word are the letters disproving?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-words-e5"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Although the two composers are often described as rivals, their letters reveal a relationship that was far from \\_\\_\\_\\_\\_\\_. Each routinely sent the other unfinished scores, and each revised in response to the comments that came back.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical and precise word or phrase?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "adversarial",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "collegial",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "transparent",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "enduring",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "“Far from” reverses the blank, and the letters show cooperation. So the blank names the opposite of cooperation, “adversarial”. “Collegial” is the trap, because it describes what the relationship was.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-words-e6",
+   "skill": "wc-words",
+   "level": 3,
+   "hints": [
+    "Does the evidence show the label is nice, or that it is inaccurate?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-words-e6"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The museum’s new director is frequently called a reformer, but the label is \\_\\_\\_\\_\\_\\_. Nearly every change she has announced, from evening hours to free admission for students, was drafted and funded under her predecessor.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical and precise word or phrase?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "misleading",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "flattering",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "redundant",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "obscure",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The changes were not hers, so “reformer” gives a wrong impression. It may be flattering too, but the evidence given is about accuracy.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-words-e7",
+   "skill": "wc-words",
+   "level": 1,
+   "hints": [
+    "What has to happen before water can roll down?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-words-e7"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The desert beetle’s shell looks smooth, but under a microscope it is covered in tiny bumps. These bumps \\_\\_\\_\\_\\_\\_ water from the morning fog, and the droplets then roll down to the beetle’s mouth.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical and precise word or phrase?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "collect",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "resist",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "imitate",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "measure",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The droplets roll to the beetle’s mouth, so the bumps must gather water from the fog.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-words-e8",
+   "skill": "wc-words",
+   "level": 2,
+   "hints": [
+    "The phrase after the comma defines the blank."
+   ],
+   "points": 1,
+   "tags": [
+    "wc-words-e8"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Economists once treated the two markets as \\_\\_\\_\\_\\_\\_, assuming that a change in one would leave the other untouched. A decade of data has shown that prices in each rise and fall together.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical and precise word or phrase?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "independent",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "identical",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "profitable",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "unpredictable",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The assumption was that a change in one would not touch the other. That is what “independent” means.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-words-e9",
+   "skill": "wc-words",
+   "level": 2,
+   "hints": [
+    "What kind of person changes one comma and tries again?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-words-e9"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The poet’s notebooks reveal how \\_\\_\\_\\_\\_\\_ she was in revising: a single line about a gate appears in thirty-one versions, some differing by only a comma.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical and precise word or phrase?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "meticulous",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "reluctant",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "spontaneous",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "secretive",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Thirty-one versions of one line, down to a comma, shows extreme care.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-words-e10",
+   "skill": "wc-words",
+   "level": 3,
+   "hints": [
+    "If there were hints early on, what was the ending not?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-words-e10"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Some critics have praised the novel’s ending as a bold surprise. A careful reader will find it less \\_\\_\\_\\_\\_\\_ than that: hints of the narrator’s true identity appear as early as the second chapter.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical and precise word or phrase?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "unforeseeable",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "satisfying",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "ambitious",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "explicit",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The hints mean a reader could see the ending coming. So it is less impossible to predict than critics claim.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wc-words-e11",
+   "skill": "wc-words",
+   "level": 3,
+   "hints": [
+    "Is the response all positive, all negative, or both?"
+   ],
+   "points": 1,
+   "tags": [
+    "wc-words-e11"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The committee did not reject the proposal outright. Its response was more \\_\\_\\_\\_\\_\\_, welcoming the plan’s goals while questioning nearly every figure used to support them.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text with the most logical and precise word or phrase?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "equivocal",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "enthusiastic",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "dismissive",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "uniform",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Welcoming one part and questioning another is a mixed response, which “equivocal” describes. “Dismissive” is ruled out by the first sentence.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [],
+ "cards": [
+  {
+   "id": "wc-words-c1",
+   "skill": "wc-words",
+   "kind": "basic",
+   "front": "tenuous",
+   "back": "Weak or thin, like a shaky link",
+   "tags": []
+  },
+  {
+   "id": "wc-words-c2",
+   "skill": "wc-words",
+   "kind": "basic",
+   "front": "corroborate",
+   "back": "To support with more evidence",
+   "tags": []
+  },
+  {
+   "id": "wc-words-c3",
+   "skill": "wc-words",
+   "kind": "basic",
+   "front": "ambivalent",
+   "back": "Having mixed feelings",
+   "tags": []
+  },
+  {
+   "id": "wc-words-c4",
+   "skill": "wc-words",
+   "kind": "basic",
+   "front": "mitigate",
+   "back": "To make less severe",
+   "tags": []
+  },
+  {
+   "id": "wc-words-c5",
+   "skill": "wc-words",
+   "kind": "basic",
+   "front": "ubiquitous",
+   "back": "Found everywhere",
+   "tags": []
+  },
+  {
+   "id": "wc-words-c6",
+   "skill": "wc-words",
+   "kind": "basic",
+   "front": "refute",
+   "back": "To prove wrong",
+   "tags": []
+  },
+  {
+   "id": "wc-words-c7",
+   "skill": "wc-words",
+   "kind": "basic",
+   "front": "anomalous",
+   "back": "Not fitting the usual pattern",
+   "tags": []
+  },
+  {
+   "id": "wc-words-c8",
+   "skill": "wc-words",
+   "kind": "basic",
+   "front": "pragmatic",
+   "back": "Practical rather than idealistic",
+   "tags": []
+  },
+  {
+   "id": "wc-words-c9",
+   "skill": "wc-words",
+   "kind": "basic",
+   "front": "meticulous",
+   "back": "Very careful about details",
+   "tags": []
+  },
+  {
+   "id": "wc-words-c10",
+   "skill": "wc-words",
+   "kind": "basic",
+   "front": "novel (adjective)",
+   "back": "New and different",
+   "tags": []
+  },
+  {
+   "id": "wc-words-c11",
+   "skill": "wc-words",
+   "kind": "basic",
+   "front": "undermine",
+   "back": "To weaken",
+   "tags": []
+  },
+  {
+   "id": "wc-words-c12",
+   "skill": "wc-words",
+   "kind": "basic",
+   "front": "inherent",
+   "back": "Built in, a natural part of",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "So “two short” works.",
+   "right": "The blank must show length, such as “four”. “Short” goes the wrong way.",
+   "why": "Reading the choices first. A tempting word makes you bend the sentence to fit it."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

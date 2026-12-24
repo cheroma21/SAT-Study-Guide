@@ -1,0 +1,551 @@
+{
+ "id": "ct-arrange",
+ "title": "Arrangements",
+ "summary": "Count orders, handle repeated letters and keep people together or apart.",
+ "objectives": [
+  "Count arrangements with factorials",
+  "Divide out repeated items",
+  "Count seatings with restrictions"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Arrangements\n\nFive friends, five chairs: 120 ways to sit. Add “Ana will not sit by Ben” and the count changes. You will find it without listing a thing.",
+   "id": "ct-arrange-b01",
+   "type": "text"
+  },
+  {
+   "md": "Fill the positions one at a time and **multiply** the number of choices. If some items look the same, you have counted each picture several times, so **divide**.",
+   "id": "ct-arrange-b02",
+   "type": "text"
+  },
+  {
+   "kind": "definition",
+   "title": "Repeated items",
+   "md": "The number of arrangements of $n$ items, where one kind repeats $a$ times and another $b$ times, is $\\frac{n!}{a!\\,b!}$.",
+   "id": "ct-arrange-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "How many arrangements of the letters in SEEDS are there?",
+   "answer": "30",
+   "steps": [
+    {
+     "md": "Five letters: two S, two E, one D."
+    },
+    {
+     "md": "$\\frac{5!}{2!\\,2!} = \\frac{120}{4} = 30$"
+    }
+   ],
+   "id": "ct-arrange-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "Four friends sit in a row. Two refuse to sit together. How many ways?",
+   "answer": "12",
+   "steps": [
+    {
+     "md": "All arrangements: $4! = 24$."
+    },
+    {
+     "md": "Together: glue them into one block, $3! \\cdot 2 = 12$."
+    },
+    {
+     "md": "Apart: $24 - 12 = 12$."
+    }
+   ],
+   "id": "ct-arrange-b05",
+   "type": "example"
+  },
+  {
+   "question": "How many arrangements does AAA have?",
+   "explanation": "$\\frac{3!}{3!} = 1$. Swapping equal letters changes nothing.",
+   "options": [
+    {
+     "md": "1",
+     "correct": true,
+     "why": "$\\frac{3!}{3!} = 1$. Swapping equal letters changes nothing."
+    },
+    {
+     "md": "6",
+     "correct": false,
+     "why": "That treats the three As as different."
+    },
+    {
+     "md": "3",
+     "correct": false,
+     "why": "Moving an A leaves the same word."
+    }
+   ],
+   "id": "ct-arrange-b06",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Forgetting that the glued pair can sit in 2 orders.",
+   "id": "ct-arrange-b07",
+   "type": "callout"
+  },
+  {
+   "intro": "Two of five people must sit together. Count the seatings.",
+   "lines": [
+    "Glue the pair into one block.",
+    "Now there are 4 things to arrange: $4! = 24$.",
+    "The answer is 24."
+   ],
+   "wrongIndex": 2,
+   "explanation": "The two people inside the block can switch places, so multiply by 2 to get 48.",
+   "id": "ct-arrange-b08",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "ct-arrange-e1",
+    "ct-arrange-e3",
+    "ct-arrange-e5",
+    "ct-arrange-e7"
+   ],
+   "inline": [],
+   "id": "ct-arrange-b09",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "“Not together” is almost always everything minus “together”.",
+   "id": "ct-arrange-b10",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Multiply choices for each position.",
+    "Divide by the factorial of each repeat.",
+    "Glue for together, subtract for apart."
+   ],
+   "id": "ct-arrange-b11",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "ct-arrange-e1",
+   "skill": "ct-arrange",
+   "level": 1,
+   "hints": [
+    "Arrange the letters as if all were different, then divide by the ways repeated letters can swap among themselves."
+   ],
+   "points": 1,
+   "tags": [
+    "ct_word"
+   ],
+   "prompt": [
+    {
+     "md": "In how many distinguishable ways can the letters of LEVEL be arranged?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "30",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "ways",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "There are 5 letters, with repeats of size 2, 2: $\\frac{5!}{2! \\cdot 2!} = 30$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "ct-arrange-e2",
+   "skill": "ct-arrange",
+   "level": 3,
+   "hints": [
+    "Count every arrangement, then subtract the ones where Ana and Ben are together. Glue them into one block."
+   ],
+   "points": 1,
+   "tags": [
+    "ct_apart"
+   ],
+   "prompt": [
+    {
+     "md": "Six friends sit in a row of 6 chairs. Two of them, Ana and Ben, refuse to sit next to each other. How many seating arrangements are possible?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "480",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "arrangements",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "All arrangements: $6! = 720$. Together: $2 \\cdot 5! = 240$. Apart: $720 - 240 = 480$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "ct-arrange-e3",
+   "skill": "ct-arrange",
+   "level": 1,
+   "hints": [
+    "Arrange the letters as if all were different, then divide by the ways repeated letters can swap among themselves."
+   ],
+   "points": 1,
+   "tags": [
+    "ct_word"
+   ],
+   "prompt": [
+    {
+     "md": "In how many distinguishable ways can the letters of BANANA be arranged?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "60",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "ways",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "There are 6 letters, with repeats of size 3, 2: $\\frac{6!}{3! \\cdot 2!} = 60$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "ct-arrange-e4",
+   "skill": "ct-arrange",
+   "level": 3,
+   "hints": [
+    "Count every arrangement, then subtract the ones where Ana and Ben are together. Glue them into one block."
+   ],
+   "points": 1,
+   "tags": [
+    "ct_apart"
+   ],
+   "prompt": [
+    {
+     "md": "Seven friends sit in a row of 7 chairs. Two of them, Ana and Ben, refuse to sit next to each other. How many seating arrangements are possible?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "3600",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "arrangements",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "All arrangements: $7! = 5040$. Together: $2 \\cdot 6! = 1440$. Apart: $5040 - 1440 = 3600$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "ct-arrange-e5",
+   "skill": "ct-arrange",
+   "level": 1,
+   "hints": [
+    "Arrange the letters as if all were different, then divide by the ways repeated letters can swap among themselves."
+   ],
+   "points": 1,
+   "tags": [
+    "ct_word"
+   ],
+   "prompt": [
+    {
+     "md": "In how many distinguishable ways can the letters of PEPPER be arranged?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "60",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "ways",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "There are 6 letters, with repeats of size 3, 2: $\\frac{6!}{3! \\cdot 2!} = 60$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "ct-arrange-e6",
+   "skill": "ct-arrange",
+   "level": 3,
+   "hints": [
+    "Count every arrangement, then subtract the ones where Ana and Ben are together. Glue them into one block."
+   ],
+   "points": 1,
+   "tags": [
+    "ct_apart"
+   ],
+   "prompt": [
+    {
+     "md": "Five friends sit in a row of 5 chairs. Two of them, Ana and Ben, refuse to sit next to each other. How many seating arrangements are possible?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "72",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "arrangements",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "All arrangements: $5! = 120$. Together: $2 \\cdot 4! = 48$. Apart: $120 - 48 = 72$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "ct-arrange-e7",
+   "skill": "ct-arrange",
+   "level": 1,
+   "hints": [
+    "Arrange the letters as if all were different, then divide by the ways repeated letters can swap among themselves."
+   ],
+   "points": 1,
+   "tags": [
+    "ct_word"
+   ],
+   "prompt": [
+    {
+     "md": "In how many distinguishable ways can the letters of EGGS be arranged?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "12",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "ways",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "There are 4 letters, with repeats of size 2: $\\frac{4!}{2!} = 12$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "ct-arrange-e8",
+   "skill": "ct-arrange",
+   "level": 1,
+   "hints": [
+    "Arrange the letters as if all were different, then divide by the ways repeated letters can swap among themselves."
+   ],
+   "points": 1,
+   "tags": [
+    "ct_word"
+   ],
+   "prompt": [
+    {
+     "md": "In how many distinguishable ways can the letters of APPLE be arranged?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "60",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "suffix": "ways",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "There are 5 letters, with repeats of size 2: $\\frac{5!}{2!} = 60$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [
+  {
+   "id": "ct-arrange-ct-word",
+   "skill": "ct-arrange",
+   "level": 1,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "ct_word"
+   ],
+   "generator": "ct_word",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "ct-arrange-ct-apart",
+   "skill": "ct-arrange",
+   "level": 3,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "ct_apart"
+   ],
+   "generator": "ct_apart",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "ct-arrange-c1",
+   "skill": "ct-arrange",
+   "kind": "basic",
+   "front": "Arrangements of $n$ different items",
+   "back": "$n!$",
+   "tags": []
+  },
+  {
+   "id": "ct-arrange-c2",
+   "skill": "ct-arrange",
+   "kind": "basic",
+   "front": "$6!$",
+   "back": "720",
+   "tags": []
+  },
+  {
+   "id": "ct-arrange-c3",
+   "skill": "ct-arrange",
+   "kind": "basic",
+   "front": "Arrangements of $n$ people around a round table",
+   "back": "$(n-1)!$",
+   "tags": []
+  },
+  {
+   "id": "ct-arrange-c4",
+   "skill": "ct-arrange",
+   "kind": "basic",
+   "front": "How to count “never together”",
+   "back": "All arrangements minus the ones with the pair glued",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "The answer is 24.",
+   "right": "The two people inside the block can switch places, so multiply by 2 to get 48.",
+   "why": "Forgetting that the glued pair can sit in 2 orders."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}
