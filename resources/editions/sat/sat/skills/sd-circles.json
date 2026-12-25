@@ -75,7 +75,7 @@
     "equalAspect": true,
     "curves": [
      {
-      "id": "egj2v",
+      "id": "4m93r",
       "expr": "k+sqrt(r^2-(x-h)^2)",
       "degrees": false,
       "color": "accent",
@@ -85,7 +85,7 @@
       "domainMaxOpen": false
      },
      {
-      "id": "z38zo",
+      "id": "egj2v",
       "expr": "k-sqrt(r^2-(x-h)^2)",
       "degrees": false,
       "color": "accent",

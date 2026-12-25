@@ -4,7 +4,6 @@ import { mkdirSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { GENERATORS, problemJSON } from '@engine/contest'
 import { decodePack, decodeSkill, encodePack, encodeSkill, skillCounts, type Skill } from '@shared/schema'
-import { course as mathcounts } from './mathcounts.mjs'
 import { course as sat } from './sat.mjs'
 import { RW } from './readingWriting.mjs'
 
@@ -79,5 +78,4 @@ function build(edition: string, c: any): void {
   for (const s of skills) writeFileSync(join(root, 'skills', `${s.id}.json`), JSON.stringify(encodeSkill(s), null, 1))
   console.log(edition, skills.length, 'lessons,', skills.reduce((a, s) => a + s.exercises.length, 0), 'fixed problems,', skills.reduce((a, s) => a + s.templates.length, 0), 'endless problem types,', skills.reduce((a, s) => a + s.cards.length, 0), 'cards')
 }
-build('mathcounts', mathcounts)
 build('sat', sat)

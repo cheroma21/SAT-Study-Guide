@@ -1,7 +1,7 @@
 // Build step for the editions: gives the app its own name and mark, as the license of Aula asks of modified versions.
 import type { Plugin } from 'vite'
 export const editionId = process.env.AULA_EDITION ?? 'aula'
-const NAMES: Record<string, string> = { mathcounts: 'Numera', sat: 'Lodestar' }
+const NAMES: Record<string, string> = { sat: 'Lodestar' }
 export const editionName = NAMES[editionId]
 export const editionDefine = { __AULA_EDITION__: JSON.stringify(editionId) }
 

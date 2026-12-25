@@ -105,7 +105,7 @@ def icon(fn, small=False, size=1024, bg=(250, 246, 238)):
     c = Cell(int(size * .74), 3, (30, 28, 27)); fn(c, 'idle', 1.0, 0, small); m = c.img(); im = Image.new('RGBA', (size, size)); s = cairo.ImageSurface(cairo.FORMAT_A8, size, size); x = cairo.Context(s); x.scale(size / 100, size / 100); poly(x, rrect(4, 4, 92, 92, 21)); x.fill(); s.flush()
     a = Image.fromarray(np.frombuffer(s.get_data(), np.uint8).reshape(size, s.get_stride())[:, :size].copy()); im.paste(Image.new('RGBA', (size, size), bg + (255,)), (0, 0), a); o = (size - m.size[0]) // 2; im.alpha_composite(m, (o, o)); return im
 ROOT = os.path.join(os.path.dirname(__file__), '../../..')
-for name, fn in [('mathcounts', abacus), ('sat', lodestar)]:
+for name, fn in [('sat', lodestar)]:
     d = os.path.join(ROOT, 'editions', name); os.makedirs(d + '/icons', exist_ok=True)
     for dark in (0, 1):
         for sm in (0, 1): sheet(fn, dark, sm).save(f"{d}/mark{'-small' if sm else ''}-{'dark' if dark else 'light'}.webp", quality=88, method=4)

@@ -79,7 +79,7 @@
     "equalAspect": false,
     "curves": [
      {
-      "id": "8k6e2",
+      "id": "sc88z",
       "expr": "x^2-6*x+c",
       "degrees": false,
       "label": "y = x² − 6x + c",

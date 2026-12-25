@@ -10,10 +10,11 @@ export function writeBackup(edition: string, files: Files): Blob {
   return new Blob([JSON.stringify({ format: FORMAT, version: 1, edition, savedAt: new Date().toISOString(), files: out })], { type: 'application/json' })
 }
 
+const parse = (text: string): { format?: unknown; version?: unknown; edition?: unknown; files?: unknown } | null => { try { return JSON.parse(text) } catch { return null } }
+
 /** Throws, with a text for the student, unless the whole file is a backup of this app. */
 export function readBackup(edition: string, text: string): Files {
-  let x: { format?: unknown; version?: unknown; edition?: unknown; files?: unknown } | null = null
-  try { x = JSON.parse(text) as typeof x } catch { /* reported below */ }
+  const x = parse(text)
   if (x?.format !== FORMAT || !x.files || typeof x.files !== 'object') throw new Error('This file is not a backup.')
   if (x.version !== 1) throw new Error('This backup was made with a newer version. Reload the page and try again.')
   if (x.edition !== edition) throw new Error('This backup is from the other study app.')

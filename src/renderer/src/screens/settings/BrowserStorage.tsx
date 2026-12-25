@@ -2,8 +2,10 @@
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Button, ConfirmDialog, Icon, toast } from '@renderer/design'
+import { GitHubSync, type GitHubBridge } from './GitHubSync'
 
 interface BrowserStorageBridge {
+  github: GitHubBridge | null
   backup(): Promise<void>
   restore(file: File): Promise<void>
   isProtected(): Promise<boolean>
@@ -26,6 +28,7 @@ export function BrowserStorage() {
   }
   return (
     <div className="mt-3 flex flex-col gap-3" data-testid="browser-storage">
+      {storage.github && <GitHubSync github={storage.github} />}
       <div className="flex flex-wrap gap-2">
         <Button size="md" icon={<Icon name="archive" size={15} />} onClick={() => void storage.backup().then(() => toast.success(t('web.backupDone')), failed)}>{t('web.backup')}</Button>
         <Button size="md" variant="ghost" onClick={() => picker.current?.click()}>{t('web.restore')}</Button>

@@ -1,7 +1,7 @@
 // One tab at a time. A second tab can take over: the first saves its work, stops and says so.
 const TAKE = 'study-take-over'
 
-function cover(text: string, button: string): Promise<void> {
+export function cover(text: string, button: string): Promise<void> {
   document.getElementById('taken')?.remove()
   const e = document.createElement('div'), p = document.createElement('p'), b = document.createElement('button')
   e.id = 'taken'; e.setAttribute('role', 'alertdialog'); e.setAttribute('aria-label', text)

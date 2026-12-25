@@ -1,5 +1,5 @@
 // The web version: the interface and its backend in one static folder, with nothing to install.
-//   AULA_EDITION=mathcounts|sat npx vite build -c vite.web.config.ts   → dist/<edition>
+//   AULA_EDITION=sat npx vite build -c vite.web.config.ts   → dist/<edition>
 import { copyFileSync, existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import tailwindcss from '@tailwindcss/vite'
@@ -7,11 +7,10 @@ import react from '@vitejs/plugin-react'
 import { defineConfig, type Plugin } from 'vite'
 import { editionDefine, editionId, editionName, editionPlugin } from './scripts/build/edition'
 
-if (!editionName) throw new Error('Set AULA_EDITION to mathcounts or sat')
+if (!editionName) throw new Error('Set AULA_EDITION to sat')
 const at = (p: string): string => resolve(__dirname, p)
 const FILES = at(`resources/editions/${editionId}`)
 const SEARCH: Record<string, string> = {
-  mathcounts: 'Numera is a study app for the MathCounts middle school math competition. It has short lessons, problems with new numbers every time, spaced review of mistakes, flashcards, and timed Sprint, Target, Team and Countdown rounds. A Claude tutor gives hints. Watercolor and paper look. Also: math contest trainer, competition math practice, AMC 8 style prep.',
   sat: 'Lodestar is a study app for the digital SAT. It has short lessons, math problems with new numbers every time, a reading and writing question bank, spaced review of mistakes, flashcards, and full-length timed modules with an adaptive second math module. A Claude tutor gives hints. Watercolor and paper look. Also: SAT prep, test practice, college entrance exam trainer.'
 }
 const NODE = ['os', 'crypto', 'zlib', 'util', 'events', 'async_hooks', 'timers/promises', 'url', 'module', 'stream', 'stream/promises', 'stream/web', 'http', 'https', 'net', 'dns', 'dns/promises', 'tls', 'child_process', 'worker_threads', 'perf_hooks', 'readline', 'http2']
@@ -40,7 +39,7 @@ function web(): Plugin {
       walk(FILES, '')
       return `export default ${JSON.stringify(out)}`
     },
-    transformIndexHtml: (html) => html.replace('%TITLE%', editionId === 'sat' ? 'Lodestar SAT prep' : 'Numera MathCounts prep').replace('%SEARCH%', SEARCH[editionId]),
+    transformIndexHtml: (html) => html.replace('%TITLE%', 'Lodestar SAT prep').replace('%SEARCH%', SEARCH[editionId]),
     writeBundle(o) {
       copyFileSync(at(`editions/${editionId}/icons/256x256.png`), join(o.dir!, 'icon.png'))
       const parts = ['NOTICE.md', 'LICENSE.md', 'out/THIRD_PARTY_LICENSES.txt'].filter((f) => existsSync(at(f))).map((f) => readFileSync(at(f), 'utf8'))

@@ -263,7 +263,7 @@
      "equalAspect": false,
      "curves": [
       {
-       "id": "5pr7c",
+       "id": "8k6e2",
        "expr": "-2*x+32",
        "degrees": false,
        "label": "line of best fit",
@@ -490,7 +490,7 @@
      "equalAspect": false,
      "curves": [
       {
-       "id": "kglg0",
+       "id": "5pr7c",
        "expr": "1.5*x+34",
        "degrees": false,
        "label": "line of best fit",
@@ -717,7 +717,7 @@
      "equalAspect": false,
      "curves": [
       {
-       "id": "4m93r",
+       "id": "kglg0",
        "expr": "-1*x+26",
        "degrees": false,
        "label": "line of best fit",

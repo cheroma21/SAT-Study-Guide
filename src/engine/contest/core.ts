@@ -2,7 +2,7 @@
 // {{…}} substitution: its seed goes to one of these functions, which draws the numbers and computes the answer.
 import type { JSONObject } from '@engine/base/json'
 
-export type Track = 'mc' | 'sat'
+export type Track = 'sat'
 export type Topic = 'nt' | 'ct' | 'pr' | 'al' | 'ge' | 'sq' | 'rt' | 'sa' | 'sb' | 'sc' | 'sd'
 
 export interface Rng { f(): number; i(lo: number, hi: number): number; p<T>(a: readonly T[]): T; sh<T>(a: readonly T[]): T[] }
@@ -83,6 +83,6 @@ export function problemJSON(id: string, seed: bigint): JSONObject | undefined {
   const a = p.a ?? ''
   const answer = p.ch
     ? { kind: 'choice', shuffle: true, options: p.ch.map((c, i) => ({ id: 'abcd'[i], md: toMarkdown(c), correct: i === 0 })) }
-    : { kind: 'numeric', value: a, form: g.track === 'mc' && /^-?\d+\/\d+$/.test(a) ? 'reducedFraction' : 'any', alternatives: g.track === 'sat' ? satDecimals(a) : [], ...(p.unit ? { suffix: p.unit } : {}) }
+    : { kind: 'numeric', value: a, form: 'any', alternatives: satDecimals(a), ...(p.unit ? { suffix: p.unit } : {}) }
   return { level: g.level, prompt, answer, hints: [toMarkdown(p.hint)], solution: [{ id: 's', type: 'text', md: toMarkdown(p.sol) }], wrongs: [], points: 1, tags: [id] } as unknown as JSONObject
 }

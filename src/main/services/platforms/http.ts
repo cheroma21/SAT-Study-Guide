@@ -147,7 +147,7 @@ export function createNodeHttpFetch(fetchImpl: typeof fetch = globalThis.fetch):
       for (let hop = 0; ; hop++) {
         let res: Response
         try {
-          res = await fetchImpl(current, { method, headers: init.headers, body, redirect: 'manual', signal: controller.signal })
+          res = await fetchImpl(current, { method, headers: init.headers, body: body as RequestInit['body'], redirect: 'manual', signal: controller.signal })
         } catch (err) {
           if (controller.signal.aborted) {
             const reason = controller.signal.reason

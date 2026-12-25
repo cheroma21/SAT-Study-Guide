@@ -30,6 +30,8 @@ export const disk = {
     mkdirSync(dirname(p), { recursive: true }); put(p, bytes(data)); listener = was
   },
   drop(path: string): void { const was = listener; listener = null; rmSync(path, { recursive: true, force: true }); listener = was },
+  /** Every file under a folder. */
+  under(path: string): string[] { const pre = abs(path) + '/'; return [...nodes].filter(([k, n]) => !n.dir && k.startsWith(pre)).map(([k]) => k) },
   read(path: string): Uint8Array | null { const n = nodes.get(abs(path)); return n && !n.dir ? n.data : null }
 }
 

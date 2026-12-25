@@ -4,8 +4,8 @@ import { createHash } from 'node:crypto'
 import { copyFileSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { basename, join } from 'node:path'
 const dir = process.argv[2], id = basename(dir)
-const APP = { sat: ['Lodestar', 'Practice for the digital SAT'], mathcounts: ['Numera', 'Practice for MathCounts'] }[id]
-if (!APP) throw new Error('usage: node scripts/build/offline.mjs dist/sat|dist/mathcounts')
+const APP = { sat: ['Lodestar', 'Practice for the digital SAT'] }[id]
+if (!APP) throw new Error('usage: node scripts/build/offline.mjs dist/sat')
 
 copyFileSync(`editions/${id}/icons/512x512.png`, join(dir, 'icon-512.png'))
 writeFileSync(join(dir, 'app.webmanifest'), JSON.stringify({

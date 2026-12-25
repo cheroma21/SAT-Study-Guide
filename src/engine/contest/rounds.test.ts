@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { decodePack, decodeProgress, decodeSkill } from '@shared/schema'
 import { ExamBuilder } from '@engine/study/exam'
 
-describe.each(['mathcounts/mathcounts', 'sat/sat'])('%s rounds', (dir) => {
+describe.each(['sat/sat'])('%s rounds', (dir) => {
   const root = `resources/editions/${dir}`
   const pack = decodePack(JSON.parse(readFileSync(`${root}/pack.json`, 'utf8')))
   const skills = Object.fromEntries(readdirSync(`${root}/skills`).map((f) => { const s = decodeSkill(JSON.parse(readFileSync(`${root}/skills/${f}`, 'utf8'))); return [s.id, s] }))

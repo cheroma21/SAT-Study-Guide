@@ -14,7 +14,7 @@ describe('backup', () => {
     expect(() => readBackup('sat', 'null')).toThrow('not a backup')
     expect(() => readBackup('sat', '{"files":{}}')).toThrow('not a backup')
     const good = await writeBackup('sat', files).text()
-    expect(() => readBackup('mathcounts', good)).toThrow('other study app')
+    expect(() => readBackup('other', good)).toThrow('other study app')
     const newer = await edit((x) => { x.version = 2 }), empty = await edit((x) => { x.files = {} })
     expect(() => readBackup('sat', newer)).toThrow('newer version')
     expect(() => readBackup('sat', empty)).toThrow('empty')

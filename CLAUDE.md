@@ -1,6 +1,6 @@
-# Numera and Lodestar
+# Lodestar
 
-This repo is a modified Aula that builds two browser apps: **Numera** (MathCounts) and **Lodestar** (digital SAT). Read
+This repo is a modified Aula that builds one browser app: **Lodestar**, for the digital SAT. Read
 `EDITIONS.md` first: commands, where our code is, how the web version works, how to add problems, and the license rules.
 The target is the web build (`npm run web`). Do not add steps that need a local install. After a change run
 `npm run typecheck`, `npx vitest run src/engine/contest src/engine/study src/web` and `npm run web`.
