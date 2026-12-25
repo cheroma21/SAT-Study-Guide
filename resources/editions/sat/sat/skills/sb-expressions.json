@@ -1,0 +1,740 @@
+{
+ "id": "sb-expressions",
+ "title": "Exponents and equivalent forms",
+ "summary": "Model growth and rewrite expressions.",
+ "objectives": [
+  "Write an exponential model",
+  "Convert radicals and exponents",
+  "Factor and combine fractions"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Exponents and equivalent forms\n\nBacteria double every 5 hours. Is the exponent 5t or t/5? One check settles it.",
+   "id": "sb-expressions-b01",
+   "type": "text"
+  },
+  {
+   "md": "Test a time you know. After 5 hours the count should have doubled **once**, so the exponent must equal 1 there.",
+   "id": "sb-expressions-b02",
+   "type": "text"
+  },
+  {
+   "kind": "theorem",
+   "title": "Fractional exponents",
+   "md": "$x^{m/n} = \\sqrt[n]{x^m}$. The bottom of the fraction is the root.",
+   "id": "sb-expressions-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "200 bacteria double every 5 hours. Write the count after t hours.",
+   "answer": "$200(2)^{t/5}$",
+   "steps": [
+    {
+     "md": "Start: 200. Multiplier: 2."
+    },
+    {
+     "md": "At $t = 5$ the exponent must be 1, so it is $\\frac{t}{5}$."
+    }
+   ],
+   "id": "sb-expressions-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "Combine $\\frac{2}{x+1} + \\frac{3}{x+4}$.",
+   "answer": "$\\frac{5x+11}{(x+1)(x+4)}$",
+   "steps": [
+    {
+     "md": "Common denominator: $(x+1)(x+4)$."
+    },
+    {
+     "md": "$2(x+4) + 3(x+1) = 5x + 11$"
+    }
+   ],
+   "id": "sb-expressions-b05",
+   "type": "example"
+  },
+  {
+   "question": "Which equals $9x^2 - 16$?",
+   "explanation": "A difference of squares.",
+   "options": [
+    {
+     "md": "$(3x-4)(3x+4)$",
+     "correct": true,
+     "why": "A difference of squares."
+    },
+    {
+     "md": "$(3x-4)^2$",
+     "correct": false,
+     "why": "That has a middle term, $-24x$."
+    },
+    {
+     "md": "$(9x-16)(x+1)$",
+     "correct": false,
+     "why": "That has a middle term too."
+    }
+   ],
+   "id": "sb-expressions-b06",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Adding numerators and adding denominators when combining fractions.",
+   "id": "sb-expressions-b07",
+   "type": "callout"
+  },
+  {
+   "intro": "Write $x^{2/3}$ as a radical.",
+   "lines": [
+    "The top is the power, 2.",
+    "The bottom is the root, 3.",
+    "$\\sqrt{x^3}$"
+   ],
+   "wrongIndex": 2,
+   "explanation": "The root is 3 and the power is 2: $\\sqrt[3]{x^2}$.",
+   "id": "sb-expressions-b08",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "sb-expressions-e1",
+    "sb-expressions-e2",
+    "sb-expressions-e3",
+    "sb-expressions-e5"
+   ],
+   "inline": [],
+   "id": "sb-expressions-b09",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "For “equivalent expression” questions, put in an easy number like $x = 2$ and compare values.",
+   "id": "sb-expressions-b10",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Check the exponent with a known time.",
+    "Bottom of the fraction is the root.",
+    "Plug in a number to test equivalence."
+   ],
+   "id": "sb-expressions-b11",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "sb-expressions-e1",
+   "skill": "sb-expressions",
+   "level": 2,
+   "hints": [
+    "Test a time you know: after 6 hours the count should be 400."
+   ],
+   "points": 1,
+   "tags": [
+    "s_exp"
+   ],
+   "prompt": [
+    {
+     "md": "A culture starts with 200 bacteria. The number of bacteria doubles every 6 hours. Which function gives the number of bacteria $t$ hours after the start?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "$P(t) = 200(2)^{t/6}$",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "$P(t) = 200(2)^{6t}$",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "$P(t) = 200(6)^{t/2}$",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "$P(t) = 200(6)^{2t}$",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The count is multiplied by 2 once for each 6 hours, which happens $t/6$ times. Check: at $t = 6$ the exponent is 1 and the count is 400.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sb-expressions-e2",
+   "skill": "sb-expressions",
+   "level": 2,
+   "hints": [
+    "In a fractional exponent, one part is a power and the other is a root."
+   ],
+   "points": 1,
+   "tags": [
+    "s_rad"
+   ],
+   "prompt": [
+    {
+     "md": "Which expression is equivalent to $x^{4/5}$, where $x > 0$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "$\\sqrt[5]{x^{4}}$",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "$\\sqrt[4]{x^{5}}$",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "$\\frac{x^{4}}{x^{5}}$",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "$\\frac{4x}{5}$",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The numerator is the power and the denominator is the root: $x^{4/5} = \\sqrt[5]{x^{4}}$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sb-expressions-e3",
+   "skill": "sb-expressions",
+   "level": 2,
+   "hints": [
+    "Both terms are perfect squares."
+   ],
+   "points": 1,
+   "tags": [
+    "s_factor"
+   ],
+   "prompt": [
+    {
+     "md": "Which expression is equivalent to $25x^2 - 9$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "$(5x - 3)(5x + 3)$",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "$(5x - 3)^2$",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "$(25x - 3)(x + 3)$",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "$5(5x - 9)$",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "It is a difference of squares: $(5x)^2 - 3^2 = (5x - 3)(5x + 3)$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sb-expressions-e4",
+   "skill": "sb-expressions",
+   "level": 3,
+   "hints": [
+    "Each numerator gets multiplied by the other denominator."
+   ],
+   "points": 1,
+   "tags": [
+    "s_rat"
+   ],
+   "prompt": [
+    {
+     "md": "Which expression is equivalent to $\\frac{3}{x + 5} + \\frac{4}{x + 6}$, where $x > 0$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "$\\frac{7x + 38}{(x + 5)(x + 6)}$",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "$\\frac{7x + 39}{(x + 5)(x + 6)}$",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "$\\frac{7}{2x + 11}$",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "$\\frac{7}{(x + 5)(x + 6)}$",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "$3(x + 6) + 4(x + 5) = 7x + 38$ over the common denominator.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sb-expressions-e5",
+   "skill": "sb-expressions",
+   "level": 2,
+   "hints": [
+    "Test a time you know: after 5 hours the count should be 1200."
+   ],
+   "points": 1,
+   "tags": [
+    "s_exp"
+   ],
+   "prompt": [
+    {
+     "md": "A culture starts with 400 bacteria. The number of bacteria triples every 5 hours. Which function gives the number of bacteria $t$ hours after the start?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "$P(t) = 400(3)^{t/5}$",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "$P(t) = 400(3)^{5t}$",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "$P(t) = 400(5)^{t/3}$",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "$P(t) = 400(5)^{3t}$",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The count is multiplied by 3 once for each 5 hours, which happens $t/5$ times. Check: at $t = 5$ the exponent is 1 and the count is 1200.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sb-expressions-e6",
+   "skill": "sb-expressions",
+   "level": 2,
+   "hints": [
+    "In a fractional exponent, one part is a power and the other is a root."
+   ],
+   "points": 1,
+   "tags": [
+    "s_rad"
+   ],
+   "prompt": [
+    {
+     "md": "Which expression is equivalent to $x^{3/4}$, where $x > 0$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "$\\sqrt[4]{x^{3}}$",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "$\\sqrt[3]{x^{4}}$",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "$\\frac{x^{3}}{x^{4}}$",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "$\\frac{3x}{4}$",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The numerator is the power and the denominator is the root: $x^{3/4} = \\sqrt[4]{x^{3}}$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sb-expressions-e7",
+   "skill": "sb-expressions",
+   "level": 2,
+   "hints": [
+    "Both terms are perfect squares."
+   ],
+   "points": 1,
+   "tags": [
+    "s_factor"
+   ],
+   "prompt": [
+    {
+     "md": "Which expression is equivalent to $25x^2 - 49$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "$(5x - 7)(5x + 7)$",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "$(5x - 7)^2$",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "$(25x - 7)(x + 7)$",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "$5(5x - 49)$",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "It is a difference of squares: $(5x)^2 - 7^2 = (5x - 7)(5x + 7)$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sb-expressions-e8",
+   "skill": "sb-expressions",
+   "level": 3,
+   "hints": [
+    "Each numerator gets multiplied by the other denominator."
+   ],
+   "points": 1,
+   "tags": [
+    "s_rat"
+   ],
+   "prompt": [
+    {
+     "md": "Which expression is equivalent to $\\frac{5}{x + 3} + \\frac{5}{x + 6}$, where $x > 0$?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "$\\frac{10x + 45}{(x + 3)(x + 6)}$",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "$\\frac{10}{2x + 9}$",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "$\\frac{10}{(x + 3)(x + 6)}$",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "$\\frac{10x + 46}{(x + 3)(x + 6)}$",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "$5(x + 6) + 5(x + 3) = 10x + 45$ over the common denominator.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [
+  {
+   "id": "sb-expressions-s-exp",
+   "skill": "sb-expressions",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_exp"
+   ],
+   "generator": "s_exp",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sb-expressions-s-rad",
+   "skill": "sb-expressions",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_rad"
+   ],
+   "generator": "s_rad",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sb-expressions-s-factor",
+   "skill": "sb-expressions",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_factor"
+   ],
+   "generator": "s_factor",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sb-expressions-s-rat",
+   "skill": "sb-expressions",
+   "level": 3,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_rat"
+   ],
+   "generator": "s_rat",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "sb-expressions-c1",
+   "skill": "sb-expressions",
+   "kind": "basic",
+   "front": "$x^{m/n}$",
+   "back": "$\\sqrt[n]{x^m}$",
+   "tags": []
+  },
+  {
+   "id": "sb-expressions-c2",
+   "skill": "sb-expressions",
+   "kind": "basic",
+   "front": "$a^2 - b^2$",
+   "back": "$(a-b)(a+b)$",
+   "tags": []
+  },
+  {
+   "id": "sb-expressions-c3",
+   "skill": "sb-expressions",
+   "kind": "basic",
+   "front": "Doubles every $k$ hours",
+   "back": "$P(2)^{t/k}$",
+   "tags": []
+  },
+  {
+   "id": "sb-expressions-c4",
+   "skill": "sb-expressions",
+   "kind": "basic",
+   "front": "Decays $p$% per year",
+   "back": "$a\\left(1 - \\frac{p}{100}\\right)^t$",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "$\\sqrt{x^3}$",
+   "right": "The root is 3 and the power is 2: $\\sqrt[3]{x^2}$.",
+   "why": "Adding numerators and adding denominators when combining fractions."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

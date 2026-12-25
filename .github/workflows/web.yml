@@ -1,0 +1,32 @@
+# Tests every change. What reaches main is also published on GitHub Pages, which only serves the files: there is no server.
+# Once, in the repository: Settings → Pages → Source: GitHub Actions.
+name: web
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci --ignore-scripts
+      - run: npm run typecheck
+      - run: npx vitest run src/engine/contest src/engine/study src/web
+      - run: npm run web
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with: { path: dist/sat }
+  pages:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages, url: '${{ steps.deploy.outputs.page_url }}' }
+    concurrency: { group: pages }
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deploy

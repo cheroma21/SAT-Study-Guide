@@ -1,0 +1,788 @@
+{
+ "id": "we-forms",
+ "title": "Agreement and verb forms",
+ "summary": "Match subjects, verbs, pronouns, modifiers and tenses.",
+ "objectives": [
+  "Find the true subject",
+  "Keep verbs parallel and in the right tense",
+  "Attach a modifier to the right noun",
+  "Form possessives"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Agreement and verb forms\n\n“The box of old letters are heavy” sounds fine when you read quickly. The test counts on that.",
+   "id": "we-forms-b01",
+   "type": "text"
+  },
+  {
+   "md": "Cross out everything between the subject and the verb. What is left should sound right.",
+   "id": "we-forms-b02",
+   "type": "text"
+  },
+  {
+   "kind": "theorem",
+   "title": "Modifiers",
+   "md": "A phrase that opens a sentence describes the **very next noun** after the comma.",
+   "id": "we-forms-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "“The collection of maps ______ on display.” Is or are?",
+   "answer": "is",
+   "steps": [
+    {
+     "md": "Cross out “of maps”."
+    },
+    {
+     "md": "“The collection is on display.”"
+    }
+   ],
+   "id": "we-forms-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "“Trained as an engineer, ______.” What must come next?",
+   "answer": "The name of the person who was trained",
+   "steps": [
+    {
+     "md": "Who was trained? A person."
+    },
+    {
+     "md": "So the person’s name must come right after the comma."
+    }
+   ],
+   "id": "we-forms-b05",
+   "type": "example"
+  },
+  {
+   "question": "“Neither the coach nor the players ______ ready.”",
+   "explanation": "With neither … nor, match the closer subject, “players”.",
+   "options": [
+    {
+     "md": "were",
+     "correct": true,
+     "why": "With neither … nor, match the closer subject, “players”."
+    },
+    {
+     "md": "was",
+     "correct": false,
+     "why": "“Coach” is farther from the verb."
+    },
+    {
+     "md": "is",
+     "correct": false,
+     "why": "It is singular too."
+    }
+   ],
+   "id": "we-forms-b06",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Matching the verb to the nearest noun instead of the subject.",
+   "id": "we-forms-b07",
+   "type": "callout"
+  },
+  {
+   "intro": "“She recorded the weather, repaired the lamp, and logging ships.” Check it.",
+   "lines": [
+    "“Recorded” is past tense.",
+    "“Repaired” matches it.",
+    "“Logging” matches too."
+   ],
+   "wrongIndex": 2,
+   "explanation": "The list needs the same form: recorded, repaired, logged.",
+   "id": "we-forms-b08",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "we-forms-e1",
+    "we-forms-e6",
+    "we-forms-e7",
+    "we-forms-e2"
+   ],
+   "inline": [],
+   "id": "we-forms-b09",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "“Its” shows ownership. “It’s” always means “it is”.",
+   "id": "we-forms-b10",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Cross out the middle.",
+    "Same form in a list.",
+    "Opening phrase, then the noun it describes."
+   ],
+   "id": "we-forms-b11",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "we-forms-e1",
+   "skill": "we-forms",
+   "level": 1,
+   "hints": [
+    "What is on display: the maps, or the collection?"
+   ],
+   "points": 1,
+   "tags": [
+    "we-forms-e1"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The collection of maps donated by the explorer’s grandchildren \\_\\_\\_\\_\\_\\_ now on display in the main hall.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "is",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "are",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "were",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "have been",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The subject is “collection”, which is singular. “Maps” and “grandchildren” sit inside phrases that describe it.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-forms-e2",
+   "skill": "we-forms",
+   "level": 2,
+   "hints": [
+    "Who was trained as an engineer?"
+   ],
+   "points": 1,
+   "tags": [
+    "we-forms-e2"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Trained as an engineer before turning to sculpture, \\_\\_\\_\\_\\_\\_",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "Ruth Okafor builds pieces that balance on a single point.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "the pieces Ruth Okafor builds balance on a single point.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "a single point is what Ruth Okafor’s pieces balance on.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "Ruth Okafor’s pieces balance on a single point.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The opening phrase describes a person who was trained, so the next words must name that person. “Ruth Okafor’s pieces” names the pieces.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-forms-e3",
+   "skill": "we-forms",
+   "level": 2,
+   "hints": [
+    "Which happened first?"
+   ],
+   "points": 1,
+   "tags": [
+    "we-forms-e3"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "By the time the committee announced its decision, the architect \\_\\_\\_\\_\\_\\_ work on a second design.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "had already begun",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "has already begun",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "already begins",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "will already begin",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The announcement is in the past, and the work started before it. An earlier past event takes “had begun”.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-forms-e4",
+   "skill": "we-forms",
+   "level": 3,
+   "hints": [
+    "Which subject is closer to the verb?"
+   ],
+   "points": 1,
+   "tags": [
+    "we-forms-e4"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Neither the lead author nor her two assistants \\_\\_\\_\\_\\_\\_ able to reproduce the first result, a problem that delayed publication by a year.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "were",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "was",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "is",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "has been",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "With “neither … nor”, the verb agrees with the closer subject. That is “assistants”, which is plural.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-forms-e5",
+   "skill": "we-forms",
+   "level": 3,
+   "hints": [
+    "How many paintings are there? “Its” tells you."
+   ],
+   "points": 1,
+   "tags": [
+    "we-forms-e5"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "What puzzled the restorers was not the \\_\\_\\_\\_\\_\\_ but the order in which its layers had been applied.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "painting’s color",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "paintings’ color",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "paintings color",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "painting’s color,",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "“Its layers” shows there is one painting, so the possessive is “painting’s”. No comma belongs inside “not … but”.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-forms-e6",
+   "skill": "we-forms",
+   "level": 1,
+   "hints": [
+    "Look at the form of the other two verbs."
+   ],
+   "points": 1,
+   "tags": [
+    "we-forms-e6"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The lighthouse keeper recorded the weather, repaired the lamp, and \\_\\_\\_\\_\\_\\_ passing ships every night for thirty years.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "logged",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "logging",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "to log",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "had been logging",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The verbs in a list should match: recorded, repaired, logged.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-forms-e7",
+   "skill": "we-forms",
+   "level": 1,
+   "hints": [
+    "Cross out “of the bridge’s cables”."
+   ],
+   "points": 1,
+   "tags": [
+    "we-forms-e7"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Every one of the bridge’s cables \\_\\_\\_\\_\\_\\_ inspected twice a year.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "is",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "are",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "were",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "have been",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The subject is “one”, which is singular. “Of the bridge’s cables” only describes it.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-forms-e8",
+   "skill": "we-forms",
+   "level": 2,
+   "hints": [
+    "What does the pronoun refer to? Is that word singular or plural?"
+   ],
+   "points": 1,
+   "tags": [
+    "we-forms-e8"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The orchestra plans to tour in the spring, and \\_\\_\\_\\_\\_\\_ will perform in eleven countries.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "it",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "they",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "one",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "those",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "“Orchestra” names a single group, so the pronoun is “it”.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-forms-e9",
+   "skill": "we-forms",
+   "level": 3,
+   "hints": [
+    "What part of speech are “faster” and “cheaper”?"
+   ],
+   "points": 1,
+   "tags": [
+    "we-forms-e9"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Although the two methods look alike, the newer one is faster, cheaper, and \\_\\_\\_\\_\\_\\_",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "easier to teach.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "it is easy to teach.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "teaching it is easier.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "can be taught more easily.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The list is made of adjectives: faster, cheaper, easier.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-forms-e10",
+   "skill": "we-forms",
+   "level": 3,
+   "hints": [
+    "What is being compared with the paintings?"
+   ],
+   "points": 1,
+   "tags": [
+    "we-forms-e10"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The paintings in the north gallery are older than \\_\\_\\_\\_\\_\\_ in the south gallery.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "those",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "that",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "them",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "it",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Paintings must be compared with paintings. “Those” stands for “the paintings”, which is plural.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [],
+ "cards": [
+  {
+   "id": "we-forms-c1",
+   "skill": "we-forms",
+   "kind": "basic",
+   "front": "its or it’s",
+   "back": "“its” shows ownership, “it’s” means “it is”",
+   "tags": []
+  },
+  {
+   "id": "we-forms-c2",
+   "skill": "we-forms",
+   "kind": "basic",
+   "front": "Neither A nor B: match the verb to",
+   "back": "B, the closer subject",
+   "tags": []
+  },
+  {
+   "id": "we-forms-c3",
+   "skill": "we-forms",
+   "kind": "basic",
+   "front": "Past event before another past event",
+   "back": "had + verb, as in “had begun”",
+   "tags": []
+  },
+  {
+   "id": "we-forms-c4",
+   "skill": "we-forms",
+   "kind": "basic",
+   "front": "One painting’s color or two paintings’ color",
+   "back": "’s for one, s’ for more than one",
+   "tags": []
+  },
+  {
+   "id": "we-forms-c5",
+   "skill": "we-forms",
+   "kind": "basic",
+   "front": "each, every, everyone",
+   "back": "Singular",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "“Logging” matches too.",
+   "right": "The list needs the same form: recorded, repaired, logged.",
+   "why": "Matching the verb to the nearest noun instead of the subject."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

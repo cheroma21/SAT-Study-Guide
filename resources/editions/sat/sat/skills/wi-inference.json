@@ -1,0 +1,465 @@
+{
+ "id": "wi-inference",
+ "title": "Inference",
+ "summary": "Complete a text with the conclusion it logically leads to.",
+ "objectives": [
+  "Follow a chain of reasoning to its end",
+  "Avoid conclusions that go too far"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Inference\n\nThe last sentence is missing. Everything before it is pointing at one spot.",
+   "id": "wi-inference-b01",
+   "type": "text"
+  },
+  {
+   "md": "Take **one small step** past the text. If you need an extra assumption to reach a choice, it is not the answer.",
+   "id": "wi-inference-b02",
+   "type": "text"
+  },
+  {
+   "kind": "remember",
+   "title": "What was ruled out?",
+   "md": "Many of these texts rule out one explanation and leave another. Ask what is left.",
+   "id": "wi-inference-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "Inland towns and a harbor town were equally wealthy. Poor homes in the harbor had glass beads and poor homes inland did not. What follows?",
+   "answer": "Being near trade gave ordinary homes access to beads",
+   "steps": [
+    {
+     "md": "Wealth is the same, so it is ruled out."
+    },
+    {
+     "md": "What differs is location."
+    },
+    {
+     "md": "So location mattered more than wealth."
+    }
+   ],
+   "id": "wi-inference-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "Moths doubled under new amber lamps and stayed steady under old lamps. The weather was the same. What follows?",
+   "answer": "The lighting change contributed to the increase",
+   "steps": [
+    {
+     "md": "Only the lamps differed."
+    },
+    {
+     "md": "So the lamps contributed to the change."
+    }
+   ],
+   "id": "wi-inference-b05",
+   "type": "example"
+  },
+  {
+   "question": "Which is the safer inference?",
+   "explanation": "It claims only what the evidence shows.",
+   "options": [
+    {
+     "md": "“This suggests that…”",
+     "correct": true,
+     "why": "It claims only what the evidence shows."
+    },
+    {
+     "md": "“This proves that all…”",
+     "correct": false,
+     "why": "One study rarely proves anything about all cases."
+    },
+    {
+     "md": "“This will always…”",
+     "correct": false,
+     "why": "The text would need evidence about every case."
+    }
+   ],
+   "id": "wi-inference-b06",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Choosing a claim that could be true but that the text does not lead to.",
+   "id": "wi-inference-b07",
+   "type": "callout"
+  },
+  {
+   "intro": "Two groups got \\$50 in different ways and spent it differently. Infer.",
+   "lines": [
+    "The amount was the same.",
+    "The source was different.",
+    "So people dislike surprise money."
+   ],
+   "wrongIndex": 2,
+   "explanation": "Nothing is said about liking it. The step supported is that the source of money affects how it is spent.",
+   "id": "wi-inference-b08",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "wi-inference-e1",
+    "wi-inference-e4",
+    "wi-inference-e2",
+    "wi-inference-e3"
+   ],
+   "inline": [],
+   "id": "wi-inference-b09",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "Say the conclusion yourself before you read the choices.",
+   "id": "wi-inference-b10",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "One small step.",
+    "Notice what was ruled out.",
+    "Prefer modest wording."
+   ],
+   "id": "wi-inference-b11",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "wi-inference-e1",
+   "skill": "wi-inference",
+   "level": 2,
+   "hints": [
+    "What was different between the two sets of streets, and what was not?"
+   ],
+   "points": 1,
+   "tags": [
+    "wi-inference-e1"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "A town replaced half of its streetlights with dimmer amber lamps and left the rest unchanged. After a year, moth counts beneath the amber lamps had doubled, while counts beneath the old lamps held steady. Weather was the same across town. This suggests that \\_\\_\\_\\_\\_\\_",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice most logically completes the text?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "the change in lighting contributed to the increase in moths.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "moths across the whole town increased at the same rate.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "the amber lamps used less electricity than the old lamps.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "warm weather was the main cause of the increase in moths.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Only the lights differed between the two groups, and only the amber group changed. Weather was the same everywhere, so it cannot explain the gap.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wi-inference-e2",
+   "skill": "wi-inference",
+   "level": 3,
+   "hints": [
+    "If the source of the money did not matter, what would the results look like?"
+   ],
+   "points": 1,
+   "tags": [
+    "wi-inference-e2"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Economists once assumed that people given an unexpected sum of money would treat it like any other income. In one study, participants who received a surprise \\$50 spent most of it within a week, while participants whose regular pay rose by \\$50 saved nearly all of the increase. If the two sums were truly viewed as interchangeable, \\_\\_\\_\\_\\_\\_",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice most logically completes the text?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "the two groups would have spent and saved in similar proportions.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "participants would have preferred a raise to a surprise payment.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "the participants who received a raise would have saved even more.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "neither of the groups would have saved any of the money they received.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "If \\$50 is just \\$50, where it came from should not matter, so the groups would act alike. They did not, which is the point of the study.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wi-inference-e3",
+   "skill": "wi-inference",
+   "level": 3,
+   "hints": [
+    "Wealth is the same, so what else differs?"
+   ],
+   "points": 1,
+   "tags": [
+    "wi-inference-e3"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Archaeologists found imported glass beads in even the poorest houses of an ancient harbor town, but in inland towns such beads appear only in large houses near the center. Since the inland towns were just as wealthy overall, the researchers propose that \\_\\_\\_\\_\\_\\_",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice most logically completes the text?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "living near a trade route mattered more than wealth in giving ordinary households access to beads.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "inland towns did not take part in trade with the harbor town or with other communities.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "the glass beads were made in the harbor town and were then sold to people living inland.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "poor households in the harbor town were wealthier than rich households in the inland towns.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Overall wealth is ruled out as the difference. What remains is location: in the harbor town even poor homes had beads.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wi-inference-e4",
+   "skill": "wi-inference",
+   "level": 2,
+   "hints": [
+    "List what is the same. What is left?"
+   ],
+   "points": 1,
+   "tags": [
+    "wi-inference-e4"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Two violins built from the same tree by the same maker in the same year were compared. The one that had been played almost daily for a century had a richer tone than the one that had sat in a case. Since the instruments began as near twins, the difference suggests that \\_\\_\\_\\_\\_\\_",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice most logically completes the text?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "regular playing may affect how a violin sounds over time.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "the maker used better wood for one violin than for the other.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "violins kept in cases are more valuable than those that are played.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "violins from this maker all had a poor tone when they were new.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The wood, the maker and the year are the same. What differs is a century of playing.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wi-inference-e5",
+   "skill": "wi-inference",
+   "level": 3,
+   "hints": [
+    "Why would a bird avoid something easy to see?"
+   ],
+   "points": 1,
+   "tags": [
+    "wi-inference-e5"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "A certain moth’s wings reflect ultraviolet light in a bright pattern that birds can see. Predators usually favor prey that stands out, so the pattern seems to be a disadvantage. Yet moths with the brightest patterns are attacked least, and birds that do catch one soon spit it out. It is likely, therefore, that the pattern \\_\\_\\_\\_\\_\\_",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice most logically completes the text?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "warns birds that the moth tastes unpleasant.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "makes it hard for birds to see the moth in daylight.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "helps moths recognize birds from a distance.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "fades quickly once a bird has attacked the moth.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Birds can see the pattern, avoid the moths that have it, and spit them out. So it works as a warning about taste.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [],
+ "cards": [
+  {
+   "id": "wi-inference-c1",
+   "skill": "wi-inference",
+   "kind": "basic",
+   "front": "Inference on the SAT",
+   "back": "What must follow, one small step from the text",
+   "tags": []
+  },
+  {
+   "id": "wi-inference-c2",
+   "skill": "wi-inference",
+   "kind": "basic",
+   "front": "Same X, different result",
+   "back": "X is not the cause. Look for what else differs",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "So people dislike surprise money.",
+   "right": "Nothing is said about liking it. The step supported is that the source of money affects how it is spent.",
+   "why": "Choosing a claim that could be true but that the text does not lead to."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

@@ -1,0 +1,630 @@
+{
+ "id": "sc-percents",
+ "title": "Percents and units",
+ "summary": "Use multipliers forward and backward and convert rates.",
+ "objectives": [
+  "Turn a percent change into a multiplier",
+  "Undo a percent change",
+  "Convert units in a rate"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Percents and units\n\nA price went up 25% to \\$50. The old price was not \\$37.50.",
+   "id": "sc-percents-b01",
+   "type": "text"
+  },
+  {
+   "md": "A percent change multiplies. To **undo** it, divide by the same multiplier.",
+   "id": "sc-percents-b02",
+   "type": "text"
+  },
+  {
+   "kind": "remember",
+   "title": "Multipliers",
+   "md": "Up $p$%: $1 + \\frac{p}{100}$. Down $p$%: $1 - \\frac{p}{100}$.",
+   "id": "sc-percents-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "A price rose 25% to \\$50. Find the old price.",
+   "answer": "\\$40",
+   "steps": [
+    {
+     "md": "$1.25p = 50$"
+    },
+    {
+     "md": "$p = 40$"
+    }
+   ],
+   "id": "sc-percents-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "Convert 30 miles per hour to feet per second.",
+   "answer": "44",
+   "steps": [
+    {
+     "md": "$30 \\cdot 5280$ feet in one hour."
+    },
+    {
+     "md": "Divide by 3600 seconds: 44."
+    }
+   ],
+   "id": "sc-percents-b05",
+   "type": "example"
+  },
+  {
+   "question": "What single multiplier is a 12% decrease?",
+   "explanation": "$1 - 0.12$",
+   "options": [
+    {
+     "md": "0.88",
+     "correct": true,
+     "why": "$1 - 0.12$"
+    },
+    {
+     "md": "0.12",
+     "correct": false,
+     "why": "That leaves only 12%."
+    },
+    {
+     "md": "1.12",
+     "correct": false,
+     "why": "That is an increase."
+    }
+   ],
+   "id": "sc-percents-b06",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Taking the percent off the new amount to get back to the old one.",
+   "id": "sc-percents-b07",
+   "type": "callout"
+  },
+  {
+   "intro": "18 is 30% of what number?",
+   "lines": [
+    "“Is” means equals, “of” means times.",
+    "$18 = 0.30n$",
+    "$n = 18 \\cdot 0.30 = 5.4$"
+   ],
+   "wrongIndex": 2,
+   "explanation": "Divide: $n = 18 \\div 0.30 = 60$.",
+   "id": "sc-percents-b08",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "sc-percents-e1",
+    "sc-percents-e5",
+    "sc-percents-e2",
+    "sc-percents-e3"
+   ],
+   "inline": [],
+   "id": "sc-percents-b09",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "Write units on every number and cancel them.",
+   "id": "sc-percents-b10",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Multiply forward.",
+    "Divide backward.",
+    "Let units guide you."
+   ],
+   "id": "sc-percents-b11",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "sc-percents-e1",
+   "skill": "sc-percents",
+   "level": 1,
+   "hints": [
+    "Write it as an equation: “is” means equals, “of” means times."
+   ],
+   "points": 1,
+   "tags": [
+    "s_pct"
+   ],
+   "prompt": [
+    {
+     "md": "27 is 15% of what number?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "180",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$0.15n = 27$, so $n = 180$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sc-percents-e2",
+   "skill": "sc-percents",
+   "level": 2,
+   "hints": [
+    "Start from 100% of n."
+   ],
+   "points": 1,
+   "tags": [
+    "s_growth"
+   ],
+   "prompt": [
+    {
+     "md": "This year, a town has $n$ registered cyclists. Next year, that number is expected to be 12% less. Which expression represents the expected number of registered cyclists next year?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "$0.88n$",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "$0.12n$",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "$1.12n$",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "$0.988n$",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "100% minus 12% is 88%, so multiply by 0.88.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sc-percents-e3",
+   "skill": "sc-percents",
+   "level": 2,
+   "hints": [
+    "Multiply by feet per mile, then divide by seconds per hour."
+   ],
+   "points": 1,
+   "tags": [
+    "s_unit"
+   ],
+   "prompt": [
+    {
+     "md": "An object travels at a constant speed of 45 miles per hour. What is its speed, in feet per second? (1 mile = 5,280 feet)",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "66",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$45 \\cdot \\frac{5280}{3600} = 66$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sc-percents-e4",
+   "skill": "sc-percents",
+   "level": 3,
+   "hints": [
+    "Do not take 100% off the new price. The 100% was of the old price."
+   ],
+   "points": 1,
+   "tags": [
+    "s_pctrev"
+   ],
+   "prompt": [
+    {
+     "md": "The price of a ticket increased by 100% from 2024 to 2025. The 2025 price is \\$380. What was the 2024 price, in dollars?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "190",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$2P = 380$, so $P = 190$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sc-percents-e5",
+   "skill": "sc-percents",
+   "level": 1,
+   "hints": [
+    "Write it as an equation: “is” means equals, “of” means times."
+   ],
+   "points": 1,
+   "tags": [
+    "s_pct"
+   ],
+   "prompt": [
+    {
+     "md": "90 is 30% of what number?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "300",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$0.3n = 90$, so $n = 300$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sc-percents-e6",
+   "skill": "sc-percents",
+   "level": 2,
+   "hints": [
+    "Start from 100% of n."
+   ],
+   "points": 1,
+   "tags": [
+    "s_growth"
+   ],
+   "prompt": [
+    {
+     "md": "This year, a town has $n$ registered cyclists. Next year, that number is expected to be 6% greater. Which expression represents the expected number of registered cyclists next year?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "$1.06n$",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "$0.06n$",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "$0.94n$",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "$1.006n$",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "100% plus 6% is 106%, so multiply by 1.06.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sc-percents-e7",
+   "skill": "sc-percents",
+   "level": 2,
+   "hints": [
+    "Multiply by feet per mile, then divide by seconds per hour."
+   ],
+   "points": 1,
+   "tags": [
+    "s_unit"
+   ],
+   "prompt": [
+    {
+     "md": "An object travels at a constant speed of 60 miles per hour. What is its speed, in feet per second? (1 mile = 5,280 feet)",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "88",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$60 \\cdot \\frac{5280}{3600} = 88$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sc-percents-e8",
+   "skill": "sc-percents",
+   "level": 3,
+   "hints": [
+    "Do not take 50% off the new price. The 50% was of the old price."
+   ],
+   "points": 1,
+   "tags": [
+    "s_pctrev"
+   ],
+   "prompt": [
+    {
+     "md": "The price of a ticket increased by 50% from 2024 to 2025. The 2025 price is \\$270. What was the 2024 price, in dollars?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "180",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "$1.5P = 270$, so $P = 180$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [
+  {
+   "id": "sc-percents-s-pct",
+   "skill": "sc-percents",
+   "level": 1,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_pct"
+   ],
+   "generator": "s_pct",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sc-percents-s-growth",
+   "skill": "sc-percents",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_growth"
+   ],
+   "generator": "s_growth",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sc-percents-s-unit",
+   "skill": "sc-percents",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_unit"
+   ],
+   "generator": "s_unit",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sc-percents-s-pctrev",
+   "skill": "sc-percents",
+   "level": 3,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_pctrev"
+   ],
+   "generator": "s_pctrev",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "sc-percents-c1",
+   "skill": "sc-percents",
+   "kind": "basic",
+   "front": "Undo a 20% increase",
+   "back": "Divide by 1.2",
+   "tags": []
+  },
+  {
+   "id": "sc-percents-c2",
+   "skill": "sc-percents",
+   "kind": "basic",
+   "front": "60 miles per hour in feet per second",
+   "back": "88",
+   "tags": []
+  },
+  {
+   "id": "sc-percents-c3",
+   "skill": "sc-percents",
+   "kind": "basic",
+   "front": "Percent change",
+   "back": "$\\frac{\\text{new} - \\text{old}}{\\text{old}} \\cdot 100$",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "$n = 18 \\cdot 0.30 = 5.4$",
+   "right": "Divide: $n = 18 \\div 0.30 = 60$.",
+   "why": "Taking the percent off the new amount to get back to the old one."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

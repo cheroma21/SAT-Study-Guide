@@ -1,0 +1,759 @@
+{
+ "id": "we-boundaries",
+ "title": "Sentence boundaries",
+ "summary": "Use periods, semicolons, colons, commas and dashes correctly.",
+ "objectives": [
+  "Join or separate complete sentences",
+  "Set off extra information",
+  "Introduce a list or explanation"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Sentence boundaries\n\nThis is the most learnable part of the test. A handful of rules covers nearly every question.",
+   "id": "we-boundaries-b01",
+   "type": "text"
+  },
+  {
+   "md": "First decide whether each side of the mark is a **complete sentence**. That one test rules out most choices.",
+   "id": "we-boundaries-b02",
+   "type": "text"
+  },
+  {
+   "kind": "theorem",
+   "title": "Two complete sentences",
+   "md": "Use a period, a semicolon, or a comma with *and, but, so, or, for, yet, nor*. A comma alone is never enough.",
+   "id": "we-boundaries-b03",
+   "type": "callout"
+  },
+  {
+   "headers": [
+    "Left side",
+    "Right side",
+    "Use"
+   ],
+   "rows": [
+    [
+     "Complete",
+     "Complete",
+     "Period, semicolon, or comma with a joining word"
+    ],
+    [
+     "Complete",
+     "List or explanation",
+     "Colon"
+    ],
+    [
+     "Extra information",
+     "In the middle",
+     "Two commas or two dashes"
+    ]
+   ],
+   "align": [],
+   "highlightRows": [],
+   "firstColumnIsHeader": false,
+   "id": "we-boundaries-b04",
+   "type": "table"
+  },
+  {
+   "title": "Worked example",
+   "problem": "“Basalt cools quickly ______ granite cools slowly.”",
+   "answer": "A semicolon",
+   "steps": [
+    {
+     "md": "Both sides are complete."
+    },
+    {
+     "md": "A comma alone would be a splice."
+    },
+    {
+     "md": "A semicolon or a period works."
+    }
+   ],
+   "id": "we-boundaries-b05",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "“The violin maker Reyes, who trained for eleven years ______ left forty instruments.”",
+   "answer": "A comma",
+   "steps": [
+    {
+     "md": "The “who” part is extra information."
+    },
+    {
+     "md": "It opened with a comma, so it closes with a comma."
+    }
+   ],
+   "id": "we-boundaries-b06",
+   "type": "example"
+  },
+  {
+   "question": "What must come before a colon?",
+   "explanation": "The colon then introduces a list or an explanation.",
+   "options": [
+    {
+     "md": "A complete sentence",
+     "correct": true,
+     "why": "The colon then introduces a list or an explanation."
+    },
+    {
+     "md": "A list",
+     "correct": false,
+     "why": "The list comes after."
+    },
+    {
+     "md": "Any phrase",
+     "correct": false,
+     "why": "“The colors are:” is not complete before the colon."
+    }
+   ],
+   "id": "we-boundaries-b07",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Treating “however” as a joining word. It needs a semicolon or period before it.",
+   "id": "we-boundaries-b08",
+   "type": "callout"
+  },
+  {
+   "intro": "Fix: “It rained, the game went on.”",
+   "lines": [
+    "“It rained” is complete.",
+    "“The game went on” is complete.",
+    "So a comma is fine."
+   ],
+   "wrongIndex": 2,
+   "explanation": "Two complete sentences need more than a comma. Use “It rained, but the game went on.”",
+   "id": "we-boundaries-b09",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "we-boundaries-e1",
+    "we-boundaries-e5",
+    "we-boundaries-e2",
+    "we-boundaries-e3"
+   ],
+   "inline": [],
+   "id": "we-boundaries-b10",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "A comma opens? A comma closes. A dash opens? A dash closes.",
+   "id": "we-boundaries-b11",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Test both sides for a complete sentence.",
+    "Match the marks around extra information.",
+    "Colon: complete sentence first."
+   ],
+   "id": "we-boundaries-b12",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "we-boundaries-e1",
+   "skill": "we-boundaries",
+   "level": 1,
+   "hints": [
+    "Is each half a complete sentence?"
+   ],
+   "points": 1,
+   "tags": [
+    "we-boundaries-e1"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Basalt forms when lava cools quickly at the \\_\\_\\_\\_\\_\\_ granite forms when magma cools slowly underground.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "surface; by contrast,",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "surface, by contrast,",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "surface by contrast,",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "surface, by contrast",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Each side is a complete sentence, so a comma alone is not enough. A semicolon joins them, and a comma follows “by contrast”.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-boundaries-e2",
+   "skill": "we-boundaries",
+   "level": 2,
+   "hints": [
+    "What mark introduces a list after a complete sentence?"
+   ],
+   "points": 1,
+   "tags": [
+    "we-boundaries-e2"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The desert town depends on three sources of \\_\\_\\_\\_\\_\\_ a shallow aquifer, a seasonal river, and fog collected on mesh screens.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "water:",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "water;",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "water",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "water. With",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "A complete sentence comes first, and a list explains “three sources”. That is the job of a colon.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-boundaries-e3",
+   "skill": "we-boundaries",
+   "level": 2,
+   "hints": [
+    "Look at the punctuation at the end of the “who” clause."
+   ],
+   "points": 1,
+   "tags": [
+    "we-boundaries-e3"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The violin maker Anselm \\_\\_\\_\\_\\_\\_ who apprenticed for eleven years before signing his own work, left behind fewer than forty instruments.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "Reyes,",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Reyes",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "Reyes—",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "Reyes;",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The “who” clause is extra information that ends with a comma after “work”, so it must begin with a comma too.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-boundaries-e4",
+   "skill": "we-boundaries",
+   "level": 3,
+   "hints": [
+    "Both sides are complete sentences. What can join them?"
+   ],
+   "points": 1,
+   "tags": [
+    "we-boundaries-e4"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Octopuses can taste with their \\_\\_\\_\\_\\_\\_ each sucker carries receptors that detect chemicals on whatever it touches.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "arms, for",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "arms, this is because",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "arms,",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "arms",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Two complete sentences need a comma with a joining word, and “for” is one, meaning “because”. The other choices create a run-on or a comma splice.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-boundaries-e5",
+   "skill": "we-boundaries",
+   "level": 1,
+   "hints": [
+    "Read each side by itself. Is it a complete sentence?"
+   ],
+   "points": 1,
+   "tags": [
+    "we-boundaries-e5"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The first crossing took nine \\_\\_\\_\\_\\_\\_ the second, with a better sail, took only four.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "days;",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "days",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "days,",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "days, and,",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Both sides are complete sentences, so a semicolon can join them. A comma alone would be a splice.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-boundaries-e6",
+   "skill": "we-boundaries",
+   "level": 2,
+   "hints": [
+    "What comes right after the name: extra information or the verb?"
+   ],
+   "points": 1,
+   "tags": [
+    "we-boundaries-e6"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Marine biologist Tomas \\_\\_\\_\\_\\_\\_ has spent two decades studying how whales sleep.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "Lindqvist",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Lindqvist,",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "Lindqvist:",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "Lindqvist—",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The name is needed to say which biologist, and it is followed directly by its verb. No mark should separate them.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-boundaries-e7",
+   "skill": "we-boundaries",
+   "level": 2,
+   "hints": [
+    "How does the extra phrase begin?"
+   ],
+   "points": 1,
+   "tags": [
+    "we-boundaries-e7"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The recipe calls for an unusual ingredient—ash from burned corn \\_\\_\\_\\_\\_\\_ gives the bread its blue color.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "husks—that",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "husks, that",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "husks that",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "husks; that",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The phrase that names the ingredient opens with a dash, so it must close with a dash.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-boundaries-e8",
+   "skill": "we-boundaries",
+   "level": 3,
+   "hints": [
+    "“So” and “therefore” mean the same thing but follow different rules."
+   ],
+   "points": 1,
+   "tags": [
+    "we-boundaries-e8"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Early photographs required long exposures, sometimes more than ten \\_\\_\\_\\_\\_\\_ sitters often rested their heads against a hidden iron brace.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "minutes, so",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "minutes, therefore",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "minutes so,",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "minutes",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Two complete sentences are joined here. A comma with “so” works. “Therefore” cannot join sentences after only a comma.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "we-boundaries-e9",
+   "skill": "we-boundaries",
+   "level": 3,
+   "hints": [
+    "Look at the mark that separates the second and third items."
+   ],
+   "points": 1,
+   "tags": [
+    "we-boundaries-e9"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The archive holds letters from three cities: Porto, where the family began its \\_\\_\\_\\_\\_\\_ Recife, where it prospered; and Boston, where it finally settled.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice completes the text so that it conforms to the conventions of Standard English?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "business;",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "business,",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "business:",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "business",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The items in the list already contain commas, so semicolons separate them. The mark after “prospered” shows the pattern.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [],
+ "cards": [
+  {
+   "id": "we-boundaries-c1",
+   "skill": "we-boundaries",
+   "kind": "basic",
+   "front": "Comma splice",
+   "back": "Two complete sentences joined by only a comma",
+   "tags": []
+  },
+  {
+   "id": "we-boundaries-c2",
+   "skill": "we-boundaries",
+   "kind": "basic",
+   "front": "Semicolon",
+   "back": "Goes between two complete sentences",
+   "tags": []
+  },
+  {
+   "id": "we-boundaries-c3",
+   "skill": "we-boundaries",
+   "kind": "basic",
+   "front": "Colon",
+   "back": "Needs a complete sentence before it",
+   "tags": []
+  },
+  {
+   "id": "we-boundaries-c4",
+   "skill": "we-boundaries",
+   "kind": "basic",
+   "front": "Joining words that work with a comma",
+   "back": "for, and, nor, but, or, yet, so",
+   "tags": []
+  },
+  {
+   "id": "we-boundaries-c5",
+   "skill": "we-boundaries",
+   "kind": "basic",
+   "front": "Before “however” between two sentences",
+   "back": "A semicolon or a period",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "So a comma is fine.",
+   "right": "Two complete sentences need more than a comma. Use “It rained, but the game went on.”",
+   "why": "Treating “however” as a joining word. It needs a semicolon or period before it."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

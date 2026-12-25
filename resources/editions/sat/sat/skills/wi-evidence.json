@@ -1,0 +1,612 @@
+{
+ "id": "wi-evidence",
+ "title": "Command of evidence",
+ "summary": "Choose the finding, quotation or data that supports a claim.",
+ "objectives": [
+  "Test whether evidence fits a claim",
+  "Read a small table for a comparison",
+  "Choose a quotation that shows every part of a claim"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Command of evidence\n\nFour findings, all about crows. Only one of them says anything about the hypothesis. Knowing what the claim needs makes it easy to see.",
+   "id": "wi-evidence-b01",
+   "type": "text"
+  },
+  {
+   "md": "Break the claim into **parts**. Evidence must speak to every part. A finding about the same topic is not automatically support.",
+   "id": "wi-evidence-b02",
+   "type": "text"
+  },
+  {
+   "kind": "remember",
+   "title": "Support or weaken",
+   "md": "To support a claim, find the result you would expect if it were true and would **not** expect if it were false.",
+   "id": "wi-evidence-b03",
+   "type": "callout"
+  },
+  {
+   "headers": [
+    "Coating",
+    "Sprouted",
+    "Height"
+   ],
+   "rows": [
+    [
+     "A",
+     "62%",
+     "14 cm"
+    ],
+    [
+     "B",
+     "81%",
+     "9 cm"
+    ],
+    [
+     "None",
+     "60%",
+     "9 cm"
+    ]
+   ],
+   "align": [],
+   "highlightRows": [],
+   "firstColumnIsHeader": false,
+   "id": "wi-evidence-b04",
+   "type": "table"
+  },
+  {
+   "title": "Worked example",
+   "problem": "Claim: crows ignore birds that have given false alarms. What would support it?",
+   "answer": "Crows fled less often from a bird known for false alarms",
+   "steps": [
+    {
+     "md": "Parts: a bird with a record of false alarms, and crows ignoring it."
+    },
+    {
+     "md": "Look for a result that compares reactions to a reliable bird and an unreliable one."
+    }
+   ],
+   "id": "wi-evidence-b05",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "Coating B: 81% sprouted, 9 cm tall. No coating: 60% sprouted, 9 cm tall. Which data show that B helps sprouting but not growth?",
+   "answer": "Higher sprouting rate, same height, compared with no coating",
+   "steps": [
+    {
+     "md": "Compare B with no coating."
+    },
+    {
+     "md": "Sprouting: 81 against 60. Height: 9 against 9."
+    }
+   ],
+   "id": "wi-evidence-b06",
+   "type": "example"
+  },
+  {
+   "question": "To show that a treatment works, what should you compare it with?",
+   "explanation": "Only that shows what the treatment changed.",
+   "options": [
+    {
+     "md": "No treatment",
+     "correct": true,
+     "why": "Only that shows what the treatment changed."
+    },
+    {
+     "md": "A different treatment",
+     "correct": false,
+     "why": "Both might work, or neither."
+    },
+    {
+     "md": "Nothing",
+     "correct": false,
+     "why": "One number by itself shows no effect."
+    }
+   ],
+   "id": "wi-evidence-b07",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Choosing data that are accurate but do not address the claim.",
+   "id": "wi-evidence-b08",
+   "type": "callout"
+  },
+  {
+   "intro": "Claim: common words get shorter over time. Choose support.",
+   "lines": [
+    "The claim says words become common and then get shorter.",
+    "Quotation: “The maker gave it a short name.”",
+    "That supports the claim."
+   ],
+   "wrongIndex": 2,
+   "explanation": "That name was short from the start. The claim needs a word that got shorter after it became common.",
+   "id": "wi-evidence-b09",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "wi-evidence-e1",
+    "wi-evidence-e3",
+    "wi-evidence-e4",
+    "wi-evidence-e6"
+   ],
+   "inline": [],
+   "id": "wi-evidence-b10",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "For tables, decide which two numbers you need before you read the choices.",
+   "id": "wi-evidence-b11",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Split the claim into parts.",
+    "Demand evidence for every part.",
+    "Compare with the right baseline."
+   ],
+   "id": "wi-evidence-b12",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "wi-evidence-e1",
+   "skill": "wi-evidence",
+   "level": 2,
+   "hints": [
+    "You need a finding about a caller’s track record."
+   ],
+   "points": 1,
+   "tags": [
+    "wi-evidence-e1"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Researchers suspect that crows judge how reliable a caller is before reacting to its alarm. They propose that crows ignore birds that have given false alarms in the past.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which finding, if true, would most directly support the researchers’ hypothesis?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "Crows fled less often from alarm calls of a bird that had repeatedly called when no predator was present.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Crows gave alarm calls more often in open fields, where predators are more easily seen, than in forests.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "Crows responded more quickly to loud alarm calls than to quiet ones, whichever bird was calling.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "Crows that had never met a predator still fled when they heard the alarm calls of other birds.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The hypothesis links a caller’s record of false alarms to a weaker response. Only one finding measures that link.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wi-evidence-e2",
+   "skill": "wi-evidence",
+   "level": 3,
+   "hints": [
+    "Check for all three parts: common, shorter, still understood."
+   ],
+   "points": 1,
+   "tags": [
+    "wi-evidence-e2"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "A linguist claims that speakers shorten a word once it becomes common, because listeners can recognize it from less information.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which quotation from a field report would best illustrate the linguist’s claim?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "“As the device spread to every household, its four-syllable name was worn down to one, and no one misunderstood.”",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "“Older residents kept the full four-syllable name for the device, though their grandchildren laughed at it.”",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "“The device was given a one-syllable name by its maker, who hoped that it would be easy to remember.”",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "“Few households owned the device, yet visitors from the city always called it by a shortened name.”",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The claim has three parts: the word becomes common, it gets shorter, and listeners still understand. Only the first quotation shows all three.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wi-evidence-e3",
+   "skill": "wi-evidence",
+   "level": 2,
+   "hints": [
+    "Which row shows what happens without any treatment?"
+   ],
+   "points": 1,
+   "tags": [
+    "wi-evidence-e3"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The table shows results from a trial of three seed coatings.\n\n\n\nCoating A: 62% sprouted, average height 14 cm\n\nCoating B: 81% sprouted, average height 9 cm\n\nNo coating: 60% sprouted, average height 9 cm\n\n\n\nA student concludes that Coating B improves sprouting but does not affect growth afterward.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice best describes data from the table that support the student’s conclusion?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "Coating B had a higher sprouting rate than no coating, but the average heights were the same.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Coating B had a higher sprouting rate than Coating A, but the plants were shorter on average.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "Coating A and no coating had similar sprouting rates but different average heights.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "Coating A produced the tallest plants, and Coating B produced the most sprouts.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "To say what a coating does, compare it with no coating: 81% against 60% for sprouting, and 9 cm against 9 cm for height.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wi-evidence-e4",
+   "skill": "wi-evidence",
+   "level": 2,
+   "hints": [
+    "Which finding involves something the shrub puts into the soil?"
+   ],
+   "points": 1,
+   "tags": [
+    "wi-evidence-e4"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "A botanist hypothesizes that a desert shrub releases a chemical that keeps other plants from growing near it.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which finding, if true, would most directly support the botanist’s hypothesis?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "Seeds watered with liquid drained from soil under the shrub sprouted less often than seeds given plain water.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "The shrub grows more slowly in shaded areas than it does in areas that receive direct sunlight all day.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "Fewer plants of every kind grow in years when the desert receives less rain than it usually does.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "The shrub’s roots reach deeper into the soil than the roots of most other plants in the desert do.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Only this finding tests whether something in the soil under the shrub stops other plants, apart from shade or competition for water.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wi-evidence-e5",
+   "skill": "wi-evidence",
+   "level": 3,
+   "hints": [
+    "The claim has two parts: moving goods, and not impressing visitors."
+   ],
+   "points": 1,
+   "tags": [
+    "wi-evidence-e5"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Historian Leila Haddad argues that the city’s 1840 street plan was designed mainly to move goods rather than to impress visitors.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which quotation from an 1840 document would best illustrate Haddad’s claim?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "“Let every avenue run straight from the docks to the warehouses, and let those who want a pretty view climb the hill.”",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "“The avenues shall be lined with elms, so that a traveler will remember them long after leaving our city.”",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "“We have copied the plan of the capital, whose streets are admired by all who have walked through them.”",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "“The cost of the avenues has been greater than expected, and the work will not be finished this year.”",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "It names the docks and warehouses as the purpose and waves away the idea of a pretty view, which covers both parts of the claim.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wi-evidence-e6",
+   "skill": "wi-evidence",
+   "level": 2,
+   "hints": [
+    "Which two rows differ only in the music?"
+   ],
+   "points": 1,
+   "tags": [
+    "wi-evidence-e6"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The table shows how many visitors a museum had and how long they stayed.\n\n\n\nWeekday, no music: 210 visitors, 48 minutes on average\n\nWeekday, live music: 214 visitors, 71 minutes on average\n\nWeekend, no music: 530 visitors, 45 minutes on average\n\n\n\nThe director claims that live music does not bring in more people but does encourage them to stay longer.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice best describes data from the table that support the director’s claim?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "On weekdays, attendance was nearly the same with and without music, but visits were longer with music.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Weekend attendance without music was more than twice as high as weekday attendance with music.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "Weekday visits with music were longer on average than weekend visits without music were.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "Weekday visits without music were slightly longer on average than weekend visits without music.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "To judge the music, keep the day the same. Weekdays had 210 and 214 visitors, but 48 and 71 minutes.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wi-evidence-e7",
+   "skill": "wi-evidence",
+   "level": 3,
+   "hints": [
+    "Look for a case where the task is unfinished but the effect disappears."
+   ],
+   "points": 1,
+   "tags": [
+    "wi-evidence-e7"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Psychologists propose that people remember an unfinished task better than a finished one because the mind keeps working on whatever is incomplete.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which finding, if true, would most directly weaken the psychologists’ proposal?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "People told that they would never return to an unfinished task remembered it no better than a finished one.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "People who were interrupted while working reported feeling more annoyed than people who were not.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "People remembered more details about difficult tasks than about easy ones, whether or not they finished.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "People who finished every task remembered the first and last ones better than those in the middle.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "If the task is still incomplete but memory is no better, then being incomplete cannot be what improves memory.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [],
+ "cards": [
+  {
+   "id": "wi-evidence-c1",
+   "skill": "wi-evidence",
+   "kind": "basic",
+   "front": "What does strong support look like?",
+   "back": "A result you would not expect if the claim were false",
+   "tags": []
+  },
+  {
+   "id": "wi-evidence-c2",
+   "skill": "wi-evidence",
+   "kind": "basic",
+   "front": "Baseline",
+   "back": "The group with no treatment, used for comparison",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "That supports the claim.",
+   "right": "That name was short from the start. The claim needs a word that got shorter after it became common.",
+   "why": "Choosing data that are accurate but do not address the claim."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

@@ -1,0 +1,476 @@
+{
+ "id": "wi-ideas",
+ "title": "Details and main ideas",
+ "summary": "Find what a text states and what it is mostly about.",
+ "objectives": [
+  "Locate a stated detail",
+  "Sum up a text in one sentence"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Details and main ideas\n\nThe right answer to a detail question is on the screen. Your job is to find it and to resist the choice that adds a little extra.",
+   "id": "wi-ideas-b01",
+   "type": "text"
+  },
+  {
+   "md": "A **main idea** covers the whole text. A **detail** is stated in one place. Wrong choices are usually too narrow, too broad, or add something the text never says.",
+   "id": "wi-ideas-b02",
+   "type": "text"
+  },
+  {
+   "kind": "definition",
+   "title": "Main idea",
+   "md": "One sentence that every other sentence in the text supports.",
+   "id": "wi-ideas-b03",
+   "type": "callout"
+  },
+  {
+   "title": "Worked example",
+   "problem": "A text says leafcutter ants use leaves to grow a fungus, and the fungus feeds the young. What do the ants do with leaves?",
+   "answer": "They use them to grow a food source",
+   "steps": [
+    {
+     "md": "Find the sentence about leaves."
+    },
+    {
+     "md": "They grow a fungus with them."
+    },
+    {
+     "md": "The fungus is food, so the leaves help produce food."
+    }
+   ],
+   "id": "wi-ideas-b04",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "A painter was known only from letters about her “little hobby”. Then hundreds of canvases and sales receipts turned up. What is the main idea?",
+   "answer": "A discovery showed her career was more substantial than believed",
+   "steps": [
+    {
+     "md": "Before: she seemed minor."
+    },
+    {
+     "md": "After: evidence of a long career."
+    },
+    {
+     "md": "The main idea has to include the change."
+    }
+   ],
+   "id": "wi-ideas-b05",
+   "type": "example"
+  },
+  {
+   "question": "A choice says something true that appears in one sentence of a long text. For a main idea question, it is probably…",
+   "explanation": "It covers one sentence, not the whole text.",
+   "options": [
+    {
+     "md": "Too narrow",
+     "correct": true,
+     "why": "It covers one sentence, not the whole text."
+    },
+    {
+     "md": "Correct",
+     "correct": false,
+     "why": "True is not enough for a main idea."
+    },
+    {
+     "md": "Too broad",
+     "correct": false,
+     "why": "That would go beyond the text."
+    }
+   ],
+   "id": "wi-ideas-b06",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Picking a choice because it is true in real life.",
+   "id": "wi-ideas-b07",
+   "type": "callout"
+  },
+  {
+   "intro": "A text says a frog hides its red blood cells while it sleeps, making it harder to see. Draw a conclusion.",
+   "lines": [
+    "The cells are hidden in the liver.",
+    "The frog becomes harder to see.",
+    "So the cells stop working at night."
+   ],
+   "wrongIndex": 2,
+   "explanation": "The text never says the cells stop working. It supports only that hiding them helps the frog avoid being seen.",
+   "id": "wi-ideas-b08",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "wi-ideas-e1",
+    "wi-ideas-e3",
+    "wi-ideas-e4",
+    "wi-ideas-e2"
+   ],
+   "inline": [],
+   "id": "wi-ideas-b09",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "Words like “only”, “always” and “never” need proof in the text.",
+   "id": "wi-ideas-b10",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Point to the words that prove it.",
+    "Main idea: all of the text.",
+    "Reject anything extra."
+   ],
+   "id": "wi-ideas-b11",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "wi-ideas-e1",
+   "skill": "wi-ideas",
+   "level": 1,
+   "hints": [
+    "What actually feeds the young?"
+   ],
+   "points": 1,
+   "tags": [
+    "wi-ideas-e1"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Leafcutter ants do not eat the leaves they gather. They carry the pieces underground, chew them into pulp, and use the pulp to grow a fungus. That fungus, not the leaves, feeds the colony’s young.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**According to the text, what do leafcutter ants do with the leaves they gather?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "They use them to cultivate a food source.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "They store them to eat during the winter.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "They feed them directly to the colony’s young.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "They use them to line the walls of the nest.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The ants turn the leaves into pulp to grow a fungus, and the fungus is the food.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wi-ideas-e2",
+   "skill": "wi-ideas",
+   "level": 2,
+   "hints": [
+    "Compare what people knew before 1998 with what they learned."
+   ],
+   "points": 1,
+   "tags": [
+    "wi-ideas-e2"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "For decades, the painter Ilse Brandt was known only through her husband’s letters, which mention her “little hobby”. In 1998 a dealer clearing a warehouse found more than two hundred signed canvases by Brandt, along with receipts showing that she had sold work steadily for thirty years.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice best states the main idea of the text?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "A discovery showed that Brandt’s career was more substantial than earlier evidence had suggested.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Brandt’s husband hid her paintings because he was jealous of her commercial success.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "Brandt’s paintings are now worth more than those of other artists of her time.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "Letters are rarely a trustworthy source of information about the lives of artists.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The letters made her work sound minor. The canvases and receipts show a thirty-year selling career. The other choices go beyond the text.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wi-ideas-e3",
+   "skill": "wi-ideas",
+   "level": 1,
+   "hints": [
+    "What is the result of hiding the cells?"
+   ],
+   "points": 1,
+   "tags": [
+    "wi-ideas-e3"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Unlike most frogs, the glass frog has skin on its belly so clear that its beating heart can be seen from below. Biologists have found that when it sleeps, the frog hides most of its red blood cells in its liver, which makes it even harder to spot among the leaves.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Based on the text, what can be concluded about the glass frog’s red blood cells?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "Moving them helps the frog avoid being seen.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "They are found only in the frog’s liver.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "They are clearer than those of other frogs.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "They stop working while the frog is asleep.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "Hiding the cells makes the frog “even harder to spot”, so moving them helps it stay hidden.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wi-ideas-e4",
+   "skill": "wi-ideas",
+   "level": 1,
+   "hints": [
+    "What does the walk have to do with the clock?"
+   ],
+   "points": 1,
+   "tags": [
+    "wi-ideas-e4"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "The town clock of Averell has run eleven minutes fast since 1889. Residents never corrected it, because the railway station stood eleven minutes’ walk from the square. Anyone who left when the clock struck the hour of departure would arrive just in time.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**According to the text, why did the residents leave the clock uncorrected?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "It helped people reach the station on time.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "It was too expensive for the town to repair.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "It reminded people of the year it was built.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "It matched the clock at the railway station.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The clock ran ahead by the same number of minutes as the walk, so it helped people catch their trains.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "wi-ideas-e5",
+   "skill": "wi-ideas",
+   "level": 2,
+   "hints": [
+    "What can a reef do that a city cannot?"
+   ],
+   "points": 1,
+   "tags": [
+    "wi-ideas-e5"
+   ],
+   "estimatedSeconds": 70,
+   "prompt": [
+    {
+     "md": "Coral reefs are often described as cities, but the comparison undersells them. A city imports its food, water and power. A reef in clear tropical water receives almost nothing from outside. It survives because each waste product is used again by some other resident, so that nutrients circle for years before they are lost.",
+     "id": "p",
+     "type": "text"
+    },
+    {
+     "md": "**Which choice best states the main idea of the text?**",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "Reefs sustain themselves by reusing their nutrients rather than depending on outside supplies.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Reefs contain a greater variety of residents than cities do, even though they are much smaller.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "Reefs are found mainly in tropical water because clear water carries more nutrients.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "Reefs would benefit if their residents produced less waste than they currently do.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The contrast with cities leads to the main point: a reef recycles instead of importing.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [],
+ "cards": [
+  {
+   "id": "wi-ideas-c1",
+   "skill": "wi-ideas",
+   "kind": "basic",
+   "front": "Too narrow",
+   "back": "True, but covers only part of the text",
+   "tags": []
+  },
+  {
+   "id": "wi-ideas-c2",
+   "skill": "wi-ideas",
+   "kind": "basic",
+   "front": "Too broad",
+   "back": "Claims more than the text says",
+   "tags": []
+  },
+  {
+   "id": "wi-ideas-c3",
+   "skill": "wi-ideas",
+   "kind": "basic",
+   "front": "Extreme words to check",
+   "back": "only, always, never, all, proves",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "So the cells stop working at night.",
+   "right": "The text never says the cells stop working. It supports only that hiding them helps the frog avoid being seen.",
+   "why": "Picking a choice because it is true in real life."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}

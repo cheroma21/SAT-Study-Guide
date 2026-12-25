@@ -1,0 +1,977 @@
+{
+ "id": "sc-data",
+ "title": "Tables, graphs and samples",
+ "summary": "Read data, compare mean and median, and judge conclusions.",
+ "objectives": [
+  "Find a conditional probability",
+  "Use a line of best fit",
+  "Predict the effect of an outlier",
+  "Interpret a margin of error"
+ ],
+ "prerequisites": [],
+ "status": "ready",
+ "revision": 1,
+ "updated": "2026-12-24T12:00:00.000Z",
+ "lesson": [
+  {
+   "md": "# Tables, graphs and samples\n\nThese questions need little calculation. They reward careful reading.",
+   "id": "sc-data-b01",
+   "type": "text"
+  },
+  {
+   "md": "Phrases like “**from the tenth graders**” shrink the group. That group’s total goes on the bottom of the fraction.",
+   "id": "sc-data-b02",
+   "type": "text"
+  },
+  {
+   "kind": "remember",
+   "title": "Outliers",
+   "md": "An extreme value pulls the mean toward it. The median barely moves.",
+   "id": "sc-data-b03",
+   "type": "callout"
+  },
+  {
+   "kind": "bar",
+   "title": "Mean and median before and after adding 75",
+   "stacked": false,
+   "showValues": true,
+   "series": [
+    {
+     "name": "Before",
+     "points": [
+      {
+       "label": "Mean",
+       "y": 17.4
+      },
+      {
+       "label": "Median",
+       "y": 17
+      }
+     ]
+    },
+    {
+     "name": "After",
+     "points": [
+      {
+       "label": "Mean",
+       "y": 27
+      },
+      {
+       "label": "Median",
+       "y": 17.5
+      }
+     ]
+    }
+   ],
+   "id": "sc-data-b04",
+   "type": "chart"
+  },
+  {
+   "title": "Worked example",
+   "problem": "12 of 30 tenth graders ride the bus. A tenth grader is chosen at random. Find the probability of a bus rider.",
+   "answer": "$\\frac25$",
+   "steps": [
+    {
+     "md": "Only tenth graders count."
+    },
+    {
+     "md": "$\\frac{12}{30} = \\frac25$"
+    }
+   ],
+   "id": "sc-data-b05",
+   "type": "example"
+  },
+  {
+   "title": "One step harder",
+   "problem": "A poll finds 52% with a margin of error of 3%. What can you conclude?",
+   "answer": "It is plausible that between 49% and 55% of that population agree",
+   "steps": [
+    {
+     "md": "Range: 49% to 55%."
+    },
+    {
+     "md": "It applies only to the population that was sampled."
+    }
+   ],
+   "id": "sc-data-b06",
+   "type": "example"
+  },
+  {
+   "question": "A town surveys its library users about a new park. To whom do the results apply?",
+   "explanation": "That is the group that was sampled.",
+   "options": [
+    {
+     "md": "Library users",
+     "correct": true,
+     "why": "That is the group that was sampled."
+    },
+    {
+     "md": "Everyone in town",
+     "correct": false,
+     "why": "People who do not use the library were left out."
+    },
+    {
+     "md": "Everyone in the state",
+     "correct": false,
+     "why": "Only library users in one town were asked."
+    }
+   ],
+   "id": "sc-data-b07",
+   "type": "predict"
+  },
+  {
+   "kind": "mistake",
+   "md": "Dividing by the grand total when the question names a smaller group.",
+   "id": "sc-data-b08",
+   "type": "callout"
+  },
+  {
+   "intro": "The line of best fit is $y = 2x + 5$. The real value at $x = 4$ is 15. How far is it from the prediction?",
+   "lines": [
+    "Prediction: $2(4) + 5 = 13$.",
+    "$15 - 13 = 2$",
+    "It is 2 below the line."
+   ],
+   "wrongIndex": 2,
+   "explanation": "15 is greater than 13, so the point is 2 above the line.",
+   "id": "sc-data-b09",
+   "type": "spot"
+  },
+  {
+   "title": "Try it",
+   "exerciseIDs": [
+    "sc-data-e1",
+    "sc-data-e2",
+    "sc-data-e3",
+    "sc-data-e5"
+   ],
+   "inline": [],
+   "id": "sc-data-b10",
+   "type": "tryit"
+  },
+  {
+   "kind": "examTip",
+   "md": "Larger samples give smaller margins of error.",
+   "id": "sc-data-b11",
+   "type": "callout"
+  },
+  {
+   "points": [
+    "Find the group first.",
+    "Outliers move the mean.",
+    "Conclusions stay with the sampled population."
+   ],
+   "id": "sc-data-b12",
+   "type": "recap"
+  }
+ ],
+ "exercises": [
+  {
+   "id": "sc-data-e1",
+   "skill": "sc-data",
+   "level": 2,
+   "hints": [
+    "The student is already known to be a tenth grader. Which total is that?"
+   ],
+   "points": 1,
+   "tags": [
+    "s_table"
+   ],
+   "prompt": [
+    {
+     "md": "The table shows how a group of students get to school. If a student is chosen at random from the tenth graders, what is the probability that the student takes the bus?",
+     "id": "q",
+     "type": "text"
+    },
+    {
+     "headers": [
+      "Grade",
+      "Bus",
+      "Other",
+      "Total"
+     ],
+     "rows": [
+      [
+       "Ninth",
+       "9",
+       "16",
+       "25"
+      ],
+      [
+       "Tenth",
+       "19",
+       "26",
+       "45"
+      ]
+     ],
+     "align": [],
+     "highlightRows": [],
+     "firstColumnIsHeader": false,
+     "id": "f",
+     "type": "table"
+    }
+   ],
+   "answer": {
+    "value": "19/45",
+    "alternatives": [
+     "0.422",
+     "0.4222"
+    ],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "Only the tenth-grade row counts: $\\frac{19}{45}$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sc-data-e2",
+   "skill": "sc-data",
+   "level": 2,
+   "hints": [
+    "Put the x-value into the equation of the line."
+   ],
+   "points": 1,
+   "tags": [
+    "s_fit"
+   ],
+   "prompt": [
+    {
+     "md": "The scatterplot shows data for two variables, $x$ and $y$, with a line of best fit $y = -2x + 32$. The data point at $x = 3$ has a $y$-value of 28. How much greater is this than the value the line predicts?",
+     "id": "q",
+     "type": "text"
+    },
+    {
+     "xMin": 0,
+     "xMax": 9,
+     "yMin": 0,
+     "yMax": 60,
+     "xPi": false,
+     "xTickStep": 1,
+     "yTickStep": 10,
+     "grid": true,
+     "axes": true,
+     "equalAspect": false,
+     "curves": [
+      {
+       "id": "8k6e2",
+       "expr": "-2*x+32",
+       "degrees": false,
+       "label": "line of best fit",
+       "color": "accent",
+       "dashed": false,
+       "width": 2.2,
+       "domainMinOpen": false,
+       "domainMaxOpen": false
+      }
+     ],
+     "parametric": [],
+     "polar": [],
+     "points": [
+      {
+       "x": "1",
+       "y": "30.5",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "2",
+       "y": "27.5",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "3",
+       "y": "28",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "4",
+       "y": "23.5",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "5",
+       "y": "23",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "6",
+       "y": "21",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "7",
+       "y": "18.5",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "8",
+       "y": "16.5",
+       "style": "filled",
+       "color": "ink"
+      }
+     ],
+     "lines": [],
+     "regions": [],
+     "labels": [],
+     "id": "f",
+     "type": "plot"
+    }
+   ],
+   "answer": {
+    "value": "2",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The line predicts $-2(3) + 32 = 26$. The difference is $28 - 26 = 2$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sc-data-e3",
+   "skill": "sc-data",
+   "level": 2,
+   "hints": [
+    "The median only cares about position. The mean cares about size."
+   ],
+   "points": 1,
+   "tags": [
+    "s_out"
+   ],
+   "prompt": [
+    {
+     "md": "A data set consists of the values 11, 13, 13, 14, 16. The value 55 is added to the data set. Which statement best describes how the mean and the median change?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "The mean increases by more than the median does.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "The median increases by more than the mean does.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "The mean and the median increase by the same amount.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "The mean increases, and the median decreases.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The median goes from 13 to 13.5. The mean goes from 13.4 to 20.3. An extreme value pulls the mean much more.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sc-data-e4",
+   "skill": "sc-data",
+   "level": 3,
+   "hints": [
+    "What group was sampled, and how certain can an estimate be?"
+   ],
+   "points": 1,
+   "tags": [
+    "s_moe"
+   ],
+   "prompt": [
+    {
+     "md": "From a random sample of 900 voters in a city, a researcher estimates that 62% of all voters in the city support a new park, with an associated margin of error of 5%. Which conclusion is most appropriate?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "It is plausible that between 57% and 67% of all voters in the city support the park.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Exactly 62% of all voters in the city support the park.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "It is plausible that between 57% and 67% of voters in every city support a new park.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "At least 67% of all voters in the city support the park.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The margin of error gives a plausible range around the estimate, from 57% to 67%, and only for the population that was sampled.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sc-data-e5",
+   "skill": "sc-data",
+   "level": 2,
+   "hints": [
+    "Put the x-value into the equation of the line."
+   ],
+   "points": 1,
+   "tags": [
+    "s_fit"
+   ],
+   "prompt": [
+    {
+     "md": "The scatterplot shows data for two variables, $x$ and $y$, with a line of best fit $y = 1.5x + 34$. The data point at $x = 4$ has a $y$-value of 43. How much greater is this than the value the line predicts?",
+     "id": "q",
+     "type": "text"
+    },
+    {
+     "xMin": 0,
+     "xMax": 9,
+     "yMin": 0,
+     "yMax": 60,
+     "xPi": false,
+     "xTickStep": 1,
+     "yTickStep": 10,
+     "grid": true,
+     "axes": true,
+     "equalAspect": false,
+     "curves": [
+      {
+       "id": "5pr7c",
+       "expr": "1.5*x+34",
+       "degrees": false,
+       "label": "line of best fit",
+       "color": "accent",
+       "dashed": false,
+       "width": 2.2,
+       "domainMinOpen": false,
+       "domainMaxOpen": false
+      }
+     ],
+     "parametric": [],
+     "polar": [],
+     "points": [
+      {
+       "x": "1",
+       "y": "36",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "2",
+       "y": "37.5",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "3",
+       "y": "38",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "4",
+       "y": "43",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "5",
+       "y": "42.5",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "6",
+       "y": "43.5",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "7",
+       "y": "44",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "8",
+       "y": "45.5",
+       "style": "filled",
+       "color": "ink"
+      }
+     ],
+     "lines": [],
+     "regions": [],
+     "labels": [],
+     "id": "f",
+     "type": "plot"
+    }
+   ],
+   "answer": {
+    "value": "3",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The line predicts $1.5(4) + 34 = 40$. The difference is $43 - 40 = 3$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sc-data-e6",
+   "skill": "sc-data",
+   "level": 2,
+   "hints": [
+    "The median only cares about position. The mean cares about size."
+   ],
+   "points": 1,
+   "tags": [
+    "s_out"
+   ],
+   "prompt": [
+    {
+     "md": "A data set consists of the values 12, 14, 14, 15, 17. The value 60 is added to the data set. Which statement best describes how the mean and the median change?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "The mean increases by more than the median does.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "The median increases by more than the mean does.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "The mean and the median increase by the same amount.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "The mean increases, and the median decreases.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The median goes from 14 to 14.5. The mean goes from 14.4 to 22.0. An extreme value pulls the mean much more.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sc-data-e7",
+   "skill": "sc-data",
+   "level": 3,
+   "hints": [
+    "What group was sampled, and how certain can an estimate be?"
+   ],
+   "points": 1,
+   "tags": [
+    "s_moe"
+   ],
+   "prompt": [
+    {
+     "md": "From a random sample of 700 voters in a city, a researcher estimates that 47% of all voters in the city support a new park, with an associated margin of error of 5%. Which conclusion is most appropriate?",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "options": [
+     {
+      "id": "a",
+      "md": "It is plausible that between 42% and 52% of all voters in the city support the park.",
+      "correct": true
+     },
+     {
+      "id": "b",
+      "md": "Exactly 47% of all voters in the city support the park.",
+      "correct": false
+     },
+     {
+      "id": "c",
+      "md": "It is plausible that between 42% and 52% of voters in every city support a new park.",
+      "correct": false
+     },
+     {
+      "id": "d",
+      "md": "At least 52% of all voters in the city support the park.",
+      "correct": false
+     }
+    ],
+    "multi": false,
+    "shuffle": true,
+    "kind": "choice"
+   },
+   "solution": [
+    {
+     "md": "The margin of error gives a plausible range around the estimate, from 42% to 52%, and only for the population that was sampled.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  },
+  {
+   "id": "sc-data-e8",
+   "skill": "sc-data",
+   "level": 2,
+   "hints": [
+    "Put the x-value into the equation of the line."
+   ],
+   "points": 1,
+   "tags": [
+    "s_fit"
+   ],
+   "prompt": [
+    {
+     "md": "The scatterplot shows data for two variables, $x$ and $y$, with a line of best fit $y = -1x + 26$. The data point at $x = 6$ has a $y$-value of 22. How much greater is this than the value the line predicts?",
+     "id": "q",
+     "type": "text"
+    },
+    {
+     "xMin": 0,
+     "xMax": 9,
+     "yMin": 0,
+     "yMax": 60,
+     "xPi": false,
+     "xTickStep": 1,
+     "yTickStep": 10,
+     "grid": true,
+     "axes": true,
+     "equalAspect": false,
+     "curves": [
+      {
+       "id": "kglg0",
+       "expr": "-1*x+26",
+       "degrees": false,
+       "label": "line of best fit",
+       "color": "accent",
+       "dashed": false,
+       "width": 2.2,
+       "domainMinOpen": false,
+       "domainMaxOpen": false
+      }
+     ],
+     "parametric": [],
+     "polar": [],
+     "points": [
+      {
+       "x": "1",
+       "y": "26",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "2",
+       "y": "23.5",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "3",
+       "y": "24",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "4",
+       "y": "23",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "5",
+       "y": "22",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "6",
+       "y": "22",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "7",
+       "y": "18.5",
+       "style": "filled",
+       "color": "ink"
+      },
+      {
+       "x": "8",
+       "y": "17.5",
+       "style": "filled",
+       "color": "ink"
+      }
+     ],
+     "lines": [],
+     "regions": [],
+     "labels": [],
+     "id": "f",
+     "type": "plot"
+    }
+   ],
+   "answer": {
+    "value": "2",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [
+    {
+     "md": "The line predicts $-1(6) + 26 = 20$. The difference is $22 - 20 = 2$.",
+     "id": "s",
+     "type": "text"
+    }
+   ],
+   "wrongs": []
+  }
+ ],
+ "templates": [
+  {
+   "id": "sc-data-s-table",
+   "skill": "sc-data",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_table"
+   ],
+   "generator": "s_table",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sc-data-s-fit",
+   "skill": "sc-data",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_fit"
+   ],
+   "generator": "s_fit",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sc-data-s-out",
+   "skill": "sc-data",
+   "level": 2,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_out"
+   ],
+   "generator": "s_out",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  },
+  {
+   "id": "sc-data-s-moe",
+   "skill": "sc-data",
+   "level": 3,
+   "constraints": [],
+   "hints": [],
+   "points": 1,
+   "tags": [
+    "s_moe"
+   ],
+   "generator": "s_moe",
+   "vars": [],
+   "prompt": [
+    {
+     "md": "New numbers every time.",
+     "id": "q",
+     "type": "text"
+    }
+   ],
+   "answer": {
+    "value": "0",
+    "alternatives": [],
+    "absTol": 0,
+    "relTol": 0,
+    "form": "any",
+    "unitMode": "optional",
+    "angle": "radians",
+    "kind": "numeric"
+   },
+   "solution": [],
+   "wrongs": []
+  }
+ ],
+ "cards": [
+  {
+   "id": "sc-data-c1",
+   "skill": "sc-data",
+   "kind": "basic",
+   "front": "Which moves more with an outlier?",
+   "back": "The mean",
+   "tags": []
+  },
+  {
+   "id": "sc-data-c2",
+   "skill": "sc-data",
+   "kind": "basic",
+   "front": "A larger random sample makes the margin of error",
+   "back": "Smaller",
+   "tags": []
+  },
+  {
+   "id": "sc-data-c3",
+   "skill": "sc-data",
+   "kind": "basic",
+   "front": "To claim cause and effect you need",
+   "back": "Random assignment to groups",
+   "tags": []
+  }
+ ],
+ "decks": [],
+ "mistakes": [
+  {
+   "title": "Watch out",
+   "wrong": "It is 2 below the line.",
+   "right": "15 is greater than 13, so the point is 2 above the line.",
+   "why": "Dividing by the grand total when the question names a smaller group."
+  }
+ ],
+ "sources": [],
+ "issues": []
+}
